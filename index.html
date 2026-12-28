@@ -1,11 +1,63 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Taran Aerospace Prep</title>
+<head><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taran Aerospace Prep | Sign in</title>
+<style>
+:root{font-family:system-ui,Arial,sans-serif;color:#1c3043;background:#f3f6fa}body{margin:0;padding:24px}main{max-width:520px;margin:8vh auto;background:white;border:1px solid #d6e0eb;border-radius:12px;padding:28px;box-shadow:0 8px 25px #16365412}h1{font-size:1.6rem;margin:0 0 8px}p{line-height:1.5}label{display:block;margin:18px 0 6px;font-weight:600}input{box-sizing:border-box;width:100%;padding:12px;border:1px solid #728aa1;border-radius:6px;font:inherit}button{background:#175a91;border:0;color:white;padding:12px 18px;border-radius:6px;margin-top:14px;font:inherit;cursor:pointer}button:disabled{opacity:.6}button:focus-visible,input:focus-visible{outline:3px solid #ffba54;outline-offset:2px}.muted{color:#536578;font-size:.9rem}.notice{padding:12px;border-radius:6px;background:#eef5fc;margin-top:16px}#signedin[hidden],#login[hidden]{display:none}
+</style>
 </head>
-<body>
-    <h1>TU Delft Aerospace Preparation</h1>
-    <p>Examination platform under development.</p>
-</body>
-</html>
+<body><main>
+<h1>TU Delft Aerospace Preparation</h1>
+<p class="muted">Private family practice platform. Independent of TU Delft.</p>
+<section id="login">
+<p>Sign in with a one-time email link.</p>
+<form id="loginForm"><label for="email">Email address</label><input id="email" type="email" autocomplete="email" required><button id="send" type="submit">Send sign-in link</button></form>
+</section>
+<section id="signedin" hidden><h2>Signed in</h2><p id="identity"></p><p class="notice">Authentication is working. The examination dashboard will be added after database access rules are configured.</p><button id="signout" type="button">Sign out</button></section>
+<p id="status" class="notice" role="status" aria-live="polite">Enter your email to request a sign-in link.</p>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+<script>
+// Replace ONLY the two public configuration values below.
+// Never insert your database password, secret key, or service_role key.
+const SUPABASE_URL = 'https://rqyhennvmtcaubtaaspx.supabase.co';
+const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_cmofb3jkDDGk8ij0w1qPJw_SvyNYCnK';
+const allowed = new Set(['bipinn0212@gmail.com','taran.b.nair@gmail.com']);
+const statusEl=document.getElementById('status');
+const form=document.getElementById('loginForm');
+const btn=document.getElementById('send');
+const login=document.getElementById('login');
+const signed=document.getElementById('signedin');
+const identity=document.getElementById('identity');
+let client;
+function message(text){statusEl.textContent=text}
+function configured(){return SUPABASE_URL.startsWith('https://') && !SUPABASE_URL.includes('REPLACE_') && SUPABASE_PUBLISHABLE_KEY && !SUPABASE_PUBLISHABLE_KEY.includes('REPLACE_')}
+async function init(){
+ if(!configured()){message('Setup incomplete: replace the Supabase project URL and publishable key before publishing.');btn.disabled=true;return}
+ if(!window.supabase){message('Unable to load the authentication library. Check your internet connection.');btn.disabled=true;return}
+ client=window.supabase.createClient(SUPABASE_URL,SUPABASE_PUBLISHABLE_KEY);
+ const {data,error}=await client.auth.getSession();
+ if(error){message('Could not check session: '+error.message);return}
+ await update(data.session);
+ client.auth.onAuthStateChange((_event,session)=>{setTimeout(()=>update(session),0)});
+}
+async function update(session){
+ const email=session?.user?.email?.toLowerCase()||'';
+ if(session && !allowed.has(email)){await client.auth.signOut();message('This account is not authorised.');return}
+ login.hidden=!!session;signed.hidden=!session;
+ if(session){identity.textContent=email;message('Secure session established.')}else{message('Enter your email to request a sign-in link.')}
+}
+form.addEventListener('submit',async e=>{
+ e.preventDefault();if(!client)return;
+ const email=document.getElementById('email').value.trim().toLowerCase();
+ if(!allowed.has(email)){message('This email is not authorised for the family pilot.');return}
+ btn.disabled=true;message('Requesting your sign-in link...');
+ try{
+ const {error}=await client.auth.signInWithOtp({email,options:{shouldCreateUser:false,emailRedirectTo:window.location.origin+window.location.pathname}});
+ message(error?'Could not send link: '+error.message:'If your account exists and email delivery is enabled, check your inbox for the sign-in link.');
+ }catch(err){message('Connection error. Please try again.')}finally{btn.disabled=false}
+});
+document.getElementById('signout').addEventListener('click',async()=>{if(client)await client.auth.signOut()});
+init();
+</script></body></html>
