@@ -1,0 +1,152 @@
+{
+  "schema_version": "1.0",
+  "exam": {
+    "title": "Advanced Aerospace Engineering Mathematics Practice Examination",
+    "subject": "Maths",
+    "duration_minutes": 20,
+    "feedback_mode": "immediate",
+    "difficulty": "advanced"
+  },
+  "questions": [
+    {
+      "position": 1,
+      "subject": "Maths",
+      "topic": "Algebraic Solving",
+      "question_text": "For x>0, solve log_2(x)+log_2(x-2)=3.",
+      "options": {
+        "A": "4",
+        "B": "1+sqrt(5)",
+        "C": "1+sqrt(17)",
+        "D": "2+sqrt(2)"
+      },
+      "correct_option": "A",
+      "worked_solution": "Combine logarithms: log_2[x(x-2)]=3, hence x²-2x=8. Factor (x-4)(x+2)=0. Domain x>2 excludes -2, so x=4."
+    },
+    {
+      "position": 2,
+      "subject": "Maths",
+      "topic": "Functions and Graphs",
+      "question_text": "For f(x)=ln(3-2x), what is the domain of f inverse?",
+      "options": {
+        "A": "x<3/2",
+        "B": "x>0",
+        "C": "All real numbers",
+        "D": "x<0"
+      },
+      "correct_option": "C",
+      "worked_solution": "f has domain x<3/2 and range all real numbers, since 3-2x ranges over (0,infinity). The domain of f inverse equals the range of f."
+    },
+    {
+      "position": 3,
+      "subject": "Maths",
+      "topic": "Differential Calculus",
+      "question_text": "A moving point has position s(t)=t³-6t²+9t metres, t>=0. At what positive time is its acceleration zero?",
+      "options": {
+        "A": "1 s",
+        "B": "2 s",
+        "C": "3 s",
+        "D": "4 s"
+      },
+      "correct_option": "B",
+      "worked_solution": "Velocity v=3t²-12t+9; acceleration a=6t-12. Setting a=0 gives t=2 s."
+    },
+    {
+      "position": 4,
+      "subject": "Maths",
+      "topic": "Differential Calculus",
+      "question_text": "A rectangular sheet has perimeter 40 cm. Its area A is maximised when one side has length:",
+      "options": {
+        "A": "5 cm",
+        "B": "8 cm",
+        "C": "10 cm",
+        "D": "20 cm"
+      },
+      "correct_option": "C",
+      "worked_solution": "Let sides be x and 20-x. A=x(20-x)=20x-x². A prime=20-2x=0 at x=10; A double prime=-2<0, confirming maximum."
+    },
+    {
+      "position": 5,
+      "subject": "Maths",
+      "topic": "Integral Calculus",
+      "question_text": "A velocity is v(t)=6t-2t² m/s. What is displacement from t=0 to t=3 s?",
+      "options": {
+        "A": "0 m",
+        "B": "9 m",
+        "C": "18 m",
+        "D": "27 m"
+      },
+      "correct_option": "B",
+      "worked_solution": "Integrate: displacement = [3t²-(2/3)t³] from 0 to 3 =27-18=9 m. This is signed displacement."
+    },
+    {
+      "position": 6,
+      "subject": "Maths",
+      "topic": "Integral Calculus",
+      "question_text": "The region under y=sqrt(x) from x=0 to x=4 is revolved about the x-axis. What volume results?",
+      "options": {
+        "A": "4π",
+        "B": "8π",
+        "C": "16π/3",
+        "D": "32π/3"
+      },
+      "correct_option": "B",
+      "worked_solution": "Disc method: V=π integral_0^4 (sqrt(x))² dx=π integral_0^4 x dx=π[x²/2]_0^4=8π."
+    },
+    {
+      "position": 7,
+      "subject": "Maths",
+      "topic": "Trigonometry",
+      "question_text": "How many solutions does sin(2x)=cos(x) have on 0<=x<2π?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      },
+      "correct_option": "C",
+      "worked_solution": "Use sin(2x)=2sin(x)cos(x). Then cos(x)(2sin(x)-1)=0. cos(x)=0 gives π/2,3π/2; sin(x)=1/2 gives π/6,5π/6. Four distinct solutions."
+    },
+    {
+      "position": 8,
+      "subject": "Maths",
+      "topic": "Trigonometry",
+      "question_text": "A signal is y=3+2sin(4t-π/2). What is its smallest positive period?",
+      "options": {
+        "A": "π/4",
+        "B": "π/2",
+        "C": "π",
+        "D": "2π"
+      },
+      "correct_option": "B",
+      "worked_solution": "For sin(ωt+φ), period T=2π/|ω|. Here ω=4, hence T=π/2."
+    },
+    {
+      "position": 9,
+      "subject": "Maths",
+      "topic": "Vectors",
+      "question_text": "A particle follows r(t)=(t², 2t³) metres. What is the speed at t=1 s?",
+      "options": {
+        "A": "sqrt(10) m/s",
+        "B": "sqrt(20) m/s",
+        "C": "sqrt(40) m/s",
+        "D": "8 m/s"
+      },
+      "correct_option": "C",
+      "worked_solution": "Differentiate components: v(t)=(2t,6t²). At t=1, v=(2,6) m/s and speed=sqrt(2²+6²)=sqrt(40) m/s."
+    },
+    {
+      "position": 10,
+      "subject": "Maths",
+      "topic": "Vectors",
+      "question_text": "Two forces F1=(3,4) N and F2=(-1,2) N act on a point. What is the magnitude of their resultant?",
+      "options": {
+        "A": "sqrt(20) N",
+        "B": "sqrt(32) N",
+        "C": "sqrt(40) N",
+        "D": "8 N"
+      },
+      "correct_option": "C",
+      "worked_solution": "Vector sum F=(3-1,4+2)=(2,6) N. Magnitude=sqrt(2²+6²)=sqrt(40) N."
+    }
+  ]
+}
