@@ -14,7 +14,7 @@
 <p>Sign in with a one-time email link.</p>
 <form id="loginForm"><label for="email">Email address</label><input id="email" type="email" autocomplete="email" required><button id="send" type="submit">Send sign-in link</button></form>
 </section>
-<section id="signedin" hidden><h2>Signed in</h2><p id="identity"></p><p class="notice">Authentication is working. The examination dashboard will be added after database access rules are configured.</p><button id="signout" type="button">Sign out</button></section>
+<section id="signedin" hidden><h2>Signed in</h2><p id="identity"></p><p class="notice">Authentication confirmed. Checking your application role...</p><button id="signout" type="button">Sign out</button></section>
 <p id="status" class="notice" role="status" aria-live="polite">Enter your email to request a sign-in link.</p>
 </main>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
@@ -46,7 +46,12 @@ async function update(session){
  const email=session?.user?.email?.toLowerCase()||'';
  if(session && !allowed.has(email)){await client.auth.signOut();message('This account is not authorised.');return}
  login.hidden=!!session;signed.hidden=!session;
- if(session){identity.textContent=email;message('Secure session established.')}else{message('Enter your email to request a sign-in link.')}
+ if(session){
+     identity.textContent=email;message('Checking application role...');
+     const {data:roleData,error:roleError}=await client.from('user_roles').select('role').eq('user_id',session.user.id).single();
+     if(roleError || !roleData || !['admin','student'].includes(roleData.role)) {message('Your application role could not be verified. Contact the administrator.');return;}
+     window.location.replace(roleData.role==='admin'?'admin.html':'student.html');
+   }else{message('Enter your email to request a sign-in link.')}
 }
 form.addEventListener('submit',async e=>{
  e.preventDefault();if(!client)return;
