@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "exam": {
+    "title": "SYSTEM TEST - JSON Validation",
+    "subject": "Maths",
+    "duration_minutes": 5,
+    "feedback_mode": "immediate",
+    "difficulty": "Advanced"
+  },
+  "questions": [
+    {
+      "position": 1,
+      "subject": "Maths",
+      "topic": "Algebra",
+      "question_text": "Solve 2x = 10.",
+      "options": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "6"
+      },
+      "correct_option": "C",
+      "worked_solution": "Divide both sides by 2 to obtain x = 5."
+    }
+  ]
+}
