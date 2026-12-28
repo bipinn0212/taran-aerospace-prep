@@ -1,0 +1,303 @@
+{
+  "schema_version": "1.0",
+  "exam_id": "TARAN-AE-MATH-ADV-20261228-02",
+  "title": "TU Delft Aerospace Engineering Mathematics: Advanced Practice 02",
+  "subject": "Mathematics",
+  "exam_type": "practice",
+  "duration_minutes": 20,
+  "feedback_mode": "immediate",
+  "difficulty": "advanced",
+  "total_questions": 10,
+  "scoring": {
+    "correct": 1,
+    "incorrect": 0,
+    "unanswered": 0
+  },
+  "syllabus": {
+    "name": "TU Delft Selection Test Mathematics and Physics v2027",
+    "url": "https://filelist.tudelft.nl/TUDelft/Onderwijs/Opleidingen/Bachelor/Aerospace_Engineering/Selection_2027_2028/Syllabus_Math_Physics_v2027.pdf"
+  },
+  "notes": "Original unofficial practice exam. Schema 1.0 field-level compatibility is unverified because an authoritative Taran Aerospace Prep schema definition was not supplied. Immediate feedback is requested; application controls actual feedback timing.",
+  "questions": [
+    {
+      "id": "MATH-01",
+      "subject": "Mathematics",
+      "topic": "Algebraic Solving",
+      "skill": "Logarithmic equations and domain restrictions",
+      "difficulty": "advanced",
+      "question": "Solve ln(x-1)+ln(x+2)=ln(10), for real x.",
+      "options": [
+        {
+          "id": "A",
+          "text": "(-1+sqrt(49))/2"
+        },
+        {
+          "id": "B",
+          "text": "(-1-sqrt(49))/2"
+        },
+        {
+          "id": "C",
+          "text": "(-1+sqrt(41))/2"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correct_answer": "A",
+      "worked_solution": "Both logarithm arguments require x>1. Combining logarithms gives (x-1)(x+2)=10, or x²+x-12=0=(x+4)(x-3). Only x=3 is allowed. Option A equals 3."
+    },
+    {
+      "id": "MATH-02",
+      "subject": "Mathematics",
+      "topic": "Functions and Graphs",
+      "skill": "Inverse of a composite function",
+      "difficulty": "advanced",
+      "question": "For f(x)=2+ln(3x-1), x>1/3, find f⁻¹(y).",
+      "options": [
+        {
+          "id": "A",
+          "text": "(e^(y-2)+1)/3"
+        },
+        {
+          "id": "B",
+          "text": "(e^(y+2)+1)/3"
+        },
+        {
+          "id": "C",
+          "text": "(e^(y-2)-1)/3"
+        },
+        {
+          "id": "D",
+          "text": "(ln(y-2)+1)/3"
+        }
+      ],
+      "correct_answer": "A",
+      "worked_solution": "Set y=2+ln(3x-1). Then e^(y-2)=3x-1, so x=(e^(y-2)+1)/3. The inverse is defined for every real y."
+    },
+    {
+      "id": "MATH-03",
+      "subject": "Mathematics",
+      "topic": "Differential Calculus",
+      "skill": "Optimisation with a geometric constraint",
+      "difficulty": "advanced",
+      "question": "A closed cylinder of volume 128π cm³ has radius r and height h. Which radius minimises its surface area?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4 cm"
+        },
+        {
+          "id": "B",
+          "text": "2 cm"
+        },
+        {
+          "id": "C",
+          "text": "8 cm"
+        },
+        {
+          "id": "D",
+          "text": "sqrt(8) cm"
+        }
+      ],
+      "correct_answer": "A",
+      "worked_solution": "Volume πr²h=128π gives h=128/r². Surface area S=2πr²+2πrh=2πr²+256π/r. Set S′=4πr-256π/r²=0, so r³=64 and r=4 cm. S″=4π+512π/r³>0."
+    },
+    {
+      "id": "MATH-04",
+      "subject": "Mathematics",
+      "topic": "Differential Calculus",
+      "skill": "Velocity and acceleration from parametric position",
+      "difficulty": "advanced",
+      "question": "A moving point has position r(t)=(t²-2t, t³/3-2t) metres. At t=2 s, what is the magnitude of its acceleration?",
+      "options": [
+        {
+          "id": "A",
+          "text": "sqrt(40) m/s²"
+        },
+        {
+          "id": "B",
+          "text": "sqrt(20) m/s²"
+        },
+        {
+          "id": "C",
+          "text": "6 m/s²"
+        },
+        {
+          "id": "D",
+          "text": "4 m/s²"
+        }
+      ],
+      "correct_answer": "B",
+      "worked_solution": "Velocity r′(t)=(2t-2,t²-2); acceleration r″(t)=(2,2t). At t=2, acceleration=(2,4) m/s², magnitude sqrt(4+16)=sqrt(20) m/s². Therefore option B is correct."
+    },
+    {
+      "id": "MATH-05",
+      "subject": "Mathematics",
+      "topic": "Integral Calculus",
+      "skill": "Signed displacement from variable velocity",
+      "difficulty": "advanced",
+      "question": "A vehicle moves along a line with v(t)=3t²-12t+9 m/s. What is its net displacement from t=0 to t=4 s?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4 m"
+        },
+        {
+          "id": "B",
+          "text": "-4 m"
+        },
+        {
+          "id": "C",
+          "text": "12 m"
+        },
+        {
+          "id": "D",
+          "text": "0 m"
+        }
+      ],
+      "correct_answer": "A",
+      "worked_solution": "Integrate v: s(4)-s(0)=[t³-6t²+9t]₀⁴=64-96+36=4 m. This is displacement, not total distance."
+    },
+    {
+      "id": "MATH-06",
+      "subject": "Mathematics",
+      "topic": "Integral Calculus",
+      "skill": "Volume of revolution",
+      "difficulty": "advanced",
+      "question": "The region bounded by y=2-x² and the x-axis is revolved about the x-axis. What is the resulting volume?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(64sqrt(2)π)/15"
+        },
+        {
+          "id": "B",
+          "text": "(32sqrt(2)π)/15"
+        },
+        {
+          "id": "C",
+          "text": "(16sqrt(2)π)/3"
+        },
+        {
+          "id": "D",
+          "text": "(8sqrt(2)π)/5"
+        }
+      ],
+      "correct_answer": "A",
+      "worked_solution": "The intercepts are x=±sqrt(2). By discs, V=π∫[-sqrt(2),sqrt(2)](2-x²)²dx=π∫(4-4x²+x⁴)dx=2π[4a-(4/3)a³+a⁵/5] for a=sqrt(2)= (64sqrt(2)π)/15."
+    },
+    {
+      "id": "MATH-07",
+      "subject": "Mathematics",
+      "topic": "Trigonometry",
+      "skill": "Trigonometric equations and double-angle identity",
+      "difficulty": "advanced",
+      "question": "How many distinct solutions does sin(2x)=cos(x) have on 0≤x<2π?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "5"
+        }
+      ],
+      "correct_answer": "C",
+      "worked_solution": "Use sin(2x)=2sin(x)cos(x), so cos(x)(2sin(x)-1)=0. cos(x)=0 at π/2,3π/2; sin(x)=1/2 at π/6,5π/6. There are four distinct solutions."
+    },
+    {
+      "id": "MATH-08",
+      "subject": "Mathematics",
+      "topic": "Trigonometry",
+      "skill": "Phase and period of a wave",
+      "difficulty": "advanced",
+      "question": "A displacement signal is y(t)=1+3sin(6t-π/3). What is the first t≥0 at which y reaches its maximum?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5π/36 s"
+        },
+        {
+          "id": "B",
+          "text": "π/9 s"
+        },
+        {
+          "id": "C",
+          "text": "π/6 s"
+        },
+        {
+          "id": "D",
+          "text": "π/12 s"
+        }
+      ],
+      "correct_answer": "A",
+      "worked_solution": "Maximum occurs when 6t-π/3=π/2+2kπ. Thus 6t=5π/6+2kπ, giving t=5π/36+kπ/3. The first nonnegative maximum is 5π/36 s."
+    },
+    {
+      "id": "MATH-09",
+      "subject": "Mathematics",
+      "topic": "Vectors",
+      "skill": "Dot product and angle between vectors",
+      "difficulty": "advanced",
+      "question": "Two force directions are u=(2,-1) and v=(1,3). What is cos θ for the angle between them?",
+      "options": [
+        {
+          "id": "A",
+          "text": "-1/sqrt(50)"
+        },
+        {
+          "id": "B",
+          "text": "1/sqrt(50)"
+        },
+        {
+          "id": "C",
+          "text": "-1/5"
+        },
+        {
+          "id": "D",
+          "text": "1/5"
+        }
+      ],
+      "correct_answer": "A",
+      "worked_solution": "u·v=2(1)+(-1)(3)=-1. Their lengths are sqrt(5) and sqrt(10), so cos θ=-1/(sqrt(5)sqrt(10))=-1/sqrt(50)."
+    },
+    {
+      "id": "MATH-10",
+      "subject": "Mathematics",
+      "topic": "Vectors",
+      "skill": "Time-dependent position and speed",
+      "difficulty": "advanced",
+      "question": "A point moves according to r(t)=(3t², 4t-t²) metres. At t=1 s, what is its speed?",
+      "options": [
+        {
+          "id": "A",
+          "text": "sqrt(40) m/s"
+        },
+        {
+          "id": "B",
+          "text": "sqrt(52) m/s"
+        },
+        {
+          "id": "C",
+          "text": "8 m/s"
+        },
+        {
+          "id": "D",
+          "text": "sqrt(20) m/s"
+        }
+      ],
+      "correct_answer": "A",
+      "worked_solution": "Differentiate: v(t)=(6t,4-2t). At t=1, v=(6,2) m/s; speed=sqrt(36+4)=sqrt(40) m/s."
+    }
+  ]
+}
