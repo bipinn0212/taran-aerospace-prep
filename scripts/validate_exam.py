@@ -12,7 +12,7 @@ KNOWN = {'sqrt','frac','dfrac','tfrac','pi','theta','Delta','alpha','beta','gamm
          'mu','sigma','omega','phi','sin','cos','tan','ln','log','exp','int','sum','prod',
          'lim','infty','in','notin','le','leq','ge','geq','neq','pm','mp','cdot','times',
          'vec','mathbf','mathrm','text','left','right','begin','end','overline','hat',
-         'bar','dot','ddot','partial','nabla','to','rightarrow','approx','equiv',
+         'bar','dot','ddot','partial','nabla','to','rightarrow','approx','equiv','lVert', 'rVert', 'ne',
          'circ','degree','quad','qquad','geqslant','leqslant','operatorname'}
 
 def latex_errors(text, path):
