@@ -35,7 +35,7 @@ jobs:
           if [ ${#files[@]} -gt 0 ]; then
             python scripts/normalize_exam.py "${files[@]}"
           fi
-      - name: Validate incoming examinations
+      - name: Validate schema and mathematical notation
         shell: bash
         run: |
           shopt -s nullglob
