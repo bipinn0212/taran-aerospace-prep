@@ -10,7 +10,12 @@ const client=window.supabase.createClient('https://rqyhennvmtcaubtaaspx.supabase
 let exam,attempt,clock,questions=[];const status=document.getElementById('status'),area=document.getElementById('questions'),start=document.getElementById('start'),submit=document.getElementById('submit'),nav=document.getElementById('questionNav');
 function element(tag,text){const e=document.createElement(tag);if(text!==undefined)e.textContent=String(text??'');return e}
 // Conservative legacy notation display helper. Prefer explicit LaTeX \(...\) from the generator.
-function mathText(s){return String(s??'').replace(/\bsqrt\s*\(([^()]+)\)/gi,(_,inner)=>'\\(\\sqrt{'+inner+'}\\)').replace(/\bpi\b/g,'π').replace(/\btheta\b/gi,'θ').replace(/\bDelta\b/g,'Δ');}
+function mathText(s) {
+  return String(s ?? '').replace(
+    /\bsqrt\s*\(([^()]+)\)/gi,
+    (_, inner) => '\\(\\sqrt{' + inner + '}\\)'
+  );
+}
 // Only allow plain text and explicitly delimited maths; never interpret exam data as HTML.
 function mathContent(parent,raw){const text=mathText(raw),pattern=/(\\\([\s\S]*?\\\)|\\\[[\s\S]*?\\\]|\$\$[\s\S]*?\$\$|\$[^$\n]+\$)/g;let from=0,m;while((m=pattern.exec(text))){if(m.index>from)parent.append(document.createTextNode(text.slice(from,m.index)));const span=element('span',m[0]);span.className='math';parent.append(span);from=pattern.lastIndex}if(from<text.length)parent.append(document.createTextNode(text.slice(from)))}
 async function typeset(root){if(window.MathJax?.typesetPromise){try{await MathJax.typesetPromise([root])}catch(e){console.warn('Math rendering failed',e)}}}
