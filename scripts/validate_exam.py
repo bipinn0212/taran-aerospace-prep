@@ -11,7 +11,7 @@ MATH = re.compile(r'\\\([\s\S]*?\\\)|\\\[[\s\S]*?\\\]|\$\$[\s\S]*?\$\$|(?<!\$)\$
 KNOWN = {'sqrt','frac','dfrac','tfrac','pi','theta','Delta','alpha','beta','gamma','lambda',
          'mu','sigma','omega','phi','sin','cos','tan','ln','log','exp','int','sum','prod',
          'lim','infty','in','notin','le','leq','ge','geq','neq','pm','mp','cdot','times',
-         'vec','mathbf','mathrm','text','left','right','begin','end','overline','hat',
+         'vec','mathbf','mathrm','text','left','right','begin','end','overline','hat','cup',
          'bar','dot','ddot','partial','nabla','to','rightarrow','approx','equiv','lVert', 'rVert', 'ne',
          'circ','degree','quad','qquad','geqslant','leqslant','operatorname'}
 
