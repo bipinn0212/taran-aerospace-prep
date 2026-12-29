@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "exam": {
+    "title": "TU Delft Aerospace Preparation: Advanced Mathematics Practice",
+    "subject": "Maths",
+    "duration_minutes": 15,
+    "difficulty": "Advanced",
+    "feedback_mode": "immediate"
+  },
+  "questions": [
+    {
+      "position": 1,
+      "subject": "Maths",
+      "topic": "Algebra",
+      "question_text": "Solve for real \\(x\\): \\(\\ln(x-1)+\\ln(x+2)=\\ln 10\\).",
+      "options": {
+        "A": "\\(x=4\\)",
+        "B": "\\(x=-3\\)",
+        "C": "\\(x=\\frac{-1+\\sqrt{41}}{2}\\)",
+        "D": "\\(x=3\\)"
+      },
+      "correct_option": "D",
+      "worked_solution": "The domain requires \\(x>1\\). Combining logarithms gives \\((x-1)(x+2)=10\\), hence \\(x^2+x-12=0=(x-3)(x+4)\\). Therefore \\(x=3\\), since \\(x=-4\\) is excluded."
+    },
+    {
+      "position": 2,
+      "subject": "Maths",
+      "topic": "Calculus",
+      "question_text": "Evaluate \\(\\int_0^1 x e^{x^2}\\,dx\\).",
+      "options": {
+        "A": "\\(e-1\\)",
+        "B": "\\(\\frac{e-1}{2}\\)",
+        "C": "\\(\\frac{e}{2}\\)",
+        "D": "\\(\\frac{1}{2}\\)"
+      },
+      "correct_option": "B",
+      "worked_solution": "Put \\(u=x^2\\), so \\(du=2x\\,dx\\). The integral is \\(\\frac12\\int_0^1 e^u\\,du=\\frac{e-1}{2}\\)."
+    },
+    {
+      "position": 3,
+      "subject": "Maths",
+      "topic": "Trigonometry",
+      "question_text": "Find the exact value of \\(\\sin\\left(\\frac{2\\pi}{3}\\right)+\\cos\\left(\\frac{5\\pi}{6}\\right)\\).",
+      "options": {
+        "A": "\\(\\sqrt3\\)",
+        "B": "\\(-\\sqrt3\\)",
+        "C": "\\(0\\)",
+        "D": "\\(1\\)"
+      },
+      "correct_option": "C",
+      "worked_solution": "\\(\\sin(2\\pi/3)=\\sqrt3/2\\) and \\(\\cos(5\\pi/6)=-\\sqrt3/2\\). Their sum is \\(0\\)."
+    },
+    {
+      "position": 4,
+      "subject": "Maths",
+      "topic": "Vectors",
+      "question_text": "For \\(\\mathbf a=(2,-1,2)\\) and \\(\\mathbf b=(1,2,2)\\), find the scalar projection of \\(\\mathbf a\\) onto \\(\\mathbf b\\).",
+      "options": {
+        "A": "\\(4\\)",
+        "B": "\\(\\frac43\\)",
+        "C": "\\(\\frac49\\)",
+        "D": "\\(\\frac{2}{3}\\)"
+      },
+      "correct_option": "B",
+      "worked_solution": "The dot product is \\(\\mathbf a\\cdot\\mathbf b=2-2+4=4\\). Since \\(\\lVert\\mathbf b\\rVert=\\sqrt{1+4+4}=3\\), the scalar projection is \\(4/3\\)."
+    },
+    {
+      "position": 5,
+      "subject": "Maths",
+      "topic": "Algebra",
+      "question_text": "For \\(x\\ne2\\), solve \\(\\frac{x^2-5x+6}{x-2}=4\\).",
+      "options": {
+        "A": "\\(x=6\\)",
+        "B": "\\(x=2\\)",
+        "C": "\\(x=7\\)",
+        "D": "\\(x=-1\\)"
+      },
+      "correct_option": "C",
+      "worked_solution": "Factor \\(x^2-5x+6=(x-2)(x-3)\\). For \\(x\\ne2\\), the equation reduces to \\(x-3=4\\), giving \\(x=7\\)."
+    }
+  ]
+}
