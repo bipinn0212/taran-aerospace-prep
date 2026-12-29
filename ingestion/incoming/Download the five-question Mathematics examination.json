@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "exam": {
+    "title": "TU Delft Aerospace Preparation: Multistep Mathematics Practice",
+    "subject": "Maths",
+    "duration_minutes": 15,
+    "difficulty": "Advanced",
+    "feedback_mode": "delayed"
+  },
+  "questions": [
+    {
+      "position": 1,
+      "subject": "Maths",
+      "topic": "Algebra",
+      "question_text": "Solve for real \\(x\\): \\(\\ln(x-1)+\\ln(x+2)=\\ln(2x+8)\\).",
+      "options": {
+        "A": "\\(x=4\\)",
+        "B": "\\(x=\\frac{1-\\sqrt{41}}{2}\\)",
+        "C": "\\(x=\\frac{1+\\sqrt{41}}{2}\\)",
+        "D": "\\(x=3\\)"
+      },
+      "correct_option": "C",
+      "worked_solution": "The logarithms require x>1, and 2x+8>0 then follows. Combine logs to obtain (x-1)(x+2)=2x+8, or x^2-x-10=0. Its roots are (1+sqrt(41))/2 and (1-sqrt(41))/2. Only the positive root exceeds 1, so C is correct."
+    },
+    {
+      "position": 2,
+      "subject": "Maths",
+      "topic": "Calculus",
+      "question_text": "Evaluate \\(\\int_0^1 x\\ln(1+x^2)\\,dx\\).",
+      "options": {
+        "A": "\\(\\ln 2-\\frac12\\)",
+        "B": "\\(2\\ln 2-1\\)",
+        "C": "\\(\\frac{\\ln 2}{2}\\)",
+        "D": "\\(\\frac12\\)"
+      },
+      "correct_option": "A",
+      "worked_solution": "Substitute \\(u=1+x^2\\), so \\(du=2x\\,dx\\). The limits become \\(u=1\\) and \\(u=2\\). Thus \\(I=\\frac12\\int_1^2\\ln(u)\\,du\\). By integration by parts, \\(I=\\frac12\\left[u\\ln(u)-u\\right]_1^2=\\ln 2-\\frac12\\)."
+    },
+    {
+      "position": 3,
+      "subject": "Maths",
+      "topic": "Trigonometry",
+      "question_text": "For \\(0<\\theta<\\pi\\), find the sum of all solutions of \\(\\sin(2\\theta)=\\cos\\theta\\).",
+      "options": {
+        "A": "\\(\\pi\\)",
+        "B": "\\(\\frac{3\\pi}{2}\\)",
+        "C": "\\(\\frac{2\\pi}{3}\\)",
+        "D": "\\(\\frac{5\\pi}{6}\\)"
+      },
+      "correct_option": "B",
+      "worked_solution": "Use sin(2theta)=2 sin(theta) cos(theta). Then cos(theta)(2 sin(theta)-1)=0. Within (0,pi), theta=pi/2, pi/6, 5pi/6. Their sum is 3pi/2."
+    },
+    {
+      "position": 4,
+      "subject": "Maths",
+      "topic": "Vectors",
+      "question_text": "An aircraft has velocity \\(\\mathbf v=(3,4,0)\\,\\mathrm{m/s}\\) relative to the air. A reference direction is \\(\\mathbf d=(1,-2,2)\\). Find the magnitude of the component of \\(\\mathbf v\\) perpendicular to \\(\\mathbf d\\).",
+      "options": {
+        "A": "\\(\\frac53\\,\\mathrm{m/s}\\)",
+        "B": "\\(\\frac{10\\sqrt2}{3}\\,\\mathrm{m/s}\\)",
+        "C": "\\(\\frac{5\\sqrt2}{3}\\,\\mathrm{m/s}\\)",
+        "D": "\\(5\\,\\mathrm{m/s}\\)"
+      },
+      "correct_option": "B",
+      "worked_solution": "The reference vector is nonzero. v dot d=3-8=-5, |d|=3, |v|=5. The squared perpendicular magnitude is |v|^2-(v dot d)^2/|d|^2=25-25/9=200/9. Its magnitude is 10sqrt(2)/3 m/s."
+    },
+    {
+      "position": 5,
+      "subject": "Maths",
+      "topic": "Algebra",
+      "question_text": "Solve the inequality over real \\(x\\): \\(\\frac{x^2-5x+6}{x-1}\\leq 0\\).",
+      "options": {
+        "A": "\\(1<x\\leq 2\\)",
+        "B": "\\((-\\infty,1]\\cup[2,3]\\)",
+        "C": "\\((-\\infty,1)\\cup[2,3]\\)",
+        "D": "\\([2,3]\\)"
+      },
+      "correct_option": "C",
+      "worked_solution": "Factor the numerator: \\(\\frac{(x-2)(x-3)}{x-1}\\leq0\\), with \\(x\\ne1\\). The critical points are \\(1\\) (excluded), \\(2\\) and \\(3\\) (included). The signs on \\(( -\\infty,1)\\), \\((1,2)\\), \\((2,3)\\) and \\((3,\\infty)\\) are negative, positive, negative and positive, respectively. Hence the solution set is \\((-\\infty,1)\\cup[2,3]\\)."
+    }
+  ]
+}
