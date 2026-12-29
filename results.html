@@ -7,7 +7,7 @@
 const client=window.supabase.createClient('https://rqyhennvmtcaubtaaspx.supabase.co','sb_publishable_cmofb3jkDDGk8ij0w1qPJw_SvyNYCnK');
 const status=document.getElementById('status'),review=document.getElementById('review'),summary=document.getElementById('summary');
 function el(tag,text){const x=document.createElement(tag);if(text!==undefined)x.textContent=String(text??'');return x}
-function math(parent,text){const s=String(text??'');const re=/(\\\([\s\S]*?\\\)|\\\[[\s\S]*?\\\])/g;let start=0,m;while((m=re.exec(s))){if(m.index>start)parent.append(document.createTextNode(s.slice(start,m.index)));const x=el('span',m[0]);x.className='math';parent.append(x);start=re.lastIndex}if(start<s.length)parent.append(document.createTextNode(s.slice(start)))}
+function math(parent,text){const s=String(text??'').replace(/\bsqrt\s*\(([^()]+)\)/gi,(_,inner)=>'\\(\\sqrt{'+inner+'}\\)');const re=/(\\\([\s\S]*?\\\)|\\\[[\s\S]*?\\\])/g;let start=0,m;while((m=re.exec(s))){if(m.index>start)parent.append(document.createTextNode(s.slice(start,m.index)));const x=el('span',m[0]);x.className='math';parent.append(x);start=re.lastIndex}if(start<s.length)parent.append(document.createTextNode(s.slice(start)))}
 async function init(){
  const {data:{user},error:authError}=await client.auth.getUser();if(authError||!user)throw Error('Please sign in first.');
  const {data:role,error:roleError}=await client.from('user_roles').select('role').eq('user_id',user.id).single();if(roleError||role?.role!=='student')throw Error('Student access required.');
@@ -28,7 +28,10 @@ async function init(){
  }
  summary.append(el('p',scored===solutions.length?`Correct answers: ${correct} of ${scored}.`:`${solutions.length} solutions released. Your selected answers could not all be matched.`));
  status.textContent='Feedback released. Review the worked solutions below.';
- if(window.MathJax?.typesetPromise)await MathJax.typesetPromise([review]);
+ // MathJax is loaded with defer; wait for it before showing raw TeX as finished.
+ for(let n=0;n<60&&!window.MathJax?.typesetPromise;n++)await new Promise(r=>setTimeout(r,100));
+ if(window.MathJax?.typesetPromise){try{await MathJax.typesetPromise([review])}catch(e){status.textContent='Mathematical notation could not be rendered: '+e.message}}
+ else status.textContent='Mathematical notation library did not load. Refresh the page.';
 }
 init().catch(e=>{status.textContent=e.message});
 </script></body></html>
