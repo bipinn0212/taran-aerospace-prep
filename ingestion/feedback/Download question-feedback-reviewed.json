@@ -1,0 +1,546 @@
+{
+  "feedback_format_version": "1.0",
+  "exam_title": "Physics Practice Level 4 - 60 minutes - 2026-12-30",
+  "questions": [
+    {
+      "question_position": 1,
+      "solution_steps": [
+        "The first section removes speed squared by 2(0.20)(10)(10)=40.",
+        "At the boundary, v²=144-40=104.",
+        "On the second section, d=104/[2(0.40)(10)]=13."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "B": "This gives 8 m, whereas the independent calculation gives 13 m.",
+        "C": "This gives 26 m, whereas the independent calculation gives 13 m.",
+        "D": "This gives 36 m, whereas the independent calculation gives 13 m."
+      },
+      "common_mistakes": [
+        "Using the first friction coefficient throughout."
+      ],
+      "key_takeaway": "Apply energy or v² changes piecewise."
+    },
+    {
+      "question_position": 2,
+      "solution_steps": [
+        "Down-slope gravity is mg sin30°=20 N.",
+        "Friction is 0.20mg cos30°=6.928 N.",
+        "Net force is 40-20-6.928=13.072 N; acceleration is 3.268 m/s²."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "This gives 2.5 m/s², whereas the independent calculation gives 3.268 m/s².",
+        "B": "This gives 5 m/s², whereas the independent calculation gives 3.268 m/s².",
+        "C": "This gives 0.5 m/s², whereas the independent calculation gives 3.268 m/s²."
+      },
+      "common_mistakes": [
+        "Forgetting the normal force uses cos30°."
+      ],
+      "key_takeaway": "Resolve forces along and normal to an incline."
+    },
+    {
+      "question_position": 3,
+      "solution_steps": [
+        "Friction on the table block is 0.25(2)(10)=5 N.",
+        "The driving force on the system is 30-5=25 N.",
+        "Total mass is 5 kg, giving a=25/5=5 m/s²."
+      ],
+      "faster_method": "Treat both masses as one system so tension cancels.",
+      "option_elimination": {
+        "A": "This gives 6 m/s², whereas the independent calculation gives 5 m/s².",
+        "B": "This gives 4 m/s², whereas the independent calculation gives 5 m/s².",
+        "D": "This gives 2 m/s², whereas the independent calculation gives 5 m/s²."
+      },
+      "common_mistakes": [
+        "Dividing by the hanging mass only."
+      ],
+      "key_takeaway": "Internal tension cancels in a whole-system force balance."
+    },
+    {
+      "question_position": 4,
+      "solution_steps": [
+        "Reaction distance is 20(0.75)=15 m.",
+        "Braking deceleration is 0.50(10)=5 m/s².",
+        "Braking distance is 20²/(2·5)=40 m; total is 55 m."
+      ],
+      "faster_method": "Add reaction distance to v²/(2μg).",
+      "option_elimination": {
+        "A": "This gives 40 m, whereas the independent calculation gives 55 m.",
+        "C": "This gives 15 m, whereas the independent calculation gives 55 m.",
+        "D": "This gives 80 m, whereas the independent calculation gives 55 m."
+      },
+      "common_mistakes": [
+        "Reporting braking distance only."
+      ],
+      "key_takeaway": "Stopping distance includes reaction and braking."
+    },
+    {
+      "question_position": 5,
+      "solution_steps": [
+        "Friction is 0.40(5)(10)=20 N.",
+        "Net force 10 N gives a=2 m/s².",
+        "v²=2²+2(2)(4)=20, so v=√20≈4.472 m/s."
+      ],
+      "faster_method": "Use work-energy: net work is 10·4=40 J.",
+      "option_elimination": {
+        "B": "This gives 2 m/s, whereas the independent calculation gives 4.472 m/s.",
+        "C": "This gives 6 m/s, whereas the independent calculation gives 4.472 m/s.",
+        "D": "This gives 5.292 m/s, whereas the independent calculation gives 4.472 m/s."
+      },
+      "common_mistakes": [
+        "Adding speed and acceleration without squaring."
+      ],
+      "key_takeaway": "Net work changes kinetic energy."
+    },
+    {
+      "question_position": 6,
+      "solution_steps": [
+        "Initial gravitational energy is 2(10)(5)=100 J.",
+        "Final kinetic energy is 100-20=80 J.",
+        "v=√(2·80/2)=√80≈8.944 m/s."
+      ],
+      "faster_method": "Compute available energy before solving for speed.",
+      "option_elimination": {
+        "A": "This gives 10 m/s, whereas the independent calculation gives 8.944 m/s.",
+        "B": "This gives 8 m/s, whereas the independent calculation gives 8.944 m/s.",
+        "C": "This gives 6.325 m/s, whereas the independent calculation gives 8.944 m/s."
+      },
+      "common_mistakes": [
+        "Treating dissipated energy as added energy."
+      ],
+      "key_takeaway": "Account for non-conservative work in energy balances."
+    },
+    {
+      "question_position": 7,
+      "solution_steps": [
+        "Spring energy is (1/2)(200)(0.30²)=9 J.",
+        "At release this equals (1/2)(0.50)v².",
+        "Thus v²=36 and v=6 m/s."
+      ],
+      "faster_method": "Equate kx² and mv² directly after cancelling halves.",
+      "option_elimination": {
+        "A": "This gives 3 m/s, whereas the independent calculation gives 6 m/s.",
+        "B": "This gives 9 m/s, whereas the independent calculation gives 6 m/s.",
+        "D": "This gives 12 m/s, whereas the independent calculation gives 6 m/s."
+      },
+      "common_mistakes": [
+        "Using spring energy kx rather than kx²/2."
+      ],
+      "key_takeaway": "Elastic energy scales with compression squared."
+    },
+    {
+      "question_position": 8,
+      "solution_steps": [
+        "Vertical drop is L(1-cos60°)=2(0.5)=1 m.",
+        "mgh=(1/2)mv².",
+        "v=√(2·10·1)=√20≈4.472 m/s."
+      ],
+      "faster_method": "Find the height change geometrically first.",
+      "option_elimination": {
+        "A": "This gives 6.325 m/s, whereas the independent calculation gives 4.472 m/s.",
+        "C": "This gives 3.162 m/s, whereas the independent calculation gives 4.472 m/s.",
+        "D": "This gives 10 m/s, whereas the independent calculation gives 4.472 m/s."
+      },
+      "common_mistakes": [
+        "Using the string length as the vertical drop."
+      ],
+      "key_takeaway": "Energy depends on vertical height change."
+    },
+    {
+      "question_position": 9,
+      "solution_steps": [
+        "Initial kinetic energy is 32 J.",
+        "Resistance dissipates 3(4)=12 J.",
+        "Remaining 20 J is mgh, giving h=2 m."
+      ],
+      "faster_method": "Subtract resistive work before converting energy to height.",
+      "option_elimination": {
+        "B": "This gives 3.2 m, whereas the independent calculation gives 2 m.",
+        "C": "This gives 1.2 m, whereas the independent calculation gives 2 m.",
+        "D": "This gives 4.4 m, whereas the independent calculation gives 2 m."
+      },
+      "common_mistakes": [
+        "Ignoring resistive work."
+      ],
+      "key_takeaway": "Work done against resistance reduces height gain."
+    },
+    {
+      "question_position": 10,
+      "solution_steps": [
+        "Potential energy decrease is 2(10)(3)=60 J.",
+        "Final kinetic energy is (1/2)(2)(6²)=36 J.",
+        "Dissipated energy is 60-36=24 J."
+      ],
+      "faster_method": "Compare lost potential with gained kinetic energy.",
+      "option_elimination": {
+        "A": "This gives 36 J, whereas the independent calculation gives 24 J.",
+        "B": "This gives 60 J, whereas the independent calculation gives 24 J.",
+        "C": "This gives 12 J, whereas the independent calculation gives 24 J."
+      },
+      "common_mistakes": [
+        "Equating energy lost to final kinetic energy."
+      ],
+      "key_takeaway": "Energy dissipated is the mechanical energy deficit."
+    },
+    {
+      "question_position": 11,
+      "solution_steps": [
+        "Required radial force is mv²/r.",
+        "Maximum static friction is μmg.",
+        "μ≥v²/(rg)=225/500=0.45."
+      ],
+      "faster_method": "Mass cancels in μ=v²/(rg).",
+      "option_elimination": {
+        "A": "This gives 0.3 dimensionless, whereas the independent calculation gives 0.45 dimensionless.",
+        "B": "This gives 0.9 dimensionless, whereas the independent calculation gives 0.45 dimensionless.",
+        "D": "This gives 0.225 dimensionless, whereas the independent calculation gives 0.45 dimensionless."
+      },
+      "common_mistakes": [
+        "Using kinetic friction or forgetting to square speed."
+      ],
+      "key_takeaway": "Tyre-road static friction supplies centripetal force."
+    },
+    {
+      "question_position": 12,
+      "solution_steps": [
+        "Vertical force balance gives N cosθ=mg.",
+        "Radial force balance gives N sinθ=mv²/r.",
+        "Divide: tanθ=v²/(rg)=400/800=0.5."
+      ],
+      "faster_method": "Divide radial by vertical equations to eliminate N.",
+      "option_elimination": {
+        "A": "This gives 0.25 dimensionless, whereas the independent calculation gives 0.5 dimensionless.",
+        "C": "This gives 2 dimensionless, whereas the independent calculation gives 0.5 dimensionless.",
+        "D": "This gives 4 dimensionless, whereas the independent calculation gives 0.5 dimensionless."
+      },
+      "common_mistakes": [
+        "Using sinθ instead of tanθ."
+      ],
+      "key_takeaway": "Bank angle follows from simultaneous radial and vertical balance."
+    },
+    {
+      "question_position": 13,
+      "solution_steps": [
+        "Initial force is mv²/r=0.5(16)/2=4 N.",
+        "Doubled speed multiplies force by four, so new force is 16 N.",
+        "Increase is 16-4=12 N."
+      ],
+      "faster_method": "Force scales as v² at fixed radius.",
+      "option_elimination": {
+        "B": "This gives 4 N, whereas the independent calculation gives 12 N.",
+        "C": "This gives 8 N, whereas the independent calculation gives 12 N.",
+        "D": "This gives 16 N, whereas the independent calculation gives 12 N."
+      },
+      "common_mistakes": [
+        "Reporting the new force rather than the increase."
+      ],
+      "key_takeaway": "Centripetal force is quadratic in speed."
+    },
+    {
+      "question_position": 14,
+      "solution_steps": [
+        "At the crest, mg-N=mv²/r.",
+        "Thus N/(mg)=1-v²/(rg).",
+        "N/(mg)=1-100/200=0.5."
+      ],
+      "faster_method": "Use apparent-weight ratio 1-v²/(rg).",
+      "option_elimination": {
+        "A": "This gives 1.5 dimensionless, whereas the independent calculation gives 0.5 dimensionless.",
+        "B": "This gives 1 dimensionless, whereas the independent calculation gives 0.5 dimensionless.",
+        "C": "This gives 0 dimensionless, whereas the independent calculation gives 0.5 dimensionless."
+      },
+      "common_mistakes": [
+        "Adding centripetal force to weight at the crest."
+      ],
+      "key_takeaway": "The inward radial direction determines force signs."
+    },
+    {
+      "question_position": 15,
+      "solution_steps": [
+        "Angular speed is ω=2πf=4π rad/s.",
+        "Centripetal force is mrω².",
+        "F=0.20(0.50)(16π²)=1.6π²≈15.79 N."
+      ],
+      "faster_method": "Use F=mr(2πf)² without converting to linear speed.",
+      "option_elimination": {
+        "A": "This gives 3.16 N, whereas the independent calculation gives 15.79 N.",
+        "B": "This gives 7.9 N, whereas the independent calculation gives 15.79 N.",
+        "D": "This gives 31.58 N, whereas the independent calculation gives 15.79 N."
+      },
+      "common_mistakes": [
+        "Treating frequency in Hz as angular speed in rad/s."
+      ],
+      "key_takeaway": "Convert revolutions per second to angular speed."
+    },
+    {
+      "question_position": 16,
+      "solution_steps": [
+        "Parallel equivalent is (3·6)/(3+6)=2 Ω.",
+        "Total resistance is 2+2=4 Ω.",
+        "Current is 12/4=3 A."
+      ],
+      "faster_method": "Recognise 3 Ω parallel 6 Ω equals 2 Ω.",
+      "option_elimination": {
+        "A": "This gives 2 A, whereas the independent calculation gives 3 A.",
+        "C": "This gives 4 A, whereas the independent calculation gives 3 A.",
+        "D": "This gives 6 A, whereas the independent calculation gives 3 A."
+      },
+      "common_mistakes": [
+        "Adding all three resistors in series."
+      ],
+      "key_takeaway": "Reduce parallel branches before series components."
+    },
+    {
+      "question_position": 17,
+      "solution_steps": [
+        "Current is 12/(4+8)=1 A.",
+        "Power in 8 Ω is I²R.",
+        "P=1²(8)=8 W."
+      ],
+      "faster_method": "Compute current once, then I²R.",
+      "option_elimination": {
+        "B": "This gives 12 W, whereas the independent calculation gives 8 W.",
+        "C": "This gives 16 W, whereas the independent calculation gives 8 W.",
+        "D": "This gives 4 W, whereas the independent calculation gives 8 W."
+      },
+      "common_mistakes": [
+        "Using total circuit power for one resistor."
+      ],
+      "key_takeaway": "Series elements share current but not power."
+    },
+    {
+      "question_position": 18,
+      "solution_steps": [
+        "Total resistance is 1+4=5 Ω.",
+        "Current is 10/5=2 A.",
+        "Terminal voltage is IR=2(4)=8 V."
+      ],
+      "faster_method": "Use voltage divider 10·4/(1+4).",
+      "option_elimination": {
+        "A": "This gives 10 V, whereas the independent calculation gives 8 V.",
+        "B": "This gives 2 V, whereas the independent calculation gives 8 V.",
+        "C": "This gives 12 V, whereas the independent calculation gives 8 V."
+      },
+      "common_mistakes": [
+        "Assuming terminal voltage equals emf under load."
+      ],
+      "key_takeaway": "Internal resistance causes a voltage drop."
+    },
+    {
+      "question_position": 19,
+      "solution_steps": [
+        "Equivalent resistance is (6·3)/(6+3)=2 Ω.",
+        "Total current is 12/2=6 A.",
+        "Total power is VI=12(6)=72 W."
+      ],
+      "faster_method": "Add branch powers 12²/6+12²/3.",
+      "option_elimination": {
+        "A": "This gives 48 W, whereas the independent calculation gives 72 W.",
+        "B": "This gives 24 W, whereas the independent calculation gives 72 W.",
+        "D": "This gives 96 W, whereas the independent calculation gives 72 W."
+      },
+      "common_mistakes": [
+        "Using the series resistance."
+      ],
+      "key_takeaway": "Parallel branches have equal voltage."
+    },
+    {
+      "question_position": 20,
+      "solution_steps": [
+        "Convert capacitance: 200 μF=2×10⁻⁴ F.",
+        "Use E=(1/2)CV².",
+        "E=0.5(2×10⁻⁴)(100)=0.01 J=10 mJ."
+      ],
+      "faster_method": "Use 1/2 CV² and convert J to mJ.",
+      "option_elimination": {
+        "A": "This gives 20 mJ, whereas the independent calculation gives 10 mJ.",
+        "C": "This gives 1 mJ, whereas the independent calculation gives 10 mJ.",
+        "D": "This gives 100 mJ, whereas the independent calculation gives 10 mJ."
+      },
+      "common_mistakes": [
+        "Forgetting the factor one-half or micro prefix."
+      ],
+      "key_takeaway": "Capacitor energy scales with voltage squared."
+    },
+    {
+      "question_position": 21,
+      "solution_steps": [
+        "Allowed frequencies are f_n=nv/(2L).",
+        "Fundamental is 120/(2.4)=50 Hz.",
+        "Third harmonic is 3(50)=150 Hz."
+      ],
+      "faster_method": "Multiply the fundamental by harmonic number.",
+      "option_elimination": {
+        "B": "This gives 50 Hz, whereas the independent calculation gives 150 Hz.",
+        "C": "This gives 100 Hz, whereas the independent calculation gives 150 Hz.",
+        "D": "This gives 300 Hz, whereas the independent calculation gives 150 Hz."
+      },
+      "common_mistakes": [
+        "Confusing the third harmonic with the fundamental."
+      ],
+      "key_takeaway": "Fixed-end strings support integer harmonics."
+    },
+    {
+      "question_position": 22,
+      "solution_steps": [
+        "A closed-open pipe has a quarter-wavelength fundamental.",
+        "λ=4L=3.4 m.",
+        "f=v/λ=340/3.4=100 Hz."
+      ],
+      "faster_method": "Use f₁=v/(4L).",
+      "option_elimination": {
+        "A": "This gives 200 Hz, whereas the independent calculation gives 100 Hz.",
+        "B": "This gives 400 Hz, whereas the independent calculation gives 100 Hz.",
+        "C": "This gives 50 Hz, whereas the independent calculation gives 100 Hz."
+      },
+      "common_mistakes": [
+        "Applying the open-open half-wavelength condition."
+      ],
+      "key_takeaway": "End conditions set the fundamental wavelength."
+    },
+    {
+      "question_position": 23,
+      "solution_steps": [
+        "Beat frequency is the absolute frequency difference.",
+        "|446-440|=6 Hz.",
+        "The amplitude envelope repeats 6 times per second."
+      ],
+      "faster_method": "Subtract nearby frequencies.",
+      "option_elimination": {
+        "A": "This gives 886 Hz, whereas the independent calculation gives 6 Hz.",
+        "B": "This gives 443 Hz, whereas the independent calculation gives 6 Hz.",
+        "D": "This gives 3 Hz, whereas the independent calculation gives 6 Hz."
+      },
+      "common_mistakes": [
+        "Adding the frequencies instead of subtracting."
+      ],
+      "key_takeaway": "Beats arise from interference of nearby frequencies."
+    },
+    {
+      "question_position": 24,
+      "solution_steps": [
+        "The wave speed remains 30 m/s in the same non-dispersive medium.",
+        "Use λ=v/f.",
+        "New wavelength is 30/10=3 m."
+      ],
+      "faster_method": "Doubling frequency halves wavelength at fixed speed.",
+      "option_elimination": {
+        "A": "This gives 6 m, whereas the independent calculation gives 3 m.",
+        "C": "This gives 1.5 m, whereas the independent calculation gives 3 m.",
+        "D": "This gives 15 m, whereas the independent calculation gives 3 m."
+      },
+      "common_mistakes": [
+        "Assuming wavelength is unchanged when frequency doubles."
+      ],
+      "key_takeaway": "Wave speed links wavelength and frequency."
+    },
+    {
+      "question_position": 25,
+      "solution_steps": [
+        "Four antinodes mean the fourth harmonic, n=4.",
+        "λ=2L/n=4/4=1 m.",
+        "f=v/λ=80 Hz."
+      ],
+      "faster_method": "Use f_n=nv/(2L).",
+      "option_elimination": {
+        "B": "This gives 20 Hz, whereas the independent calculation gives 80 Hz.",
+        "C": "This gives 40 Hz, whereas the independent calculation gives 80 Hz.",
+        "D": "This gives 160 Hz, whereas the independent calculation gives 80 Hz."
+      },
+      "common_mistakes": [
+        "Counting nodes instead of antinodes."
+      ],
+      "key_takeaway": "Each harmonic number equals the number of antinodes."
+    },
+    {
+      "question_position": 26,
+      "solution_steps": [
+        "Initial momentum is 2(6)=12 kg m/s.",
+        "Final mass is 2+4=6 kg.",
+        "Conservation of momentum gives v=12/6=2 m/s."
+      ],
+      "faster_method": "Total momentum divided by total mass.",
+      "option_elimination": {
+        "A": "This gives 3 m/s, whereas the independent calculation gives 2 m/s.",
+        "B": "This gives 6 m/s, whereas the independent calculation gives 2 m/s.",
+        "C": "This gives 4 m/s, whereas the independent calculation gives 2 m/s."
+      },
+      "common_mistakes": [
+        "Conserving kinetic energy in a sticking collision."
+      ],
+      "key_takeaway": "Momentum is conserved in an isolated inelastic collision."
+    },
+    {
+      "question_position": 27,
+      "solution_steps": [
+        "Take initial velocity as +10 m/s and final as -8 m/s.",
+        "Impulse magnitude is 0.20|(-8)-10|=3.6 N s.",
+        "Average force is 3.6/0.020=180 N."
+      ],
+      "faster_method": "Use the sum of speed magnitudes for reversal.",
+      "option_elimination": {
+        "A": "This gives 20 N, whereas the independent calculation gives 180 N.",
+        "B": "This gives 100 N, whereas the independent calculation gives 180 N.",
+        "D": "This gives 90 N, whereas the independent calculation gives 180 N."
+      },
+      "common_mistakes": [
+        "Subtracting speed magnitudes instead of accounting for direction."
+      ],
+      "key_takeaway": "Momentum is a vector; reversal increases impulse."
+    },
+    {
+      "question_position": 28,
+      "solution_steps": [
+        "In a one-dimensional elastic collision of equal masses, velocities exchange.",
+        "The initially moving cart transfers its 4 m/s velocity to the stationary cart.",
+        "The first cart therefore stops."
+      ],
+      "faster_method": "Recognise equal-mass elastic velocity exchange.",
+      "option_elimination": {
+        "A": "This gives 2 m/s, whereas the independent calculation gives 0 m/s.",
+        "C": "This gives 4 m/s, whereas the independent calculation gives 0 m/s.",
+        "D": "This gives 8 m/s, whereas the independent calculation gives 0 m/s."
+      },
+      "common_mistakes": [
+        "Treating the collision as perfectly inelastic."
+      ],
+      "key_takeaway": "Elastic equal-mass head-on collisions exchange velocities."
+    },
+    {
+      "question_position": 29,
+      "solution_steps": [
+        "Impulse is area under force-time curve.",
+        "Triangle area is (1/2)(2)(12)=12 N s.",
+        "Δv=J/m=12/3=4 m/s."
+      ],
+      "faster_method": "Use the triangular area directly.",
+      "option_elimination": {
+        "B": "This gives 8 m/s, whereas the independent calculation gives 4 m/s.",
+        "C": "This gives 2 m/s, whereas the independent calculation gives 4 m/s.",
+        "D": "This gives 12 m/s, whereas the independent calculation gives 4 m/s."
+      },
+      "common_mistakes": [
+        "Using rectangle area rather than triangle area."
+      ],
+      "key_takeaway": "Impulse is the area under a force-time graph."
+    },
+    {
+      "question_position": 30,
+      "solution_steps": [
+        "Initial momentum is 2(5)+3(-2)=4 kg m/s.",
+        "Combined mass is 5 kg.",
+        "Common velocity is 4/5=+0.8 m/s."
+      ],
+      "faster_method": "Use signed momenta before dividing by combined mass.",
+      "option_elimination": {
+        "A": "This gives 3.2 m/s, whereas the independent calculation gives 0.8 m/s.",
+        "B": "This gives 1.6 m/s, whereas the independent calculation gives 0.8 m/s.",
+        "C": "This gives -0.8 m/s, whereas the independent calculation gives 0.8 m/s."
+      },
+      "common_mistakes": [
+        "Adding the opposing momenta as positive."
+      ],
+      "key_takeaway": "Choose a sign convention for momentum conservation."
+    }
+  ]
+}
