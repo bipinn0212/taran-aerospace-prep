@@ -1,0 +1,642 @@
+{
+  "schema_version": "1.0",
+  "exam": {
+    "title": "Advanced Mathematics Selection Practice 45 | TU Delft Aerospace Preparation | Unofficial Original",
+    "subject": "Maths",
+    "duration_minutes": 60,
+    "feedback_mode": "delayed",
+    "difficulty": "advanced"
+  },
+  "questions": [
+    {
+      "position": 1,
+      "subject": "Maths",
+      "topic": "Algebra, equations and inequalities",
+      "question_text": "For which real values of \\(a\\) does \\(|x-1|+|x+1|=a x\\) have exactly one real solution?",
+      "options": {
+        "A": "\\(0<|a|<2\\)",
+        "B": "\\(|a|>2\\)",
+        "C": "\\(|a|=2\\)",
+        "D": "\\(a=0\\)"
+      },
+      "correct_option": "B",
+      "worked_solution": "For \\(|x|\\leq1\\), the left side is \\(2\\), so \\(x=2/a\\) lies in this interval only if \\(|a|\\geq2\\). For \\(x>1\\), the equation is \\(2x=ax\\), impossible for \\(a\\neq2\\); at \\(a=2\\), infinitely many \\(x>1\\) solve it. Similarly \\(a=-2\\) gives infinitely many \\(x<-1\\). For \\(|a|>2\\), exactly one central solution exists; for \\(|a|<2\\), none exists."
+    },
+    {
+      "position": 2,
+      "subject": "Maths",
+      "topic": "Algebra, equations and inequalities",
+      "question_text": "The quadratic \\(x^2-2tx+t+2\\) is positive for every real \\(x\\). Which condition on real \\(t\\) is correct?",
+      "options": {
+        "A": "\\(1-\\sqrt3<t<1+\\sqrt3\\)",
+        "B": "\\(-1<t<2\\)",
+        "C": "\\(t<-1\\text{ or }t>2\\)",
+        "D": "\\(-1\\leq t\\leq2\\)"
+      },
+      "correct_option": "B",
+      "worked_solution": "A monic quadratic is strictly positive for all real \\(x\\) exactly when its discriminant is negative. Here \\(\\Delta=4t^2-4(t+2)=4(t^2-t-2)\\). Factor \\((t-2)(t+1)<0\\), giving \\(-1<t<2\\)."
+    },
+    {
+      "position": 3,
+      "subject": "Maths",
+      "topic": "Algebra, equations and inequalities",
+      "question_text": "Let \\(p\\) and \\(q\\) be distinct real roots of \\(x^2-3x+1=0\\). What is \\(p^4+q^4\\)?",
+      "options": {
+        "A": "\\(47\\)",
+        "B": "\\(81\\)",
+        "C": "\\(49\\)",
+        "D": "\\(45\\)"
+      },
+      "correct_option": "A",
+      "worked_solution": "Vieta gives \\(p+q=3\\) and \\(pq=1\\). Thus \\(p^2+q^2=(p+q)^2-2pq=7\\). Square again: \\(p^4+q^4=7^2-2p^2q^2=49-2=47\\)."
+    },
+    {
+      "position": 4,
+      "subject": "Maths",
+      "topic": "Algebra, equations and inequalities",
+      "question_text": "For real \\(x\\neq1\\), what is the solution set of \\(\\frac{x^2-4x+3}{x-1}=|x-3|\\)?",
+      "options": {
+        "A": "\\(x\\geq3\\)",
+        "B": "\\(x\\geq1\\)",
+        "C": "\\(x\\leq3\\)",
+        "D": "\\(x>3\\)"
+      },
+      "correct_option": "A",
+      "worked_solution": "Factor the numerator as \\((x-1)(x-3)\\). Because \\(x\\neq1\\), the equation reduces to \\(x-3=|x-3|\\). This holds for every \\(x\\geq3\\), so the solution set is the interval \\(x\\geq3\\)."
+    },
+    {
+      "position": 5,
+      "subject": "Maths",
+      "topic": "Algebra, equations and inequalities",
+      "question_text": "The equation \\(x^2+bx+c=0\\) has two real roots whose squares sum to \\(10\\) and whose product is \\(3\\). What are the possible values of \\(b^2\\)?",
+      "options": {
+        "A": "\\(4\\)",
+        "B": "\\(10\\)",
+        "C": "\\(4\\text{ or }16\\)",
+        "D": "\\(16\\)"
+      },
+      "correct_option": "D",
+      "worked_solution": "If roots are \\(r,s\\), then \\(rs=3\\) and \\(r^2+s^2=10\\). Consequently \\((r+s)^2=r^2+s^2+2rs=16\\). By Vieta \\(b=-(r+s)\\), hence \\(b^2=16\\)."
+    },
+    {
+      "position": 6,
+      "subject": "Maths",
+      "topic": "Algebra, equations and inequalities",
+      "question_text": "For positive \\(x,y\\) with \\(xy=1\\), what is the minimum of \\(\\frac{x^2+4}{x}+\\frac{y^2+1}{y}\\)?",
+      "options": {
+        "A": "\\(4\\)",
+        "B": "\\(2\\sqrt{10}\\)",
+        "C": "\\(5\\)",
+        "D": "\\(6\\)"
+      },
+      "correct_option": "B",
+      "worked_solution": "Use \\(y=1/x\\), yielding \\(x+4/x+1/x+x=2x+5/x\\). AM-GM gives \\(2x+5/x\\geq2\\sqrt{10}\\). Equality occurs at \\(2x=5/x\\), so the lower bound is attained."
+    },
+    {
+      "position": 7,
+      "subject": "Maths",
+      "topic": "Algebra, equations and inequalities",
+      "question_text": "For real \\(a\\), the system \\(x+y=2\\), \\(x^2+y^2=a\\) has exactly one ordered real solution \\((x,y)\\). Find \\(a\\).",
+      "options": {
+        "A": "\\(4\\)",
+        "B": "\\(a>2\\)",
+        "C": "\\(2\\)",
+        "D": "\\(0\\)"
+      },
+      "correct_option": "C",
+      "worked_solution": "From \\((x+y)^2=x^2+y^2+2xy\\), obtain \\(xy=(4-a)/2\\). The ordered solutions correspond to roots of \\(z^2-2z+(4-a)/2=0\\). Exactly one ordered pair occurs when the roots coincide, so \\(x=y=1\\) and \\(a=2\\)."
+    },
+    {
+      "position": 8,
+      "subject": "Maths",
+      "topic": "Algebra, equations and inequalities",
+      "question_text": "For what real \\(k\\) does \\(x^2-(k+1)x+k=0\\) have two distinct roots, both strictly between \\(0\\) and \\(2\\)?",
+      "options": {
+        "A": "\\(0<k<2\\), \\(k\\neq1\\)",
+        "B": "\\(0<k<2\\)",
+        "C": "\\(k>0\\), \\(k\\neq1\\)",
+        "D": "\\(1<k<2\\)"
+      },
+      "correct_option": "A",
+      "worked_solution": "Factor the polynomial as \\((x-1)(x-k)\\). The roots are \\(1\\) and \\(k\\), so both lie strictly in \\((0,2)\\) when \\(0<k<2\\). Distinctness excludes \\(k=1\\)."
+    },
+    {
+      "position": 9,
+      "subject": "Maths",
+      "topic": "Functions, graphs and transformations",
+      "question_text": "Let \\(f(x)=\\frac{x-2}{x+1}\\). For which real \\(x\\) is \\(f(f(x))=x\\), with both compositions defined?",
+      "options": {
+        "A": "\\(x=-2\\)",
+        "B": "\\(x=\\frac{-1\\pm\\sqrt{13}}{2}\\)",
+        "C": "No real \\(x\\)",
+        "D": "\\(x=1\\)"
+      },
+      "correct_option": "C",
+      "worked_solution": "Compute \\(f(f(x))=\\frac{(x-2)/(x+1)-2}{(x-2)/(x+1)+1}=\\frac{-x-4}{2x-1}\\). Equate to \\(x\\): \\(2x^2= -4\\), since the \\(-x\\) terms cancel after multiplying: \\(2x^2-x=-x-4\\). Thus \\(x^2=-2\\), which has no real solution. Excluded points \\(x=-1\\) and \\(x=1/2\\) cannot change this."
+    },
+    {
+      "position": 10,
+      "subject": "Maths",
+      "topic": "Functions, graphs and transformations",
+      "question_text": "A continuous function \\(f\\) is strictly increasing and satisfies \\(f(f(x))=x\\) for every real \\(x\\). What must be true?",
+      "options": {
+        "A": "\\(f\\) is periodic with period \\(2\\)",
+        "B": "\\(f(x)=x\\) for all \\(x\\)",
+        "C": "\\(f\\) has exactly one fixed point",
+        "D": "\\(f(x)=-x\\) for all \\(x\\)"
+      },
+      "correct_option": "B",
+      "worked_solution": "Suppose for some \\(x\\), \\(f(x)>x\\). Strict increase implies \\(f(f(x))>f(x)>x\\), contradicting \\(f(f(x))=x\\). The same argument with reversed inequalities excludes \\(f(x)<x\\), so \\(f(x)=x\\) everywhere."
+    },
+    {
+      "position": 11,
+      "subject": "Maths",
+      "topic": "Functions, graphs and transformations",
+      "question_text": "Let \\(g(x)=\\sqrt{4-x^2}\\) for \\(-2\\leq x\\leq2\\). What is the domain of \\(g(g(x))\\)?",
+      "options": {
+        "A": "\\([0,2]\\)",
+        "B": "\\((-2,2)\\)",
+        "C": "\\([-2,2]\\)",
+        "D": "\\([-2,0]\\)"
+      },
+      "correct_option": "C",
+      "worked_solution": "The inner function requires \\(-2\\leq x\\leq2\\). On this domain, \\(g(x)\\in[0,2]\\). The outer function accepts every input in \\([-2,2]\\), including \\([0,2]\\), so no further restriction occurs."
+    },
+    {
+      "position": 12,
+      "subject": "Maths",
+      "topic": "Functions, graphs and transformations",
+      "question_text": "For \\(f(x)=x^2-4x+1\\), how many distinct real solutions does \\(f(f(x))=-3\\) have?",
+      "options": {
+        "A": "\\(1\\)",
+        "B": "\\(0\\)",
+        "C": "\\(2\\)",
+        "D": "\\(4\\)"
+      },
+      "correct_option": "C",
+      "worked_solution": "Complete the square: \\(f(u)=(u-2)^2-3\\). For \\(f(f(x))=-3\\), the outer square must vanish, so \\(f(x)=2\\). Solve \\(x^2-4x+1=2\\), or \\((x-2)^2=5\\), giving two distinct real solutions."
+    },
+    {
+      "position": 13,
+      "subject": "Maths",
+      "topic": "Functions, graphs and transformations",
+      "question_text": "A cubic polynomial \\(p\\) satisfies \\(p(-x)=-p(x)\\) and \\(p(1)=2\\), \\(p(2)=1\\). Find \\(p(3)\\).",
+      "options": {
+        "A": "\\(-6\\)",
+        "B": "\\(-12\\)",
+        "C": "\\(-24\\)",
+        "D": "\\(-18\\)"
+      },
+      "correct_option": "A",
+      "worked_solution": "Oddness forces \\(p(x)=ax^3+bx\\). Use \\(a+b=2\\) and \\(8a+2b=1\\), so \\(6a=-3\\), hence \\(a=-1/2\\), \\(b=5/2\\). Then \\(p(3)=(-27+15)/2=-6\\)."
+    },
+    {
+      "position": 14,
+      "subject": "Maths",
+      "topic": "Functions, graphs and transformations",
+      "question_text": "The graph of \\(y=f(x)\\) intersects the horizontal line \\(y=2\\) at exactly three distinct points. How many solutions must \\(|f(x)-2|=0\\) have?",
+      "options": {
+        "A": "Exactly three",
+        "B": "At least six",
+        "C": "Exactly one",
+        "D": "Exactly two"
+      },
+      "correct_option": "A",
+      "worked_solution": "Absolute value vanishes exactly when its argument vanishes. Thus \\(|f(x)-2|=0\\) is equivalent to \\(f(x)=2\\). The given horizontal-line intersections are precisely the three solutions."
+    },
+    {
+      "position": 15,
+      "subject": "Maths",
+      "topic": "Differential calculus",
+      "question_text": "For \\(f(x)=x^3-3ax+2\\), where \\(a>0\\), the two stationary values have opposite signs exactly when which condition holds?",
+      "options": {
+        "A": "\\(a=1\\)",
+        "B": "\\(0<a<1\\)",
+        "C": "\\(a>0\\)",
+        "D": "\\(a>1\\)"
+      },
+      "correct_option": "D",
+      "worked_solution": "The stationary points satisfy \\(3x^2-3a=0\\), hence \\(x=\\pm\\sqrt a\\). The stationary values are \\(2\\pm2a^{3/2}\\). Their product is \\(4(1-a^3)\\), negative precisely when \\(a>1\\)."
+    },
+    {
+      "position": 16,
+      "subject": "Maths",
+      "topic": "Differential calculus",
+      "question_text": "A differentiable function satisfies \\(f(0)=1\\), \\(f(1)=2\\). Which conclusion is guaranteed by the mean value theorem, without any other derivative information?",
+      "options": {
+        "A": "\\(f'(x)=1\\) for every \\(x\\in(0,1)\\)",
+        "B": "\\(f'(c)=1\\) for some \\(c\\in(0,1)\\)",
+        "C": "\\(f(x)=x+1\\) throughout \\([0,1]\\)",
+        "D": "\\(f'(x)<1\\) at some point"
+      },
+      "correct_option": "B",
+      "worked_solution": "Differentiability on \\((0,1)\\) and continuity on \\([0,1]\\) allow the mean value theorem. The secant slope is \\((2-1)/(1-0)=1\\). At least one interior point \\(c\\) satisfies \\(f'(c)=1\\); the theorem does not force this everywhere."
+    },
+    {
+      "position": 17,
+      "subject": "Maths",
+      "topic": "Differential calculus",
+      "question_text": "Let \\(f(x)=x^2e^{-x}\\) for \\(x\\geq0\\). At which \\(x\\) does \\(f\\) attain its global maximum?",
+      "options": {
+        "A": "\\(x=2\\)",
+        "B": "No finite maximum",
+        "C": "\\(x=3\\)",
+        "D": "\\(x=1\\)"
+      },
+      "correct_option": "A",
+      "worked_solution": "Differentiate using the product rule: \\(f'(x)=e^{-x}(2x-x^2)\\). The derivative is positive on \\((0,2)\\) and negative for \\(x>2\\). At \\(x=0\\), \\(f=0\\), and as \\(x\\to\\infty\\), \\(f\\to0\\), so \\(x=2\\) is the global maximum."
+    },
+    {
+      "position": 18,
+      "subject": "Maths",
+      "topic": "Differential calculus",
+      "question_text": "A rectangle is inscribed beneath \\(y=9-x^2\\) above the \\(x\\)-axis, with its upper corners at \\((\\pm x,9-x^2)\\). Which width maximises its area?",
+      "options": {
+        "A": "\\(3\\)",
+        "B": "\\(2\\sqrt3\\)",
+        "C": "\\(2\\)",
+        "D": "\\(3\\sqrt2\\)"
+      },
+      "correct_option": "B",
+      "worked_solution": "The width is \\(2x\\) and height \\(9-x^2\\), for \\(0\\leq x\\leq3\\). Area is \\(A(x)=2x(9-x^2)\\), so \\(A'(x)=18-6x^2\\). The interior maximum occurs at \\(x=\\sqrt3\\), giving width \\(2\\sqrt3\\); endpoint areas vanish."
+    },
+    {
+      "position": 19,
+      "subject": "Maths",
+      "topic": "Differential calculus",
+      "question_text": "For \\(x>0\\), the tangent to \\(y=\\ln x\\) at \\(x=a\\) passes through the origin. Find \\(a\\).",
+      "options": {
+        "A": "No such positive \\(a\\)",
+        "B": "\\(e^2\\)",
+        "C": "\\(1\\)",
+        "D": "\\(e\\)"
+      },
+      "correct_option": "D",
+      "worked_solution": "The tangent at \\(x=a\\) is \\(y=\\ln a+(x-a)/a\\). At the origin its height is \\(\\ln a-1\\). Setting this to zero gives \\(\\ln a=1\\), so \\(a=e\\)."
+    },
+    {
+      "position": 20,
+      "subject": "Maths",
+      "topic": "Differential calculus",
+      "question_text": "A differentiable function \\(f\\) satisfies \\(f(x)+xf(x)^2=1\\) near \\(x=0\\), with \\(f(0)=1\\). What is \\(f'(0)\\)?",
+      "options": {
+        "A": "\\(-2\\)",
+        "B": "\\(0\\)",
+        "C": "\\(-1\\)",
+        "D": "\\(1\\)"
+      },
+      "correct_option": "C",
+      "worked_solution": "Differentiate implicitly: \\(f'+f^2+2xff'=0\\). Collect derivative terms: \\(f'(1+2xf)=-f^2\\). At \\(x=0\\) and \\(f(0)=1\\), obtain \\(f'(0)=-1\\)."
+    },
+    {
+      "position": 21,
+      "subject": "Maths",
+      "topic": "Differential calculus",
+      "question_text": "For \\(f(x)=\\frac{x}{x^2+1}\\), how many real points satisfy \\(f''(x)=0\\)?",
+      "options": {
+        "A": "\\(3\\)",
+        "B": "\\(1\\)",
+        "C": "\\(2\\)",
+        "D": "\\(4\\)"
+      },
+      "correct_option": "A",
+      "worked_solution": "Differentiate: \\(f'(x)=(1-x^2)/(1+x^2)^2\\). Differentiate again: \\(f''(x)=2x(x^2-3)/(1+x^2)^3\\). The numerator vanishes at \\(x=0\\) and \\(x=\\pm\\sqrt3\\), three distinct real points."
+    },
+    {
+      "position": 22,
+      "subject": "Maths",
+      "topic": "Differential calculus",
+      "question_text": "A differentiable function has \\(f'(x)=x(x-2)^2\\). Which statement about \\(x=2\\) is correct?",
+      "options": {
+        "A": "It is stationary but not a local extremum.",
+        "B": "It is a local maximum.",
+        "C": "It is not stationary.",
+        "D": "It is a local minimum."
+      },
+      "correct_option": "A",
+      "worked_solution": "At \\(x=2\\), the derivative vanishes. For \\(x\\) near \\(2\\) on either side, \\(x>0\\) and \\((x-2)^2>0\\), so \\(f'(x)>0\\). The function increases through the stationary point, without a sign change in its derivative."
+    },
+    {
+      "position": 23,
+      "subject": "Maths",
+      "topic": "Differential calculus",
+      "question_text": "A point moves on \\(y=x^2\\) with \\(x>0\\) and constant horizontal speed \\(dx/dt=2\\). At what \\(x\\) is its total speed \\(2\\sqrt5\\)?",
+      "options": {
+        "A": "\\(1\\)",
+        "B": "\\(1/2\\)",
+        "C": "\\(2\\)",
+        "D": "\\(\\sqrt5\\)"
+      },
+      "correct_option": "A",
+      "worked_solution": "By the chain rule, \\(dy/dt=2x(dx/dt)=4x\\). The speed is \\(\\sqrt{(dx/dt)^2+(dy/dt)^2}=\\sqrt{4+16x^2}\\). Set its square to \\(20\\): \\(4+16x^2=20\\), hence \\(x=1\\) because \\(x>0\\)."
+    },
+    {
+      "position": 24,
+      "subject": "Maths",
+      "topic": "Integral calculus",
+      "question_text": "For \\(a>0\\), evaluate \\(\\int_0^a |x-a/2|\\,dx\\).",
+      "options": {
+        "A": "\\(a^2/8\\)",
+        "B": "\\(a^2/2\\)",
+        "C": "\\(a^2\\)",
+        "D": "\\(a^2/4\\)"
+      },
+      "correct_option": "D",
+      "worked_solution": "The graph is a V-shape with zero at \\(x=a/2\\). Each half is a triangle of base \\(a/2\\) and height \\(a/2\\). The two areas sum to \\(2\\cdot(a/2)(a/2)/2=a^2/4\\)."
+    },
+    {
+      "position": 25,
+      "subject": "Maths",
+      "topic": "Integral calculus",
+      "question_text": "Find \\(\\int_0^1 \\frac{2x}{(1+x^2)^2}\\,dx\\).",
+      "options": {
+        "A": "\\(1\\)",
+        "B": "\\(1/2\\)",
+        "C": "\\(1/4\\)",
+        "D": "\\(\\ln2\\)"
+      },
+      "correct_option": "B",
+      "worked_solution": "Set \\(u=1+x^2\\), so \\(du=2x\\,dx\\). The bounds become \\(u=1\\) and \\(u=2\\). Integrate \\(\\int_1^2u^{-2}\\,du=[-u^{-1}]_1^2=1/2\\)."
+    },
+    {
+      "position": 26,
+      "subject": "Maths",
+      "topic": "Integral calculus",
+      "question_text": "A continuous function satisfies \\(\\int_0^x f(t)\\,dt=x^2f(x)\\) for all \\(x\\in[0,1]\\). What is \\(f(0)\\)?",
+      "options": {
+        "A": "\\(0\\)",
+        "B": "\\(-1\\)",
+        "C": "Not determined",
+        "D": "\\(1\\)"
+      },
+      "correct_option": "A",
+      "worked_solution": "At \\(x=0\\), the integral and right side both vanish, so direct substitution alone gives no information. For \\(x>0\\), the mean-value theorem for integrals gives \\(\\int_0^x f(t)\\,dt=x f(c_x)\\) for some \\(c_x\\in(0,x)\\). Thus \\(f(c_x)=x f(x)\\). As \\(x\\to0^+\\), continuity gives \\(f(0)=0\\)."
+    },
+    {
+      "position": 27,
+      "subject": "Maths",
+      "topic": "Integral calculus",
+      "question_text": "For \\(f(x)=x^3-x\\), evaluate \\(\\int_{-1}^1 |f(x)|\\,dx\\).",
+      "options": {
+        "A": "\\(2\\)",
+        "B": "\\(0\\)",
+        "C": "\\(1\\)",
+        "D": "\\(1/2\\)"
+      },
+      "correct_option": "D",
+      "worked_solution": "The function is odd, so its signed integral over \\([-1,1]\\) is zero, but the absolute integral is not. On \\((0,1)\\), \\(x^3-x<0\\), hence \\(|f(x)|=x-x^3\\). By symmetry the integral is \\(2\\int_0^1(x-x^3)\\,dx=2(1/2-1/4)=1/2\\)."
+    },
+    {
+      "position": 28,
+      "subject": "Maths",
+      "topic": "Integral calculus",
+      "question_text": "Let \\(F(x)=\\int_x^{x^2} (1+t^2)\\,dt\\). Find \\(F'(1)\\).",
+      "options": {
+        "A": "\\(6\\)",
+        "B": "\\(2\\)",
+        "C": "\\(4\\)",
+        "D": "\\(0\\)"
+      },
+      "correct_option": "B",
+      "worked_solution": "Use Leibniz differentiation for variable endpoints. \\(F'(x)=2x(1+x^4)-(1+x^2)\\). At \\(x=1\\), this is \\(2(2)-2=2\\)."
+    },
+    {
+      "position": 29,
+      "subject": "Maths",
+      "topic": "Integral calculus",
+      "question_text": "What is \\(\\int_0^{\\pi/2}\\sin x\\cos^3x\\,dx\\)?",
+      "options": {
+        "A": "\\(1/4\\)",
+        "B": "\\(1/8\\)",
+        "C": "\\(1\\)",
+        "D": "\\(1/2\\)"
+      },
+      "correct_option": "A",
+      "worked_solution": "Substitute \\(u=\\cos x\\), giving \\(du=-\\sin x\\,dx\\). The bounds change from \\(u=1\\) to \\(u=0\\). The integral is \\(-\\int_1^0u^3\\,du=1/4\\)."
+    },
+    {
+      "position": 30,
+      "subject": "Maths",
+      "topic": "Integral calculus",
+      "question_text": "A function \\(f\\) is continuous and satisfies \\(\\int_0^x f(t)\\,dt=\\int_0^x t f(t)\\,dt\\) for every real \\(x\\). What follows?",
+      "options": {
+        "A": "\\(f(1)=0\\) only",
+        "B": "\\(f(x)=x\\)",
+        "C": "\\(f(x)=0\\) for every real \\(x\\)",
+        "D": "\\(f\\) must be constant but not necessarily zero"
+      },
+      "correct_option": "C",
+      "worked_solution": "Differentiate both sides using the fundamental theorem of calculus. This gives \\(f(x)=x f(x)\\), or \\((1-x)f(x)=0\\). For every \\(x\\neq1\\), \\(f(x)=0\\); continuity then also gives \\(f(1)=0\\)."
+    },
+    {
+      "position": 31,
+      "subject": "Maths",
+      "topic": "Trigonometry",
+      "question_text": "For \\(0\\leq x<2\\pi\\), how many solutions does \\(\\sin(2x)=\\cos x\\) have?",
+      "options": {
+        "A": "\\(2\\)",
+        "B": "\\(3\\)",
+        "C": "\\(4\\)",
+        "D": "\\(5\\)"
+      },
+      "correct_option": "C",
+      "worked_solution": "Use \\(\\sin(2x)=2\\sin x\\cos x\\). Factor \\(\\cos x(2\\sin x-1)=0\\). \\(\\cos x=0\\) gives two angles, and \\(\\sin x=1/2\\) gives two more distinct angles, for four total."
+    },
+    {
+      "position": 32,
+      "subject": "Maths",
+      "topic": "Trigonometry",
+      "question_text": "If \\(\\sin x+\\cos x=\\frac12\\), what is \\(\\sin(2x)\\)?",
+      "options": {
+        "A": "\\(-1/2\\)",
+        "B": "\\(3/4\\)",
+        "C": "\\(-3/4\\)",
+        "D": "\\(1/4\\)"
+      },
+      "correct_option": "C",
+      "worked_solution": "Square the given sum: \\((\\sin x+\\cos x)^2=1+2\\sin x\\cos x\\). Its value is \\(1/4\\), hence \\(2\\sin x\\cos x=-3/4\\). By the double-angle identity, \\(\\sin(2x)=-3/4\\)."
+    },
+    {
+      "position": 33,
+      "subject": "Maths",
+      "topic": "Trigonometry",
+      "question_text": "For \\(0<\\theta<\\pi/2\\), suppose \\(\\tan\\theta+\\frac{\\cos\\theta}{\\sin\\theta}=4\\). Find \\(\\sin(2\\theta)\\).",
+      "options": {
+        "A": "\\(1/4\\)",
+        "B": "\\(\\sqrt3/2\\)",
+        "C": "\\(1\\)",
+        "D": "\\(1/2\\)"
+      },
+      "correct_option": "D",
+      "worked_solution": "Combine the two terms: \\(\\tan\\theta+\\frac{\\cos\\theta}{\\sin\\theta}=(\\sin^2\\theta+\\cos^2\\theta)/(\\sin\\theta\\cos\\theta)\\). Therefore \\(1/(\\sin\\theta\\cos\\theta)=4\\), so \\(\\sin\\theta\\cos\\theta=1/4\\). Thus \\(\\sin(2\\theta)=2\\sin\\theta\\cos\\theta=1/2\\)."
+    },
+    {
+      "position": 34,
+      "subject": "Maths",
+      "topic": "Trigonometry",
+      "question_text": "For which \\(a\\) does the equation \\(\\cos x+\\sin x=a\\) have exactly one solution in \\([0,2\\pi)\\)?",
+      "options": {
+        "A": "\\(|a|<\\sqrt2\\)",
+        "B": "\\(|a|=\\sqrt2\\)",
+        "C": "\\(a=0\\)",
+        "D": "\\(|a|>\\sqrt2\\)"
+      },
+      "correct_option": "B",
+      "worked_solution": "Rewrite \\(\\cos x+\\sin x=\\sqrt2\\sin(x+\\pi/4)\\). Over one full period, a horizontal level strictly between the extrema is attained twice. At either extreme \\(a=\\pm\\sqrt2\\), it is attained exactly once; outside the range it is never attained."
+    },
+    {
+      "position": 35,
+      "subject": "Maths",
+      "topic": "Trigonometry",
+      "question_text": "For \\(0<\\theta<\\pi/2\\), \\(\\cos\\theta=3/5\\). Find \\(\\cos(2\\theta)+\\sin(2\\theta)\\).",
+      "options": {
+        "A": "\\(7/25\\)",
+        "B": "\\(31/25\\)",
+        "C": "\\(17/25\\)",
+        "D": "\\(1\\)"
+      },
+      "correct_option": "C",
+      "worked_solution": "The angle is acute, so \\(\\sin\\theta=4/5\\). Use \\(\\cos(2\\theta)=9/25-16/25=-7/25\\). Also \\(\\sin(2\\theta)=24/25\\), so the sum is \\(17/25\\)."
+    },
+    {
+      "position": 36,
+      "subject": "Maths",
+      "topic": "Trigonometry",
+      "question_text": "If \\(\\sin x=\\sin y\\), which statement is necessarily true for real \\(x,y\\)?",
+      "options": {
+        "A": "\\(x+y\\) is an odd multiple of \\(\\pi\\)",
+        "B": "\\(x-y\\) is a multiple of \\(2\\pi\\), or \\(x+y\\) is an odd multiple of \\(\\pi\\)",
+        "C": "\\(x-y\\) is an integer multiple of \\(2\\pi\\)",
+        "D": "\\(x-y\\) is an integer multiple of \\(\\pi\\)"
+      },
+      "correct_option": "B",
+      "worked_solution": "Apply the identity \\(\\sin x-\\sin y=2\\cos((x+y)/2)\\sin((x-y)/2)\\). The product is zero when \\(\\sin((x-y)/2)=0\\) or \\(\\cos((x+y)/2)=0\\). These give \\(x-y=2k\\pi\\) or \\(x+y=(2k+1)\\pi\\), for integer \\(k\\)."
+    },
+    {
+      "position": 37,
+      "subject": "Maths",
+      "topic": "Trigonometry",
+      "question_text": "A triangle has angles \\(A,B,C\\) with \\(A+B+C=\\pi\\). If \\(\\sin A=\\sin B\\), what must hold?",
+      "options": {
+        "A": "\\(A=B\\text{ or }A+B=\\pi\\)",
+        "B": "\\(A+B=\\pi\\)",
+        "C": "\\(C=\\pi/2\\)",
+        "D": "\\(A=B\\)"
+      },
+      "correct_option": "D",
+      "worked_solution": "For angles in \\((0,\\pi)\\), equal sines imply \\(A=B\\) or \\(A+B=\\pi\\). The second alternative would force \\(C=0\\), impossible in a nondegenerate triangle. Hence only \\(A=B\\) remains."
+    },
+    {
+      "position": 38,
+      "subject": "Maths",
+      "topic": "Vectors and analytical geometry",
+      "question_text": "Let \\(\\mathbf a=(1,2)\\) and \\(\\mathbf b=(3,-1)\\). Find the squared magnitude of the component of \\(\\mathbf a\\) perpendicular to \\(\\mathbf b\\).",
+      "options": {
+        "A": "\\(9/10\\)",
+        "B": "\\(5\\)",
+        "C": "\\(1/10\\)",
+        "D": "\\(49/10\\)"
+      },
+      "correct_option": "D",
+      "worked_solution": "The squared magnitude of \\(\\mathbf a\\) is \\(5\\), and \\(\\mathbf a\\cdot\\mathbf b=1\\). The squared parallel component is \\((\\mathbf a\\cdot\\mathbf b)^2/\\left|\\mathbf b\\right|^2=1/10\\). The perpendicular squared magnitude is \\(5-1/10=49/10\\)."
+    },
+    {
+      "position": 39,
+      "subject": "Maths",
+      "topic": "Vectors and analytical geometry",
+      "question_text": "A line through \\((1,2)\\) has direction vector \\((2,-1)\\). What is the distance from \\((4,4)\\) to the line?",
+      "options": {
+        "A": "\\(7/5\\)",
+        "B": "\\(\\sqrt5\\)",
+        "C": "\\(1/\\sqrt5\\)",
+        "D": "\\(7/\\sqrt5\\)"
+      },
+      "correct_option": "D",
+      "worked_solution": "The displacement from the line point is \\(\\mathbf w=(3,2)\\). The two-dimensional cross-product magnitude with direction \\(\\mathbf d=(2,-1)\\) is \\(|3(-1)-2(2)|=7\\). Divide by \\(\\left|\\mathbf d\\right|=\\sqrt5\\), giving distance \\(7/\\sqrt5\\)."
+    },
+    {
+      "position": 40,
+      "subject": "Maths",
+      "topic": "Vectors and analytical geometry",
+      "question_text": "Two nonzero vectors \\(\\mathbf a,\\mathbf b\\) have equal lengths and satisfy \\(\\left|\\mathbf a+\\mathbf b\\right|=\\sqrt3\\left|\\mathbf a\\right|\\). What is their dot product divided by \\(\\left|\\mathbf a\\right|^2\\)?",
+      "options": {
+        "A": "\\(1\\)",
+        "B": "\\(1/2\\)",
+        "C": "\\(-1/2\\)",
+        "D": "\\(0\\)"
+      },
+      "correct_option": "B",
+      "worked_solution": "Square the given magnitude equation. \\(\\left|\\mathbf a+\\mathbf b\\right|^2=2\\left|\\mathbf a\\right|^2+2\\mathbf a\\cdot\\mathbf b\\). Equating to \\(3\\left|\\mathbf a\\right|^2\\) gives \\(\\mathbf a\\cdot\\mathbf b/\\left|\\mathbf a\\right|^2=1/2\\)."
+    },
+    {
+      "position": 41,
+      "subject": "Maths",
+      "topic": "Vectors and analytical geometry",
+      "question_text": "A point \\(P=(t,2t)\\) lies on the line \\(y=2x\\). Which value of \\(t\\) minimises its squared distance to \\((3,1)\\)?",
+      "options": {
+        "A": "\\(2\\)",
+        "B": "\\(3/2\\)",
+        "C": "\\(1\\)",
+        "D": "\\(5/4\\)"
+      },
+      "correct_option": "C",
+      "worked_solution": "The squared distance is \\(D(t)=(t-3)^2+(2t-1)^2\\). Expand: \\(D(t)=5t^2-10t+10\\). Complete the square \\(D(t)=5(t-1)^2+5\\), minimised at \\(t=1\\)."
+    },
+    {
+      "position": 42,
+      "subject": "Maths",
+      "topic": "Vectors and analytical geometry",
+      "question_text": "In three-dimensional space, vectors \\(\\mathbf u=(1,1,0)\\) and \\(\\mathbf v=(0,1,1)\\) span a plane through the origin. Which point lies in that plane?",
+      "options": {
+        "A": "\\((1,1,1)\\)",
+        "B": "\\((1,0,1)\\)",
+        "C": "\\((2,1,2)\\)",
+        "D": "\\((1,2,1)\\)"
+      },
+      "correct_option": "D",
+      "worked_solution": "A general combination is \\(a\\mathbf u+b\\mathbf v=(a,a+b,b)\\). Thus points in the plane satisfy \\(y=x+z\\). Only \\((1,2,1)\\) satisfies \\(2=1+1\\)."
+    },
+    {
+      "position": 43,
+      "subject": "Maths",
+      "topic": "Exponentials and logarithms",
+      "question_text": "For real \\(x>0\\), solve \\(\\log_2 x+\\log_x 2=\\frac52\\), where \\(x\\neq1\\). What is the product of all solutions?",
+      "options": {
+        "A": "\\(2\\sqrt2\\)",
+        "B": "\\(8\\)",
+        "C": "\\(4\\sqrt2\\)",
+        "D": "\\(2\\)"
+      },
+      "correct_option": "C",
+      "worked_solution": "Let \\(t=\\log_2x\\), so \\(\\log_x2=1/t\\). The equation gives \\(2t^2-5t+2=0\\), hence \\(t=2\\) or \\(t=1/2\\). The solutions are \\(x=4\\) and \\(x=\\sqrt2\\), with product \\(4\\sqrt2\\)."
+    },
+    {
+      "position": 44,
+      "subject": "Maths",
+      "topic": "Exponentials and logarithms",
+      "question_text": "For \\(x>0\\), the equation \\(\\ln x=x-1\\) has how many solutions?",
+      "options": {
+        "A": "\\(1\\)",
+        "B": "Infinitely many",
+        "C": "\\(2\\)",
+        "D": "\\(0\\)"
+      },
+      "correct_option": "A",
+      "worked_solution": "Consider \\(h(x)=x-1-\\ln x\\). Its derivative is \\(h'(x)=1-1/x\\), negative on \\((0,1)\\) and positive on \\((1,\\infty)\\). The unique global minimum occurs at \\(x=1\\), where \\(h(1)=0\\); hence exactly one solution."
+    },
+    {
+      "position": 45,
+      "subject": "Maths",
+      "topic": "Exponentials and logarithms",
+      "question_text": "If \\(a>1\\) and \\(\\log_a 8=3/2\\), what is \\(\\log_2 a\\)?",
+      "options": {
+        "A": "\\(1\\)",
+        "B": "\\(4\\)",
+        "C": "\\(3\\)",
+        "D": "\\(2\\)"
+      },
+      "correct_option": "D",
+      "worked_solution": "Convert the logarithm to exponential form: \\(a^{3/2}=8=2^3\\). Raise both sides to the power \\(2/3\\): \\(a=2^2=4\\). Therefore \\(\\log_2a=2\\)."
+    }
+  ]
+}
