@@ -1,0 +1,861 @@
+{
+  "feedback_format_version": "1.0",
+  "exam_title": "Advanced Mathematics Selection Practice 45 | TU Delft Aerospace Preparation | Unofficial Original",
+  "questions": [
+    {
+      "question_position": 1,
+      "solution_steps": [
+        "For \\(|x|\\leq1\\), the left side is \\(2\\), so \\(x=2/a\\) lies in this interval only if \\(|a|\\geq2\\).",
+        "For \\(x>1\\), the equation is \\(2x=ax\\), impossible for \\(a\\neq2\\); at \\(a=2\\), infinitely many \\(x>1\\) solve it. Similarly \\(a=-2\\) gives infinitely many \\(x<-1\\).",
+        "For \\(|a|>2\\), exactly one central solution exists; for \\(|a|<2\\), none exists."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "For \\(0<|a|<2\\), the central candidate is invalid and neither outer region works.",
+        "C": "At \\(|a|=2\\), an entire outer ray solves the equation.",
+        "D": "At \\(a=0\\), the positive left side cannot vanish."
+      },
+      "common_mistakes": [
+        "For \\(0<|a|<2\\), the central candidate is invalid and neither outer region works.",
+        "At \\(|a|=2\\), an entire outer ray solves the equation."
+      ],
+      "key_takeaway": "Piecewise equations require checking the interval in which each algebraic candidate was derived."
+    },
+    {
+      "question_position": 2,
+      "solution_steps": [
+        "A monic quadratic is strictly positive for all real \\(x\\) exactly when its discriminant is negative.",
+        "Here \\(\\Delta=4t^2-4(t+2)=4(t^2-t-2)\\).",
+        "Factor \\((t-2)(t+1)<0\\), giving \\(-1<t<2\\)."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "These radical bounds do not solve \\((t-2)(t+1)<0\\).",
+        "C": "Outside the interval, the discriminant is positive and the quadratic is negative between its roots.",
+        "D": "Including \\(t=-1\\) or \\(t=2\\) permits a double root and zero value."
+      },
+      "common_mistakes": [
+        "These radical bounds do not solve \\((t-2)(t+1)<0\\).",
+        "Outside the interval, the discriminant is positive and the quadratic is negative between its roots."
+      ],
+      "key_takeaway": "A discriminant test gives strict positivity for a monic quadratic."
+    },
+    {
+      "question_position": 3,
+      "solution_steps": [
+        "Vieta gives \\(p+q=3\\) and \\(pq=1\\).",
+        "Thus \\(p^2+q^2=(p+q)^2-2pq=7\\).",
+        "Square again: \\(p^4+q^4=7^2-2p^2q^2=49-2=47\\)."
+      ],
+      "faster_method": "Compute the recurrence \\(S_n=3S_{n-1}-S_{n-2}\\) with \\(S_0=2,S_1=3\\).",
+      "option_elimination": {
+        "B": "\\(81\\) wrongly replaces the fourth-power sum by \\((p+q)^4\\).",
+        "C": "\\(49\\) omits the cross term when squaring \\(p^2+q^2\\).",
+        "D": "\\(45\\) subtracts \\(4\\) rather than \\(2p^2q^2=2\\)."
+      },
+      "common_mistakes": [
+        "\\(81\\) wrongly replaces the fourth-power sum by \\((p+q)^4\\).",
+        "\\(49\\) omits the cross term when squaring \\(p^2+q^2\\)."
+      ],
+      "key_takeaway": "Symmetric powers of roots are often easier through Vieta than explicit radicals."
+    },
+    {
+      "question_position": 4,
+      "solution_steps": [
+        "Factor the numerator as \\((x-1)(x-3)\\).",
+        "Because \\(x\\neq1\\), the equation reduces to \\(x-3=|x-3|\\).",
+        "This holds for every \\(x\\geq3\\), so the solution set is \\(x\\geq3\\), including the endpoint."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "B": "Values \\(1<x<3\\) do not satisfy the reduced equation.",
+        "C": "For \\(x<3\\), \\(x-3<0\\) but its absolute value is positive.",
+        "D": "The endpoint \\(x=3\\) also satisfies the equality."
+      },
+      "common_mistakes": [
+        "Values \\(1<x<3\\) do not satisfy the reduced equation.",
+        "For \\(x<3\\), \\(x-3<0\\) but its absolute value is positive."
+      ],
+      "key_takeaway": "Always check whether a solution set is a continuum rather than a finite count."
+    },
+    {
+      "question_position": 5,
+      "solution_steps": [
+        "If roots are \\(r,s\\), then \\(rs=3\\) and \\(r^2+s^2=10\\).",
+        "Consequently \\((r+s)^2=r^2+s^2+2rs=16\\).",
+        "By Vieta \\(b=-(r+s)\\), hence \\(b^2=16\\)."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "\\(4\\) subtracts rather than adds \\(2rs\\).",
+        "B": "\\(10\\) neglects the cross term in \\((r+s)^2\\).",
+        "C": "The sum of roots may have either sign, but its square is uniquely \\(16\\)."
+      },
+      "common_mistakes": [
+        "\\(4\\) subtracts rather than adds \\(2rs\\).",
+        "\\(10\\) neglects the cross term in \\((r+s)^2\\)."
+      ],
+      "key_takeaway": "A squared root sum is determined by the sum of squares and product."
+    },
+    {
+      "question_position": 6,
+      "solution_steps": [
+        "Use \\(y=1/x\\), yielding \\(x+4/x+1/x+x=2x+5/x\\).",
+        "AM-GM gives \\(2x+5/x\\geq2\\sqrt{10}\\).",
+        "Equality occurs at \\(2x=5/x\\), so the lower bound is attained."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "\\(4\\) is below the AM-GM lower bound.",
+        "C": "\\(5\\) is below the actual minimum \\(2\\sqrt{10}\\).",
+        "D": "\\(6\\) is also below \\(2\\sqrt{10}\\), since \\(40>36\\)."
+      },
+      "common_mistakes": [
+        "\\(4\\) is below the AM-GM lower bound.",
+        "\\(5\\) is below the actual minimum \\(2\\sqrt{10}\\)."
+      ],
+      "key_takeaway": "Use constraints to reduce variables before optimising."
+    },
+    {
+      "question_position": 7,
+      "solution_steps": [
+        "From \\((x+y)^2=x^2+y^2+2xy\\), obtain \\(xy=(4-a)/2\\).",
+        "The ordered solutions correspond to roots of \\(z^2-2z+(4-a)/2=0\\).",
+        "Exactly one ordered pair occurs when the roots coincide, so \\(x=y=1\\) and \\(a=2\\)."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "At \\(a=4\\), the solutions \\((0,2)\\) and \\((2,0)\\) are distinct.",
+        "B": "Every \\(a>2\\) gives two ordered solutions, not one.",
+        "D": "\\(a=0\\) contradicts \\(x+y=2\\) over the reals."
+      },
+      "common_mistakes": [
+        "At \\(a=4\\), the solutions \\((0,2)\\) and \\((2,0)\\) are distinct.",
+        "Every \\(a>2\\) gives two ordered solutions, not one."
+      ],
+      "key_takeaway": "A symmetric system has a unique ordered solution when its two variables coincide."
+    },
+    {
+      "question_position": 8,
+      "solution_steps": [
+        "Factor the polynomial as \\((x-1)(x-k)\\).",
+        "The roots are \\(1\\) and \\(k\\), so both lie strictly in \\((0,2)\\) when \\(0<k<2\\).",
+        "Distinctness excludes \\(k=1\\)."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "B": "The interval alone allows a repeated root at \\(k=1\\).",
+        "C": "The condition \\(k>0\\) allows \\(k\\geq2\\), outside the interval.",
+        "D": "Restricting to \\(k>1\\) unnecessarily excludes \\(0<k<1\\)."
+      },
+      "common_mistakes": [
+        "The interval alone allows a repeated root at \\(k=1\\).",
+        "The condition \\(k>0\\) allows \\(k\\geq2\\), outside the interval."
+      ],
+      "key_takeaway": "Factor before using elaborate root-location criteria."
+    },
+    {
+      "question_position": 9,
+      "solution_steps": [
+        "Compute \\(f(f(x))=\\frac{(x-2)/(x+1)-2}{(x-2)/(x+1)+1}=\\frac{-x-4}{2x-1}\\).",
+        "Equate to \\(x\\): \\(2x^2= -4\\), since the \\(-x\\) terms cancel after multiplying: \\(2x^2-x=-x-4\\).",
+        "Thus \\(x^2=-2\\), which has no real solution. Excluded points \\(x=-1\\) and \\(x=1/2\\) cannot change this."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "\\(x=-2\\) does not satisfy the resulting equation \\(x^2=-2\\).",
+        "B": "The proposed radical roots arise from an incorrect quadratic after composition.",
+        "D": "\\(x=1\\) does not satisfy the composition equation."
+      },
+      "common_mistakes": [
+        "\\(x=-2\\) does not satisfy the resulting equation \\(x^2=-2\\).",
+        "The proposed radical roots arise from an incorrect quadratic after composition."
+      ],
+      "key_takeaway": "Composition of rational functions requires both algebra and domain checks."
+    },
+    {
+      "question_position": 10,
+      "solution_steps": [
+        "Suppose for some \\(x\\), \\(f(x)>x\\).",
+        "Strict increase implies \\(f(f(x))>f(x)>x\\), contradicting \\(f(f(x))=x\\).",
+        "The same argument with reversed inequalities excludes \\(f(x)<x\\), so \\(f(x)=x\\) everywhere."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "The equation concerns repeated application, not translation by \\(2\\).",
+        "C": "The identity has infinitely many fixed points, not exactly one.",
+        "D": "The map \\(f(x)=-x\\) is decreasing, not increasing."
+      },
+      "common_mistakes": [
+        "The equation concerns repeated application, not translation by \\(2\\).",
+        "The identity has infinitely many fixed points, not exactly one."
+      ],
+      "key_takeaway": "Monotonicity plus involution can force a function to be the identity."
+    },
+    {
+      "question_position": 11,
+      "solution_steps": [
+        "The inner function requires \\(-2\\leq x\\leq2\\).",
+        "On this domain, \\(g(x)\\in[0,2]\\).",
+        "The outer function accepts every input in \\([-2,2]\\), including \\([0,2]\\), so no further restriction occurs."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "The inner input \\(x\\) need not be nonnegative.",
+        "B": "Endpoints \\(\\pm2\\) give \\(g(x)=0\\), which is valid.",
+        "D": "Negative inputs to the inner function are allowed."
+      },
+      "common_mistakes": [
+        "The inner input \\(x\\) need not be nonnegative.",
+        "Endpoints \\(\\pm2\\) give \\(g(x)=0\\), which is valid."
+      ],
+      "key_takeaway": "For compositions, check the inner range against the outer domain."
+    },
+    {
+      "question_position": 12,
+      "solution_steps": [
+        "Complete the square: \\(f(u)=(u-2)^2-3\\).",
+        "For \\(f(f(x))=-3\\), the outer square must vanish, so \\(f(x)=2\\).",
+        "Solve \\(x^2-4x+1=2\\), or \\((x-2)^2=5\\), giving two distinct real solutions."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "One counts only the unique outer input \\(2\\), not its two preimages.",
+        "B": "Zero ignores the two preimages of \\(2\\).",
+        "D": "Four incorrectly assumes two outer inputs when the target is the minimum."
+      },
+      "common_mistakes": [
+        "One counts only the unique outer input \\(2\\), not its two preimages.",
+        "Zero ignores the two preimages of \\(2\\)."
+      ],
+      "key_takeaway": "Count preimages at each composition stage, especially at turning points."
+    },
+    {
+      "question_position": 13,
+      "solution_steps": [
+        "Oddness forces \\(p(x)=ax^3+bx\\).",
+        "Use \\(a+b=2\\) and \\(8a+2b=1\\), so \\(6a=-3\\), hence \\(a=-1/2\\), \\(b=5/2\\).",
+        "Then \\(p(3)=(-27+15)/2=-6\\)."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "B": "\\(-12\\) omits the factor \\(1/2\\) from the coefficients.",
+        "C": "\\(-24\\) extrapolates without using the cubic form.",
+        "D": "\\(-18\\) retains the cubic term but miscalculates the linear contribution."
+      },
+      "common_mistakes": [
+        "\\(-12\\) omits the factor \\(1/2\\) from the coefficients.",
+        "\\(-24\\) extrapolates without using the cubic form."
+      ],
+      "key_takeaway": "Odd polynomial symmetry removes even-degree terms."
+    },
+    {
+      "question_position": 14,
+      "solution_steps": [
+        "Absolute value vanishes exactly when its argument vanishes.",
+        "Thus \\(|f(x)-2|=0\\) is equivalent to \\(f(x)=2\\).",
+        "The given horizontal-line intersections are precisely the three solutions."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "B": "Absolute value does not double roots of a zero equation.",
+        "C": "One would discard two stated intersections.",
+        "D": "Two would discard one stated intersection."
+      },
+      "common_mistakes": [
+        "Absolute value does not double roots of a zero equation.",
+        "One would discard two stated intersections."
+      ],
+      "key_takeaway": "A zero absolute value imposes equality, not a positive/negative branch."
+    },
+    {
+      "question_position": 15,
+      "solution_steps": [
+        "The stationary points satisfy \\(3x^2-3a=0\\), hence \\(x=\\pm\\sqrt a\\).",
+        "The stationary values are \\(2\\pm2a^{3/2}\\).",
+        "Their product is \\(4(1-a^3)\\), negative precisely when \\(a>1\\)."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "At \\(a=1\\), one stationary value is zero, not of opposite sign.",
+        "B": "For \\(0<a<1\\), both stationary values are positive.",
+        "C": "Small positive \\(a\\) does not make the minimum negative."
+      },
+      "common_mistakes": [
+        "At \\(a=1\\), one stationary value is zero, not of opposite sign.",
+        "For \\(0<a<1\\), both stationary values are positive."
+      ],
+      "key_takeaway": "Stationary values, not merely stationary positions, determine the number of sign changes."
+    },
+    {
+      "question_position": 16,
+      "solution_steps": [
+        "Differentiability on \\((0,1)\\) and continuity on \\([0,1]\\) allow the mean value theorem.",
+        "The secant slope is \\((2-1)/(1-0)=1\\).",
+        "At least one interior point \\(c\\) satisfies \\(f'(c)=1\\); the theorem does not force this everywhere."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "A claims every interior derivative equals one, which need not hold.",
+        "C": "The endpoints do not force a linear function; \\(f(x)=x+1\\) is not guaranteed.",
+        "D": "D is not guaranteed: the linear function has no derivative below one."
+      },
+      "common_mistakes": [
+        "A claims every interior derivative equals one, which need not hold.",
+        "Assuming that the endpoint values force \\(f(x)=x+1\\) throughout the interval."
+      ],
+      "key_takeaway": "The mean value theorem guarantees at least one derivative equal to the secant slope."
+    },
+    {
+      "question_position": 17,
+      "solution_steps": [
+        "Differentiate using the product rule: \\(f'(x)=e^{-x}(2x-x^2)\\).",
+        "The derivative is positive on \\((0,2)\\) and negative for \\(x>2\\).",
+        "At \\(x=0\\), \\(f=0\\), and as \\(x\\to\\infty\\), \\(f\\to0\\), so \\(x=2\\) is the global maximum."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "B": "The exponential decay ensures the function tends to zero, so the maximum is attained.",
+        "C": "At \\(x=3\\), the function is already decreasing.",
+        "D": "At \\(x=1\\), the derivative remains positive."
+      },
+      "common_mistakes": [
+        "The exponential decay ensures the function tends to zero, so the maximum is attained.",
+        "At \\(x=3\\), the function is already decreasing."
+      ],
+      "key_takeaway": "Check endpoints and limiting behaviour before declaring a stationary point globally optimal."
+    },
+    {
+      "question_position": 18,
+      "solution_steps": [
+        "The width is \\(2x\\) and height \\(9-x^2\\), for \\(0\\leq x\\leq3\\).",
+        "Area is \\(A(x)=2x(9-x^2)\\), so \\(A'(x)=18-6x^2\\).",
+        "The interior maximum occurs at \\(x=\\sqrt3\\), giving width \\(2\\sqrt3\\); endpoint areas vanish."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "Width \\(3\\) is not the stationary width.",
+        "C": "Width \\(2\\) corresponds to \\(x=1\\), where area is still increasing.",
+        "D": "Width \\(3\\sqrt2\\) corresponds to \\(x>\\sqrt3\\), where area decreases."
+      },
+      "common_mistakes": [
+        "Width \\(3\\) is not the stationary width.",
+        "Width \\(2\\) corresponds to \\(x=1\\), where area is still increasing."
+      ],
+      "key_takeaway": "Optimise the requested geometric quantity, not the parameter itself."
+    },
+    {
+      "question_position": 19,
+      "solution_steps": [
+        "The tangent at \\(x=a\\) is \\(y=\\ln a+(x-a)/a\\).",
+        "At the origin its height is \\(\\ln a-1\\).",
+        "Setting this to zero gives \\(\\ln a=1\\), so \\(a=e\\)."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "The logarithmic tangent through the origin exists uniquely.",
+        "B": "At \\(a=e^2\\), the intercept is \\(1\\).",
+        "C": "At \\(a=1\\), the tangent has intercept \\(-1\\)."
+      },
+      "common_mistakes": [
+        "The logarithmic tangent through the origin exists uniquely.",
+        "At \\(a=e^2\\), the intercept is \\(1\\)."
+      ],
+      "key_takeaway": "A tangent-line condition often becomes an intercept equation."
+    },
+    {
+      "question_position": 20,
+      "solution_steps": [
+        "Differentiate implicitly: \\(f'+f^2+2xff'=0\\).",
+        "Collect derivative terms: \\(f'(1+2xf)=-f^2\\).",
+        "At \\(x=0\\) and \\(f(0)=1\\), obtain \\(f'(0)=-1\\)."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "\\(-2\\) incorrectly retains a product term at \\(x=0\\).",
+        "B": "Zero ignores the derivative of \\(xf^2\\).",
+        "D": "Positive one has the wrong sign."
+      },
+      "common_mistakes": [
+        "\\(-2\\) incorrectly retains a product term at \\(x=0\\).",
+        "Zero ignores the derivative of \\(xf^2\\)."
+      ],
+      "key_takeaway": "Implicit differentiation handles functions defined by equations without solving explicitly."
+    },
+    {
+      "question_position": 21,
+      "solution_steps": [
+        "Differentiate: \\(f'(x)=(1-x^2)/(1+x^2)^2\\).",
+        "Differentiate again: \\(f''(x)=2x(x^2-3)/(1+x^2)^3\\).",
+        "The numerator vanishes at \\(x=0\\) and \\(x=\\pm\\sqrt3\\), three distinct real points."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "B": "One counts only the factor \\(x=0\\).",
+        "C": "Two counts only the symmetric nonzero roots.",
+        "D": "Four incorrectly adds a root from the positive denominator."
+      },
+      "common_mistakes": [
+        "One counts only the factor \\(x=0\\).",
+        "Two counts only the symmetric nonzero roots."
+      ],
+      "key_takeaway": "Factor the numerator of a rational derivative; the denominator may never vanish."
+    },
+    {
+      "question_position": 22,
+      "solution_steps": [
+        "At \\(x=2\\), the derivative vanishes.",
+        "For \\(x\\) near \\(2\\) on either side, \\(x>0\\) and \\((x-2)^2>0\\), so \\(f'(x)>0\\).",
+        "The function increases through the stationary point, without a sign change in its derivative."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "B": "A local maximum requires the derivative to change from positive to negative; it stays positive near \\(2\\).",
+        "C": "The derivative is exactly zero at \\(x=2\\), so the point is stationary.",
+        "D": "A local minimum requires a negative-to-positive derivative change, which does not occur near \\(2\\)."
+      },
+      "common_mistakes": [
+        "A requires the derivative to change from positive to negative.",
+        "The derivative is exactly zero at \\(x=2\\), so the point is stationary."
+      ],
+      "key_takeaway": "A stationary point need not be an extremum; check derivative signs."
+    },
+    {
+      "question_position": 23,
+      "solution_steps": [
+        "By the chain rule, \\(dy/dt=2x(dx/dt)=4x\\).",
+        "The speed is \\(\\sqrt{(dx/dt)^2+(dy/dt)^2}=\\sqrt{4+16x^2}\\).",
+        "Set its square to \\(20\\): \\(4+16x^2=20\\), hence \\(x=1\\) because \\(x>0\\)."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "B": "At \\(x=1/2\\), the speed is \\(2\\sqrt2\\), not \\(2\\sqrt5\\).",
+        "C": "At \\(x=2\\), the speed exceeds the target.",
+        "D": "At \\(x=\\sqrt5\\), the vertical velocity is too large."
+      },
+      "common_mistakes": [
+        "At \\(x=1/2\\), the speed is \\(2\\sqrt2\\), not \\(2\\sqrt5\\).",
+        "At \\(x=2\\), the speed exceeds the target."
+      ],
+      "key_takeaway": "A constrained trajectory needs both velocity components for total speed."
+    },
+    {
+      "question_position": 24,
+      "solution_steps": [
+        "The graph is a V-shape with zero at \\(x=a/2\\).",
+        "Each half is a triangle of base \\(a/2\\) and height \\(a/2\\).",
+        "The two areas sum to \\(2\\cdot(a/2)(a/2)/2=a^2/4\\)."
+      ],
+      "faster_method": "By symmetry, integrate only \\(0\\leq x\\leq a/2\\) and double.",
+      "option_elimination": {
+        "A": "\\(a^2/8\\) counts only one triangular half.",
+        "B": "\\(a^2/2\\) doubles the area by treating the graph as a rectangle.",
+        "C": "\\(a^2\\) ignores the half-height and triangular shape."
+      },
+      "common_mistakes": [
+        "\\(a^2/8\\) counts only one triangular half.",
+        "\\(a^2/2\\) doubles the area by treating the graph as a rectangle."
+      ],
+      "key_takeaway": "Geometric area can replace integration for piecewise linear absolute values."
+    },
+    {
+      "question_position": 25,
+      "solution_steps": [
+        "Set \\(u=1+x^2\\), so \\(du=2x\\,dx\\).",
+        "The bounds become \\(u=1\\) and \\(u=2\\).",
+        "Integrate \\(\\int_1^2u^{-2}\\,du=[-u^{-1}]_1^2=1/2\\)."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "One omits the upper-limit contribution.",
+        "C": "\\(1/4\\) uses the final reciprocal without subtracting the lower endpoint.",
+        "D": "\\(\\ln2\\) would arise from \\(u^{-1}\\), not \\(u^{-2}\\)."
+      },
+      "common_mistakes": [
+        "One omits the upper-limit contribution.",
+        "\\(1/4\\) uses the final reciprocal without subtracting the lower endpoint."
+      ],
+      "key_takeaway": "Substitution must transform both integrand and limits."
+    },
+    {
+      "question_position": 26,
+      "solution_steps": [
+        "At \\(x=0\\), the integral and right side both vanish, so direct substitution alone gives no information.",
+        "For \\(x>0\\), the mean-value theorem for integrals gives \\(\\int_0^x f(t)\\,dt=x f(c_x)\\) for some \\(c_x\\in(0,x)\\).",
+        "Thus \\(f(c_x)=x f(x)\\). As \\(x\\to0^+\\), continuity gives \\(f(0)=0\\)."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "B": "\\(f(0)=-1\\) likewise contradicts continuity and the limiting equation.",
+        "C": "Continuity determines the value even though direct substitution does not.",
+        "D": "\\(f(0)=1\\) would contradict the limit of the integral identity divided by \\(x\\)."
+      },
+      "common_mistakes": [
+        "\\(f(0)=-1\\) likewise contradicts continuity and the limiting equation.",
+        "Continuity determines the value even though direct substitution does not."
+      ],
+      "key_takeaway": "Divide an integral identity by interval length and use continuity at a shrinking interval."
+    },
+    {
+      "question_position": 27,
+      "solution_steps": [
+        "The function is odd, so its signed integral over \\([-1,1]\\) is zero, but the absolute integral is not.",
+        "On \\((0,1)\\), \\(x^3-x<0\\), hence \\(|f(x)|=x-x^3\\).",
+        "By symmetry the integral is \\(2\\int_0^1(x-x^3)\\,dx=2(1/2-1/4)=1/2\\)."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "Two ignores the varying height of the polynomial curve.",
+        "B": "Zero confuses signed cancellation with absolute area.",
+        "C": "One doubles the correct result once too often."
+      },
+      "common_mistakes": [
+        "Two ignores the varying height of the polynomial curve.",
+        "Zero confuses signed cancellation with absolute area."
+      ],
+      "key_takeaway": "Absolute integrals require sign analysis before symmetry."
+    },
+    {
+      "question_position": 28,
+      "solution_steps": [
+        "Use Leibniz differentiation for variable endpoints.",
+        "\\(F'(x)=2x(1+x^4)-(1+x^2)\\).",
+        "At \\(x=1\\), this is \\(2(2)-2=2\\)."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "Six adds rather than subtracts the lower endpoint and overcounts it.",
+        "C": "Four omits the lower-limit derivative.",
+        "D": "Zero incorrectly treats the two moving endpoints as having equal rates."
+      },
+      "common_mistakes": [
+        "Six adds rather than subtracts the lower endpoint and overcounts it.",
+        "Four omits the lower-limit derivative."
+      ],
+      "key_takeaway": "Differentiate both variable integration limits, including their chain-rule factors."
+    },
+    {
+      "question_position": 29,
+      "solution_steps": [
+        "Substitute \\(u=\\cos x\\), giving \\(du=-\\sin x\\,dx\\).",
+        "The bounds change from \\(u=1\\) to \\(u=0\\).",
+        "The integral is \\(-\\int_1^0u^3\\,du=1/4\\)."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "B": "\\(1/8\\) adds an unwarranted factor of one half.",
+        "C": "One neglects the antiderivative factor \\(1/4\\).",
+        "D": "\\(1/2\\) corresponds to integrating \\(u\\) rather than \\(u^3\\)."
+      },
+      "common_mistakes": [
+        "\\(1/8\\) adds an unwarranted factor of one half.",
+        "One neglects the antiderivative factor \\(1/4\\)."
+      ],
+      "key_takeaway": "A trigonometric factor may be the differential of another factor."
+    },
+    {
+      "question_position": 30,
+      "solution_steps": [
+        "Differentiate both sides using the fundamental theorem of calculus.",
+        "This gives \\(f(x)=x f(x)\\), or \\((1-x)f(x)=0\\).",
+        "For every \\(x\\neq1\\), \\(f(x)=0\\); continuity then also gives \\(f(1)=0\\)."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "The equality forces zero away from \\(1\\) as well, not only at \\(1\\).",
+        "B": "The choice \\(f(x)=x\\) fails the differentiated identity for most \\(x\\).",
+        "D": "A nonzero constant does not satisfy \\((1-x)f(x)=0\\) for all \\(x\\)."
+      },
+      "common_mistakes": [
+        "The equality forces zero away from \\(1\\) as well, not only at \\(1\\).",
+        "The choice \\(f(x)=x\\) fails the differentiated identity for most \\(x\\)."
+      ],
+      "key_takeaway": "Differentiate integral identities, then use continuity at exceptional points."
+    },
+    {
+      "question_position": 31,
+      "solution_steps": [
+        "Use \\(\\sin(2x)=2\\sin x\\cos x\\).",
+        "Factor \\(\\cos x(2\\sin x-1)=0\\).",
+        "\\(\\cos x=0\\) gives two angles, and \\(\\sin x=1/2\\) gives two more distinct angles, for four total."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "Two counts only one of the two factor branches.",
+        "B": "Three misses one of the sine or cosine solutions.",
+        "D": "Five double-counts an angle or includes an endpoint outside the half-open interval."
+      },
+      "common_mistakes": [
+        "Two counts only one of the two factor branches.",
+        "Three misses one of the sine or cosine solutions."
+      ],
+      "key_takeaway": "Factor trigonometric equations and count solutions of every branch."
+    },
+    {
+      "question_position": 32,
+      "solution_steps": [
+        "Square the given sum: \\((\\sin x+\\cos x)^2=1+2\\sin x\\cos x\\).",
+        "Its value is \\(1/4\\), hence \\(2\\sin x\\cos x=-3/4\\).",
+        "By the double-angle identity, \\(\\sin(2x)=-3/4\\)."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "\\(-1/2\\) does not follow from the squared sum.",
+        "B": "\\(3/4\\) loses the negative sign when subtracting one.",
+        "D": "\\(1/4\\) is the squared sum, not the double-angle sine."
+      },
+      "common_mistakes": [
+        "\\(-1/2\\) does not follow from the squared sum.",
+        "\\(3/4\\) loses the negative sign when subtracting one."
+      ],
+      "key_takeaway": "Squaring a sine-cosine sum directly reveals the double-angle product."
+    },
+    {
+      "question_position": 33,
+      "solution_steps": [
+        "Combine the two terms: \\(\\tan\\theta+\\frac{\\cos\\theta}{\\sin\\theta}=(\\sin^2\\theta+\\cos^2\\theta)/(\\sin\\theta\\cos\\theta)\\).",
+        "Therefore \\(1/(\\sin\\theta\\cos\\theta)=4\\), so \\(\\sin\\theta\\cos\\theta=1/4\\).",
+        "Thus \\(\\sin(2\\theta)=2\\sin\\theta\\cos\\theta=1/2\\)."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "\\(1/4\\) is the product \\(\\sin\theta\\cos\theta\\) before doubling.",
+        "B": "\\(\\sqrt3/2\\) comes from assuming a standard angle without justification.",
+        "C": "One would require \\(\tan\theta+\\cot\theta=2\\), not four."
+      },
+      "common_mistakes": [
+        "\\(1/4\\) is the product \\(\\sin\theta\\cos\theta\\) before doubling.",
+        "\\(\\sqrt3/2\\) comes from assuming a standard angle without justification."
+      ],
+      "key_takeaway": "Combine reciprocal trigonometric functions before trying to find the angle."
+    },
+    {
+      "question_position": 34,
+      "solution_steps": [
+        "Rewrite \\(\\cos x+\\sin x=\\sqrt2\\sin(x+\\pi/4)\\).",
+        "Over one full period, a horizontal level strictly between the extrema is attained twice.",
+        "At either extreme \\(a=\\pm\\sqrt2\\), it is attained exactly once; outside the range it is never attained."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "Interior levels have two solutions, not one.",
+        "C": "At \\(a=0\\), there are two zeros in one period.",
+        "D": "Levels outside the amplitude range have no solutions."
+      },
+      "common_mistakes": [
+        "Interior levels have two solutions, not one.",
+        "At \\(a=0\\), there are two zeros in one period."
+      ],
+      "key_takeaway": "Count sinusoidal level crossings using amplitude and period."
+    },
+    {
+      "question_position": 35,
+      "solution_steps": [
+        "The angle is acute, so \\(\\sin\\theta=4/5\\).",
+        "Use \\(\\cos(2\\theta)=9/25-16/25=-7/25\\).",
+        "Also \\(\\sin(2\\theta)=24/25\\), so the sum is \\(17/25\\)."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "\\(7/25\\) loses the negative sign in the cosine double-angle term and omits the sine term.",
+        "B": "\\(31/25\\) adds the magnitude of the negative cosine term instead of subtracting it.",
+        "D": "One assumes the two double-angle functions sum to one, which is not an identity."
+      },
+      "common_mistakes": [
+        "\\(7/25\\) loses the negative sign in the cosine double-angle term and omits the sine term.",
+        "\\(31/25\\) adds the magnitude of the negative cosine term instead of subtracting it."
+      ],
+      "key_takeaway": "A sign check matters even when using a familiar Pythagorean triple."
+    },
+    {
+      "question_position": 36,
+      "solution_steps": [
+        "Apply the identity \\(\\sin x-\\sin y=2\\cos((x+y)/2)\\sin((x-y)/2)\\).",
+        "The product is zero when \\(\\sin((x-y)/2)=0\\) or \\(\\cos((x+y)/2)=0\\).",
+        "These give \\(x-y=2k\\pi\\) or \\(x+y=(2k+1)\\pi\\), for integer \\(k\\)."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "The reflected-angle branch alone misses periodic equal-angle solutions.",
+        "C": "The equal-angle branch alone misses reflected-angle solutions.",
+        "D": "A difference of an odd multiple of \\(\\pi\\) reverses sine rather than preserving it in general."
+      },
+      "common_mistakes": [
+        "The reflected-angle branch alone misses periodic equal-angle solutions.",
+        "The equal-angle branch alone misses reflected-angle solutions."
+      ],
+      "key_takeaway": "Equal sines allow both periodic and reflected-angle families."
+    },
+    {
+      "question_position": 37,
+      "solution_steps": [
+        "For angles in \\((0,\\pi)\\), equal sines imply \\(A=B\\) or \\(A+B=\\pi\\).",
+        "The second alternative would force \\(C=0\\), impossible in a nondegenerate triangle.",
+        "Hence only \\(A=B\\) remains."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "The second branch is algebraically possible for arbitrary angles but geometrically excluded here.",
+        "B": "\\(A+B=\\pi\\) would leave no positive third angle.",
+        "C": "Nothing forces the third angle to be right."
+      },
+      "common_mistakes": [
+        "The second branch is algebraically possible for arbitrary angles but geometrically excluded here.",
+        "\\(A+B=\\pi\\) would leave no positive third angle."
+      ],
+      "key_takeaway": "Geometric constraints can eliminate branches of a trigonometric identity."
+    },
+    {
+      "question_position": 38,
+      "solution_steps": [
+        "The squared magnitude of \\(\\mathbf a\\) is \\(5\\), and \\(\\mathbf a\\cdot\\mathbf b=1\\).",
+        "The squared parallel component is \\((\\mathbf a\\cdot\\mathbf b)^2/\\left|\\mathbf b\\right|^2=1/10\\).",
+        "The perpendicular squared magnitude is \\(5-1/10=49/10\\)."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "\\(9/10\\) subtracts the parallel term from one instead of the full squared magnitude five.",
+        "B": "\\(5\\) ignores the nonzero parallel component.",
+        "C": "\\(1/10\\) is the squared parallel component, not the perpendicular one."
+      },
+      "common_mistakes": [
+        "\\(9/10\\) subtracts the parallel term from one instead of the full squared magnitude five.",
+        "\\(5\\) ignores the nonzero parallel component."
+      ],
+      "key_takeaway": "Subtract the squared parallel projection from total squared magnitude."
+    },
+    {
+      "question_position": 39,
+      "solution_steps": [
+        "The displacement from the line point is \\(\\mathbf w=(3,2)\\).",
+        "The two-dimensional cross-product magnitude with direction \\(\\mathbf d=(2,-1)\\) is \\(|3(-1)-2(2)|=7\\).",
+        "Divide by \\(\\left|\\mathbf d\\right|=\\sqrt5\\), giving distance \\(7/\\sqrt5\\)."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "\\(7/5\\) divides by squared direction length rather than length.",
+        "B": "\\(\\sqrt5\\) is only the direction-vector length.",
+        "C": "\\(1/\\sqrt5\\) comes from using the dot product instead of the cross-product magnitude."
+      },
+      "common_mistakes": [
+        "\\(7/5\\) divides by squared direction length rather than length.",
+        "\\(\\sqrt5\\) is only the direction-vector length."
+      ],
+      "key_takeaway": "Perpendicular distance from a point to a line is area divided by base length."
+    },
+    {
+      "question_position": 40,
+      "solution_steps": [
+        "Square the given magnitude equation.",
+        "\\(\\left|\\mathbf a+\\mathbf b\\right|^2=2\\left|\\mathbf a\\right|^2+2\\mathbf a\\cdot\\mathbf b\\).",
+        "Equating to \\(3\\left|\\mathbf a\\right|^2\\) gives \\(\\mathbf a\\cdot\\mathbf b/\\left|\\mathbf a\\right|^2=1/2\\)."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "One would make the vectors parallel and the resultant twice the length.",
+        "C": "\\(-1/2\\) corresponds to a smaller resultant, not \\(\\sqrt3\\) times a vector length.",
+        "D": "Zero would make the resultant \\(\\sqrt2\\) times the length."
+      },
+      "common_mistakes": [
+        "One would make the vectors parallel and the resultant twice the length.",
+        "\\(-1/2\\) corresponds to a smaller resultant, not \\(\\sqrt3\\) times a vector length."
+      ],
+      "key_takeaway": "Square a vector-sum magnitude to expose the dot product."
+    },
+    {
+      "question_position": 41,
+      "solution_steps": [
+        "The squared distance is \\(D(t)=(t-3)^2+(2t-1)^2\\).",
+        "Expand: \\(D(t)=5t^2-10t+10\\).",
+        "Complete the square \\(D(t)=5(t-1)^2+5\\), minimised at \\(t=1\\)."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "\\(2\\) does not account correctly for the vertical displacement.",
+        "B": "\\(3/2\\) minimises only the horizontal displacement.",
+        "D": "\\(5/4\\) is not the vertex of the squared-distance quadratic."
+      },
+      "common_mistakes": [
+        "\\(2\\) does not account correctly for the vertical displacement.",
+        "\\(3/2\\) minimises only the horizontal displacement."
+      ],
+      "key_takeaway": "Projecting a point onto a line is a one-variable quadratic minimisation."
+    },
+    {
+      "question_position": 42,
+      "solution_steps": [
+        "A general combination is \\(a\\mathbf u+b\\mathbf v=(a,a+b,b)\\).",
+        "Thus points in the plane satisfy \\(y=x+z\\).",
+        "Only \\((1,2,1)\\) satisfies \\(2=1+1\\)."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "\\((1,1,1)\\) has middle coordinate one instead of two.",
+        "B": "\\((1,0,1)\\) violates \\(y=x+z\\).",
+        "C": "\\((2,1,2)\\) has middle coordinate one instead of four."
+      },
+      "common_mistakes": [
+        "\\((1,1,1)\\) has middle coordinate one instead of two.",
+        "\\((1,0,1)\\) violates \\(y=x+z\\)."
+      ],
+      "key_takeaway": "A parametrised plane often yields a simple linear coordinate constraint."
+    },
+    {
+      "question_position": 43,
+      "solution_steps": [
+        "Let \\(t=\\log_2x\\), so \\(\\log_x2=1/t\\).",
+        "The equation gives \\(2t^2-5t+2=0\\), hence \\(t=2\\) or \\(t=1/2\\).",
+        "The solutions are \\(x=4\\) and \\(x=\\sqrt2\\), with product \\(4\\sqrt2\\)."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "\\(2\\sqrt2\\) uses \\(x=2\\) instead of \\(x=4\\).",
+        "B": "\\(8\\) incorrectly treats the exponents as integers.",
+        "D": "\\(2\\) ignores one solution."
+      },
+      "common_mistakes": [
+        "\\(2\\sqrt2\\) uses \\(x=2\\) instead of \\(x=4\\).",
+        "\\(8\\) incorrectly treats the exponents as integers."
+      ],
+      "key_takeaway": "Reciprocal logarithms turn a two-base equation into a quadratic."
+    },
+    {
+      "question_position": 44,
+      "solution_steps": [
+        "Consider \\(h(x)=x-1-\\ln x\\).",
+        "Its derivative is \\(h'(x)=1-1/x\\), negative on \\((0,1)\\) and positive on \\((1,\\infty)\\).",
+        "The unique global minimum occurs at \\(x=1\\), where \\(h(1)=0\\); hence exactly one solution."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "B": "The strict minimum structure excludes an interval of zeros.",
+        "C": "Two would require another zero despite the strict decrease-then-increase pattern.",
+        "D": "Zero misses the equality at \\(x=1\\)."
+      },
+      "common_mistakes": [
+        "The strict minimum structure excludes an interval of zeros.",
+        "Two would require another zero despite the strict decrease-then-increase pattern."
+      ],
+      "key_takeaway": "Convexity or monotonicity can prove uniqueness of transcendental roots."
+    },
+    {
+      "question_position": 45,
+      "solution_steps": [
+        "Convert the logarithm to exponential form: \\(a^{3/2}=8=2^3\\).",
+        "Raise both sides to the power \\(2/3\\): \\(a=2^2=4\\).",
+        "Therefore \\(\\log_2a=2\\)."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "One would imply \\(a=2\\), giving \\(\\log_a8=3\\).",
+        "B": "Four would imply \\(a=16\\), inconsistent with the given logarithm.",
+        "C": "Three would imply \\(a=8\\), giving \\(\\log_a8=1\\)."
+      },
+      "common_mistakes": [
+        "One would imply \\(a=2\\), giving \\(\\log_a8=3\\).",
+        "Four would imply \\(a=16\\), inconsistent with the given logarithm."
+      ],
+      "key_takeaway": "Convert between logarithmic and exponential forms before comparing bases."
+    }
+  ]
+}
