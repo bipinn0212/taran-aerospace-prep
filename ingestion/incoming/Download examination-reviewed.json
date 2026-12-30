@@ -1,0 +1,432 @@
+{
+  "schema_version": "1.0",
+  "exam": {
+    "title": "Physics Practice Level 4 - 60 minutes - 2026-12-30",
+    "subject": "Physics",
+    "duration_minutes": 60,
+    "feedback_mode": "delayed",
+    "difficulty": "advanced"
+  },
+  "questions": [
+    {
+      "position": 1,
+      "subject": "Physics",
+      "topic": "Dynamics and friction",
+      "question_text": "A block enters a rough horizontal section at 12 m/s. The coefficient of kinetic friction is 0.20 for the first 10 m and 0.40 thereafter. With g=10 m/s², how far into the second section does it travel before stopping? Give the numerical answer in m.",
+      "options": {
+        "A": "\\(13\\)",
+        "B": "\\(8\\)",
+        "C": "\\(26\\)",
+        "D": "\\(36\\)"
+      },
+      "correct_option": "A",
+      "worked_solution": "The first section removes speed squared by 2(0.20)(10)(10)=40. At the boundary, v²=144-40=104. On the second section, d=104/[2(0.40)(10)]=13."
+    },
+    {
+      "position": 2,
+      "subject": "Physics",
+      "topic": "Dynamics and friction",
+      "question_text": "A 4 kg block is pulled up a 30° slope by a 40 N force parallel to the slope. Kinetic friction is 0.20 and g=10 m/s². Find its acceleration up the slope (take cos30°=0.866). Give the numerical answer in m/s².",
+      "options": {
+        "A": "\\(2.5\\)",
+        "B": "\\(5\\)",
+        "C": "\\(0.5\\)",
+        "D": "\\(3.268\\)"
+      },
+      "correct_option": "D",
+      "worked_solution": "Down-slope gravity is mg sin30°=20 N. Friction is 0.20mg cos30°=6.928 N. Net force is 40-20-6.928=13.072 N; acceleration is 3.268 m/s²."
+    },
+    {
+      "position": 3,
+      "subject": "Physics",
+      "topic": "Dynamics and friction",
+      "question_text": "A 2 kg block on a horizontal table is connected over a light pulley to a hanging 3 kg mass. The table has kinetic friction coefficient 0.25. With g=10 m/s², find the acceleration magnitude. Give the numerical answer in m/s².",
+      "options": {
+        "A": "\\(6\\)",
+        "B": "\\(4\\)",
+        "C": "\\(5\\)",
+        "D": "\\(2\\)"
+      },
+      "correct_option": "C",
+      "worked_solution": "Friction on the table block is 0.25(2)(10)=5 N. The driving force on the system is 30-5=25 N. Total mass is 5 kg, giving a=25/5=5 m/s²."
+    },
+    {
+      "position": 4,
+      "subject": "Physics",
+      "topic": "Dynamics and friction",
+      "question_text": "A car travelling at 20 m/s reacts for 0.75 s before braking on a level road with friction coefficient 0.50. With g=10 m/s², find the total distance from hazard detection to rest. Give the numerical answer in m.",
+      "options": {
+        "A": "\\(40\\)",
+        "B": "\\(55\\)",
+        "C": "\\(15\\)",
+        "D": "\\(80\\)"
+      },
+      "correct_option": "B",
+      "worked_solution": "Reaction distance is 20(0.75)=15 m. Braking deceleration is 0.50(10)=5 m/s². Braking distance is 20²/(2·5)=40 m; total is 55 m."
+    },
+    {
+      "position": 5,
+      "subject": "Physics",
+      "topic": "Dynamics and friction",
+      "question_text": "A 5 kg crate is pushed horizontally with 30 N. The coefficient of kinetic friction is 0.40, g=10 m/s². Starting at 2 m/s, what is its speed after 4 m? Give the numerical answer in m/s.",
+      "options": {
+        "A": "\\(4.472\\)",
+        "B": "\\(2\\)",
+        "C": "\\(6\\)",
+        "D": "\\(5.292\\)"
+      },
+      "correct_option": "A",
+      "worked_solution": "Friction is 0.40(5)(10)=20 N. Net force 10 N gives a=2 m/s². v²=2²+2(2)(4)=20, so v=√20≈4.472 m/s."
+    },
+    {
+      "position": 6,
+      "subject": "Physics",
+      "topic": "Energy conservation",
+      "question_text": "A 2 kg object starts from rest 5 m above a reference level. It loses 20 J to drag before reaching the reference level. With g=10 m/s², find its speed there. Give the numerical answer in m/s.",
+      "options": {
+        "A": "\\(10\\)",
+        "B": "\\(8\\)",
+        "C": "\\(6.325\\)",
+        "D": "\\(8.944\\)"
+      },
+      "correct_option": "D",
+      "worked_solution": "Initial gravitational energy is 2(10)(5)=100 J. Final kinetic energy is 100-20=80 J. v=√(2·80/2)=√80≈8.944 m/s."
+    },
+    {
+      "position": 7,
+      "subject": "Physics",
+      "topic": "Energy conservation",
+      "question_text": "A spring of stiffness 200 N/m is compressed 0.30 m and launches a 0.50 kg cart on a frictionless track. Find its speed when the spring reaches natural length. Give the numerical answer in m/s.",
+      "options": {
+        "A": "\\(3\\)",
+        "B": "\\(9\\)",
+        "C": "\\(6\\)",
+        "D": "\\(12\\)"
+      },
+      "correct_option": "C",
+      "worked_solution": "Spring energy is (1/2)(200)(0.30²)=9 J. At release this equals (1/2)(0.50)v². Thus v²=36 and v=6 m/s."
+    },
+    {
+      "position": 8,
+      "subject": "Physics",
+      "topic": "Energy conservation",
+      "question_text": "A pendulum bob is released from rest at 60° to the downward vertical on a string 2 m long. With g=10 m/s², find its speed at the bottom. Give the numerical answer in m/s.",
+      "options": {
+        "A": "\\(6.325\\)",
+        "B": "\\(4.472\\)",
+        "C": "\\(3.162\\)",
+        "D": "\\(10\\)"
+      },
+      "correct_option": "B",
+      "worked_solution": "Vertical drop is L(1-cos60°)=2(0.5)=1 m. mgh=(1/2)mv². v=√(2·10·1)=√20≈4.472 m/s."
+    },
+    {
+      "position": 9,
+      "subject": "Physics",
+      "topic": "Energy conservation",
+      "question_text": "A 1 kg cart at 8 m/s climbs a ramp and experiences a constant 3 N resistive force over 4 m. With g=10 m/s², what vertical height can it reach when momentarily at rest? Give the numerical answer in m.",
+      "options": {
+        "A": "\\(2\\)",
+        "B": "\\(3.2\\)",
+        "C": "\\(1.2\\)",
+        "D": "\\(4.4\\)"
+      },
+      "correct_option": "A",
+      "worked_solution": "Initial kinetic energy is 32 J. Resistance dissipates 3(4)=12 J. Remaining 20 J is mgh, giving h=2 m."
+    },
+    {
+      "position": 10,
+      "subject": "Physics",
+      "topic": "Energy conservation",
+      "question_text": "A 2 kg object slides down from rest through a vertical drop of 3 m and arrives at 6 m/s. With g=10 m/s², how much mechanical energy was dissipated? Give the numerical answer in J.",
+      "options": {
+        "A": "\\(36\\)",
+        "B": "\\(60\\)",
+        "C": "\\(12\\)",
+        "D": "\\(24\\)"
+      },
+      "correct_option": "D",
+      "worked_solution": "Potential energy decrease is 2(10)(3)=60 J. Final kinetic energy is (1/2)(2)(6²)=36 J. Dissipated energy is 60-36=24 J."
+    },
+    {
+      "position": 11,
+      "subject": "Physics",
+      "topic": "Circular motion",
+      "question_text": "A 1000 kg car takes a flat curve of radius 50 m at 15 m/s. With g=10 m/s², what minimum static friction coefficient prevents sliding? Give the numerical answer in dimensionless.",
+      "options": {
+        "A": "\\(0.3\\)",
+        "B": "\\(0.9\\)",
+        "C": "\\(0.45\\)",
+        "D": "\\(0.225\\)"
+      },
+      "correct_option": "C",
+      "worked_solution": "Required radial force is mv²/r. Maximum static friction is μmg. μ≥v²/(rg)=225/500=0.45."
+    },
+    {
+      "position": 12,
+      "subject": "Physics",
+      "topic": "Circular motion",
+      "question_text": "A banked curve of radius 80 m is designed for frictionless travel at 20 m/s. With g=10 m/s², what is tan of the banking angle? Give the numerical answer in dimensionless.",
+      "options": {
+        "A": "\\(0.25\\)",
+        "B": "\\(0.5\\)",
+        "C": "\\(2\\)",
+        "D": "\\(4\\)"
+      },
+      "correct_option": "B",
+      "worked_solution": "Vertical force balance gives N cosθ=mg. Radial force balance gives N sinθ=mv²/r. Divide: tanθ=v²/(rg)=400/800=0.5."
+    },
+    {
+      "position": 13,
+      "subject": "Physics",
+      "topic": "Circular motion",
+      "question_text": "A 0.50 kg mass on a string moves in a horizontal circle of radius 2 m at 4 m/s. The speed doubles while radius stays fixed. By how many newtons does the required centripetal force increase? Give the numerical answer in N.",
+      "options": {
+        "A": "\\(12\\)",
+        "B": "\\(4\\)",
+        "C": "\\(8\\)",
+        "D": "\\(16\\)"
+      },
+      "correct_option": "A",
+      "worked_solution": "Initial force is mv²/r=0.5(16)/2=4 N. Doubled speed multiplies force by four, so new force is 16 N. Increase is 16-4=12 N."
+    },
+    {
+      "position": 14,
+      "subject": "Physics",
+      "topic": "Circular motion",
+      "question_text": "A rider moves over the top of a convex hill of radius 20 m at 10 m/s. With g=10 m/s², what is the normal force as a fraction of weight? Give the numerical answer in dimensionless.",
+      "options": {
+        "A": "\\(1.5\\)",
+        "B": "\\(1\\)",
+        "C": "\\(0\\)",
+        "D": "\\(0.5\\)"
+      },
+      "correct_option": "D",
+      "worked_solution": "At the crest, mg-N=mv²/r. Thus N/(mg)=1-v²/(rg). N/(mg)=1-100/200=0.5."
+    },
+    {
+      "position": 15,
+      "subject": "Physics",
+      "topic": "Circular motion",
+      "question_text": "A 0.20 kg ball rotates in a horizontal circle of radius 0.50 m at 2 revolutions per second. Using π²≈9.87, what is the centripetal force? Give the numerical answer in N.",
+      "options": {
+        "A": "\\(3.16\\)",
+        "B": "\\(7.9\\)",
+        "C": "\\(15.79\\)",
+        "D": "\\(31.58\\)"
+      },
+      "correct_option": "C",
+      "worked_solution": "Angular speed is ω=2πf=4π rad/s. Centripetal force is mrω². F=0.20(0.50)(16π²)=1.6π²≈15.79 N."
+    },
+    {
+      "position": 16,
+      "subject": "Physics",
+      "topic": "Electric circuits",
+      "question_text": "A 12 V ideal battery feeds a 2 Ω resistor in series with a parallel combination of 3 Ω and 6 Ω. Find total current. Give the numerical answer in A.",
+      "options": {
+        "A": "\\(2\\)",
+        "B": "\\(3\\)",
+        "C": "\\(4\\)",
+        "D": "\\(6\\)"
+      },
+      "correct_option": "B",
+      "worked_solution": "Parallel equivalent is (3·6)/(3+6)=2 Ω. Total resistance is 2+2=4 Ω. Current is 12/4=3 A."
+    },
+    {
+      "position": 17,
+      "subject": "Physics",
+      "topic": "Electric circuits",
+      "question_text": "A 12 V source drives a 4 Ω resistor in series with an 8 Ω resistor. What is the power dissipated in the 8 Ω resistor? Give the numerical answer in W.",
+      "options": {
+        "A": "\\(8\\)",
+        "B": "\\(12\\)",
+        "C": "\\(16\\)",
+        "D": "\\(4\\)"
+      },
+      "correct_option": "A",
+      "worked_solution": "Current is 12/(4+8)=1 A. Power in 8 Ω is I²R. P=1²(8)=8 W."
+    },
+    {
+      "position": 18,
+      "subject": "Physics",
+      "topic": "Electric circuits",
+      "question_text": "A 10 V ideal battery with internal resistance 1 Ω is connected to a 4 Ω load. Find the terminal voltage across the load. Give the numerical answer in V.",
+      "options": {
+        "A": "\\(10\\)",
+        "B": "\\(2\\)",
+        "C": "\\(12\\)",
+        "D": "\\(8\\)"
+      },
+      "correct_option": "D",
+      "worked_solution": "Total resistance is 1+4=5 Ω. Current is 10/5=2 A. Terminal voltage is IR=2(4)=8 V."
+    },
+    {
+      "position": 19,
+      "subject": "Physics",
+      "topic": "Electric circuits",
+      "question_text": "A 6 Ω resistor and a 3 Ω resistor are in parallel across 12 V. Find the total electrical power delivered. Give the numerical answer in W.",
+      "options": {
+        "A": "\\(48\\)",
+        "B": "\\(24\\)",
+        "C": "\\(72\\)",
+        "D": "\\(96\\)"
+      },
+      "correct_option": "C",
+      "worked_solution": "Equivalent resistance is (6·3)/(6+3)=2 Ω. Total current is 12/2=6 A. Total power is VI=12(6)=72 W."
+    },
+    {
+      "position": 20,
+      "subject": "Physics",
+      "topic": "Electric circuits",
+      "question_text": "A capacitor of 200 μF is charged to 10 V. What is its stored energy in millijoules? Give the numerical answer in mJ.",
+      "options": {
+        "A": "\\(20\\)",
+        "B": "\\(10\\)",
+        "C": "\\(1\\)",
+        "D": "\\(100\\)"
+      },
+      "correct_option": "B",
+      "worked_solution": "Convert capacitance: 200 μF=2×10⁻⁴ F. Use E=(1/2)CV². E=0.5(2×10⁻⁴)(100)=0.01 J=10 mJ."
+    },
+    {
+      "position": 21,
+      "subject": "Physics",
+      "topic": "Waves and resonance",
+      "question_text": "A string fixed at both ends has length 1.2 m and wave speed 120 m/s. What is the frequency of its third harmonic? Give the numerical answer in Hz.",
+      "options": {
+        "A": "\\(150\\)",
+        "B": "\\(50\\)",
+        "C": "\\(100\\)",
+        "D": "\\(300\\)"
+      },
+      "correct_option": "A",
+      "worked_solution": "Allowed frequencies are f_n=nv/(2L). Fundamental is 120/(2.4)=50 Hz. Third harmonic is 3(50)=150 Hz."
+    },
+    {
+      "position": 22,
+      "subject": "Physics",
+      "topic": "Waves and resonance",
+      "question_text": "A pipe closed at one end is 0.85 m long. The speed of sound is 340 m/s. What is its lowest resonance frequency? Give the numerical answer in Hz.",
+      "options": {
+        "A": "\\(200\\)",
+        "B": "\\(400\\)",
+        "C": "\\(50\\)",
+        "D": "\\(100\\)"
+      },
+      "correct_option": "D",
+      "worked_solution": "A closed-open pipe has a quarter-wavelength fundamental. λ=4L=3.4 m. f=v/λ=340/3.4=100 Hz."
+    },
+    {
+      "position": 23,
+      "subject": "Physics",
+      "topic": "Waves and resonance",
+      "question_text": "Two tones have frequencies 440 Hz and 446 Hz. What beat frequency is heard? Give the numerical answer in Hz.",
+      "options": {
+        "A": "\\(886\\)",
+        "B": "\\(443\\)",
+        "C": "\\(6\\)",
+        "D": "\\(3\\)"
+      },
+      "correct_option": "C",
+      "worked_solution": "Beat frequency is the absolute frequency difference. |446-440|=6 Hz. The amplitude envelope repeats 6 times per second."
+    },
+    {
+      "position": 24,
+      "subject": "Physics",
+      "topic": "Waves and resonance",
+      "question_text": "A wave travels at 30 m/s with frequency 5 Hz. A second wave in the same medium has frequency 10 Hz. What is its wavelength? Give the numerical answer in m.",
+      "options": {
+        "A": "\\(6\\)",
+        "B": "\\(3\\)",
+        "C": "\\(1.5\\)",
+        "D": "\\(15\\)"
+      },
+      "correct_option": "B",
+      "worked_solution": "The wave speed remains 30 m/s in the same non-dispersive medium. Use λ=v/f. New wavelength is 30/10=3 m."
+    },
+    {
+      "position": 25,
+      "subject": "Physics",
+      "topic": "Waves and resonance",
+      "question_text": "A 2 m string fixed at both ends vibrates in a standing-wave mode with 4 antinodes. If wave speed is 80 m/s, find the frequency. Give the numerical answer in Hz.",
+      "options": {
+        "A": "\\(80\\)",
+        "B": "\\(20\\)",
+        "C": "\\(40\\)",
+        "D": "\\(160\\)"
+      },
+      "correct_option": "A",
+      "worked_solution": "Four antinodes mean the fourth harmonic, n=4. λ=2L/n=4/4=1 m. f=v/λ=80 Hz."
+    },
+    {
+      "position": 26,
+      "subject": "Physics",
+      "topic": "Momentum and impulse",
+      "question_text": "A 2 kg cart moving at 6 m/s collides and sticks to a stationary 4 kg cart. Find their common speed. Give the numerical answer in m/s.",
+      "options": {
+        "A": "\\(3\\)",
+        "B": "\\(6\\)",
+        "C": "\\(4\\)",
+        "D": "\\(2\\)"
+      },
+      "correct_option": "D",
+      "worked_solution": "Initial momentum is 2(6)=12 kg m/s. Final mass is 2+4=6 kg. Conservation of momentum gives v=12/6=2 m/s."
+    },
+    {
+      "position": 27,
+      "subject": "Physics",
+      "topic": "Momentum and impulse",
+      "question_text": "A 0.20 kg ball approaches a wall at 10 m/s and rebounds at 8 m/s along the opposite direction. Contact lasts 0.020 s. Find average force magnitude. Give the numerical answer in N.",
+      "options": {
+        "A": "\\(20\\)",
+        "B": "\\(100\\)",
+        "C": "\\(180\\)",
+        "D": "\\(90\\)"
+      },
+      "correct_option": "C",
+      "worked_solution": "Take initial velocity as +10 m/s and final as -8 m/s. Impulse magnitude is 0.20|(-8)-10|=3.6 N s. Average force is 3.6/0.020=180 N."
+    },
+    {
+      "position": 28,
+      "subject": "Physics",
+      "topic": "Momentum and impulse",
+      "question_text": "A 1 kg cart at 4 m/s collides elastically head-on with an identical stationary cart. What is the speed of the first cart immediately afterwards? Give the numerical answer in m/s.",
+      "options": {
+        "A": "\\(2\\)",
+        "B": "\\(0\\)",
+        "C": "\\(4\\)",
+        "D": "\\(8\\)"
+      },
+      "correct_option": "B",
+      "worked_solution": "In a one-dimensional elastic collision of equal masses, velocities exchange. The initially moving cart transfers its 4 m/s velocity to the stationary cart. The first cart therefore stops."
+    },
+    {
+      "position": 29,
+      "subject": "Physics",
+      "topic": "Momentum and impulse",
+      "question_text": "A 3 kg object initially at rest experiences a triangular force-time pulse of peak 12 N and duration 2 s. Find its final speed. Give the numerical answer in m/s.",
+      "options": {
+        "A": "\\(4\\)",
+        "B": "\\(8\\)",
+        "C": "\\(2\\)",
+        "D": "\\(12\\)"
+      },
+      "correct_option": "A",
+      "worked_solution": "Impulse is area under force-time curve. Triangle area is (1/2)(2)(12)=12 N s. Δv=J/m=12/3=4 m/s."
+    },
+    {
+      "position": 30,
+      "subject": "Physics",
+      "topic": "Momentum and impulse",
+      "question_text": "A 2 kg cart moving right at 5 m/s collides and sticks to a 3 kg cart moving left at 2 m/s. Find the common velocity, taking right as positive. Give the numerical answer in m/s.",
+      "options": {
+        "A": "\\(3.2\\)",
+        "B": "\\(1.6\\)",
+        "C": "\\(-0.8\\)",
+        "D": "\\(0.8\\)"
+      },
+      "correct_option": "D",
+      "worked_solution": "Initial momentum is 2(5)+3(-2)=4 kg m/s. Combined mass is 5 kg. Common velocity is 4/5=+0.8 m/s."
+    }
+  ]
+}
