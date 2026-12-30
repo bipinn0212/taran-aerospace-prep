@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Examination review | Taran Aerospace Prep</title>
-<style>:root{font:16px system-ui,Arial,sans-serif;color:#203448;background:#f3f6fa}body{margin:0;padding:18px}main{max-width:920px;margin:auto;background:#fff;padding:clamp(16px,4vw,32px);border-radius:12px}a{color:#175a91}.card{border:1px solid #d7e0e9;border-radius:10px;margin:18px 0;padding:18px}.muted{color:#536578}details{margin-top:12px;padding:10px;background:#f6f9fc;border-radius:8px}summary{cursor:pointer;font-weight:650}.math{overflow-x:auto}li{margin:8px 0}mjx-container{max-width:100%;overflow-x:auto}</style>
+<style>:root{font:16px system-ui,Arial,sans-serif;color:#203448;background:#f3f6fa}body{margin:0;padding:18px}main{max-width:920px;margin:auto;background:#fff;padding:clamp(16px,4vw,32px);border-radius:12px}a{color:#175a91}.card{border:1px solid #d7e0e9;border-radius:10px;margin:18px 0;padding:18px}.muted{color:#536578}details{margin-top:12px;padding:10px;background:#f6f9fc;border-radius:8px}summary{cursor:pointer;font-weight:650}.math{overflow-x:auto}li{margin:8px 0}mjx-container{max-width:100%;overflow-x:auto}.feedback-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin-top:14px}.feedback-cell{min-width:0;border:1px solid #d7e0e9;border-radius:8px;background:#f6f9fc;padding:10px}.feedback-cell.full{grid-column:1/-1}.feedback-cell details{margin:0;padding:0;background:transparent}.feedback-cell summary{font-size:1rem}.feedback-cell p,.feedback-cell li{overflow-wrap:anywhere}.feedback-cell ol,.feedback-cell ul{padding-left:24px}@media(max-width:640px){.feedback-grid{grid-template-columns:minmax(0,1fr)}.feedback-cell.full{grid-column:auto}} </style>
 <script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},startup:{typeset:false}};</script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script></head><body><main>
 <a href="student.html">Back to examinations</a><h1>Review your examination</h1><p id="status" role="status">Checking access...</p><div id="summary"></div><section id="review"></section>
 </main><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script><script>
@@ -25,11 +25,19 @@ async function init(){
  const byPosition=new Map((answers||[]).map(a=>[positions.get(a.question_id),a.selected_option]));let correct=0,scored=0;
  for(const s of solutions){const box=el('article');box.className='card';box.append(el('h2','Question '+s.question_position));const selected=byPosition.get(s.question_position);
  if(selected!==undefined){scored++;if(selected===s.correct_option)correct++;box.append(el('p','Your answer: '+(selected||'Unanswered')+' | Correct answer: '+s.correct_option))}else box.append(el('p','Correct answer: '+s.correct_option));
- paragraphSection(box,'Worked solution',s.worked_solution||'No worked solution provided.');
- const f=feedbackById.get(s.question_id);if(f){section(box,'Step-by-step solution',f.solution_steps,true);paragraphSection(box,'Faster method',f.faster_method);
- const choices=f.option_elimination&&typeof f.option_elimination==='object'?Object.entries(f.option_elimination).filter(([k,v])=>['A','B','C','D'].includes(k)&&typeof v==='string'&&v.trim()):[];
- section(box,'Why other options are incorrect',choices.map(([k,v])=>k+': '+v));section(box,'Common mistakes',f.common_mistakes);paragraphSection(box,'Key takeaway',f.key_takeaway);
- }review.append(box)}
+ const grid=el('div');grid.className='feedback-grid';
+   function cell(full=false){const x=el('div');x.className='feedback-cell'+(full?' full':'');grid.append(x);return x}
+   paragraphSection(cell(true),'Worked solution',s.worked_solution||'No worked solution provided.');
+   const f=feedbackById.get(s.question_id);
+   if(f){
+     section(cell(),'Step by step',f.solution_steps,true);
+     paragraphSection(cell(),'Faster Method',f.faster_method);
+     const choices=f.option_elimination&&typeof f.option_elimination==='object'?Object.entries(f.option_elimination).filter(([k,v])=>['A','B','C','D'].includes(k)&&typeof v==='string'&&v.trim()):[];
+     section(cell(),'Why other options are incorrect',choices.map(([k,v])=>k+': '+v));
+     section(cell(),'Common Mistakes',f.common_mistakes);
+     paragraphSection(cell(true),'Key Takeaway',f.key_takeaway);
+   }
+   box.append(grid);review.append(box)}
  summary.append(el('p',scored===solutions.length?`Correct answers: ${correct} of ${scored}.`:`${solutions.length} solutions released. Your selected answers could not all be matched.`));
  status.textContent='Feedback released. Expand each section to learn more.';
  for(let n=0;n<60&&!window.MathJax?.typesetPromise;n++)await new Promise(r=>setTimeout(r,100));
