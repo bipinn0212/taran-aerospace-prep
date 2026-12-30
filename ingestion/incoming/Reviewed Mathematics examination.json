@@ -1,0 +1,642 @@
+{
+  "schema_version": "1.0",
+  "exam": {
+    "title": "Advanced Mathematics Challenge: 45 Questions, 60 Minutes",
+    "subject": "Maths",
+    "duration_minutes": 60,
+    "feedback_mode": "delayed",
+    "difficulty": "advanced"
+  },
+  "questions": [
+    {
+      "position": 1,
+      "subject": "Maths",
+      "topic": "Algebraic identities",
+      "question_text": "Positive numbers \\(a\\) and \\(b\\) satisfy \\(a+b=5\\) and \\(ab=6\\). Determine \\((a+b)^2-a^2-b^2\\).",
+      "options": {
+        "A": "\\(6.0000\\)",
+        "B": "\\(-12.0000\\)",
+        "C": "\\(18.0000\\)",
+        "D": "\\(12.0000\\)"
+      },
+      "correct_option": "D",
+      "worked_solution": "Expand the square to obtain twice the product. The required answer is \\(12.0000\\)."
+    },
+    {
+      "position": 2,
+      "subject": "Maths",
+      "topic": "Algebraic identities",
+      "question_text": "Positive numbers \\(a\\) and \\(b\\) satisfy \\(a+b=7\\) and \\(ab=12\\). Determine \\((a+b)^2-a^2-b^2\\).",
+      "options": {
+        "A": "\\(-24.0000\\)",
+        "B": "\\(36.0000\\)",
+        "C": "\\(12.0000\\)",
+        "D": "\\(24.0000\\)"
+      },
+      "correct_option": "D",
+      "worked_solution": "Expand the square to obtain twice the product. The required answer is \\(24.0000\\)."
+    },
+    {
+      "position": 3,
+      "subject": "Maths",
+      "topic": "Algebraic identities",
+      "question_text": "Positive numbers \\(a\\) and \\(b\\) satisfy \\(a+b=9\\) and \\(ab=20\\). Determine \\((a+b)^2-a^2-b^2\\).",
+      "options": {
+        "A": "\\(60.0000\\)",
+        "B": "\\(40.0000\\)",
+        "C": "\\(20.0000\\)",
+        "D": "\\(-40.0000\\)"
+      },
+      "correct_option": "B",
+      "worked_solution": "Expand the square to obtain twice the product. The required answer is \\(40.0000\\)."
+    },
+    {
+      "position": 4,
+      "subject": "Maths",
+      "topic": "Polynomial roots",
+      "question_text": "A monic quadratic has roots \\(2\\) and \\(5\\). A second monic quadratic has roots equal to the reciprocals of the first roots. What is the reciprocal of the constant coefficient of the second polynomial?",
+      "options": {
+        "A": "\\(5.0000\\)",
+        "B": "\\(15.0000\\)",
+        "C": "\\(10.0000\\)",
+        "D": "\\(-10.0000\\)"
+      },
+      "correct_option": "C",
+      "worked_solution": "The second constant term is the product of reciprocal roots, hence its reciprocal is the original root product. The required answer is \\(10.0000\\)."
+    },
+    {
+      "position": 5,
+      "subject": "Maths",
+      "topic": "Polynomial roots",
+      "question_text": "A monic quadratic has roots \\(3\\) and \\(6\\). A second monic quadratic has roots equal to the reciprocals of the first roots. What is the reciprocal of the constant coefficient of the second polynomial?",
+      "options": {
+        "A": "\\(18.0000\\)",
+        "B": "\\(9.0000\\)",
+        "C": "\\(-18.0000\\)",
+        "D": "\\(27.0000\\)"
+      },
+      "correct_option": "A",
+      "worked_solution": "The second constant term is the product of reciprocal roots, hence its reciprocal is the original root product. The required answer is \\(18.0000\\)."
+    },
+    {
+      "position": 6,
+      "subject": "Maths",
+      "topic": "Polynomial roots",
+      "question_text": "A monic quadratic has roots \\(4\\) and \\(7\\). A second monic quadratic has roots equal to the reciprocals of the first roots. What is the reciprocal of the constant coefficient of the second polynomial?",
+      "options": {
+        "A": "\\(-28.0000\\)",
+        "B": "\\(42.0000\\)",
+        "C": "\\(14.0000\\)",
+        "D": "\\(28.0000\\)"
+      },
+      "correct_option": "D",
+      "worked_solution": "The second constant term is the product of reciprocal roots, hence its reciprocal is the original root product. The required answer is \\(28.0000\\)."
+    },
+    {
+      "position": 7,
+      "subject": "Maths",
+      "topic": "Absolute-value equations",
+      "question_text": "For \\(x>4\\), solve \\(|x-2|+|x-4|=6\\) for \\(x\\).",
+      "options": {
+        "A": "\\(-6.0000\\)",
+        "B": "\\(9.0000\\)",
+        "C": "\\(6.0000\\)",
+        "D": "\\(3.0000\\)"
+      },
+      "correct_option": "C",
+      "worked_solution": "In the given domain both absolute values have positive interiors. Solve the resulting linear equation. The required answer is \\(6.0000\\)."
+    },
+    {
+      "position": 8,
+      "subject": "Maths",
+      "topic": "Absolute-value equations",
+      "question_text": "For \\(x>5\\), solve \\(|x-3|+|x-5|=8\\) for \\(x\\).",
+      "options": {
+        "A": "\\(-8.0000\\)",
+        "B": "\\(8.0000\\)",
+        "C": "\\(12.0000\\)",
+        "D": "\\(4.0000\\)"
+      },
+      "correct_option": "B",
+      "worked_solution": "In the given domain both absolute values have positive interiors. Solve the resulting linear equation. The required answer is \\(8.0000\\)."
+    },
+    {
+      "position": 9,
+      "subject": "Maths",
+      "topic": "Absolute-value equations",
+      "question_text": "For \\(x>6\\), solve \\(|x-4|+|x-6|=10\\) for \\(x\\).",
+      "options": {
+        "A": "\\(10.0000\\)",
+        "B": "\\(-10.0000\\)",
+        "C": "\\(5.0000\\)",
+        "D": "\\(15.0000\\)"
+      },
+      "correct_option": "A",
+      "worked_solution": "In the given domain both absolute values have positive interiors. Solve the resulting linear equation. The required answer is \\(10.0000\\)."
+    },
+    {
+      "position": 10,
+      "subject": "Maths",
+      "topic": "Logarithms and constraints",
+      "question_text": "For positive \\(x\\), suppose \\(\\log_2(x)=3\\). Find \\(\\log_2(x^2)\\).",
+      "options": {
+        "A": "\\(-6.0000\\)",
+        "B": "\\(9.0000\\)",
+        "C": "\\(6.0000\\)",
+        "D": "\\(3.0000\\)"
+      },
+      "correct_option": "C",
+      "worked_solution": "Use logarithm power rules and the given logarithmic relation. The required answer is \\(6.0000\\)."
+    },
+    {
+      "position": 11,
+      "subject": "Maths",
+      "topic": "Logarithms and constraints",
+      "question_text": "For positive \\(x\\), suppose \\(\\log_3(x)=4\\). Find \\(\\log_3(x^3)\\).",
+      "options": {
+        "A": "\\(6.0000\\)",
+        "B": "\\(12.0000\\)",
+        "C": "\\(18.0000\\)",
+        "D": "\\(-12.0000\\)"
+      },
+      "correct_option": "B",
+      "worked_solution": "Use logarithm power rules and the given logarithmic relation. The required answer is \\(12.0000\\)."
+    },
+    {
+      "position": 12,
+      "subject": "Maths",
+      "topic": "Logarithms and constraints",
+      "question_text": "For positive \\(x\\), suppose \\(\\log_4(x)=5\\). Find \\(\\log_4(x^4)\\).",
+      "options": {
+        "A": "\\(20.0000\\)",
+        "B": "\\(10.0000\\)",
+        "C": "\\(30.0000\\)",
+        "D": "\\(-20.0000\\)"
+      },
+      "correct_option": "A",
+      "worked_solution": "Use logarithm power rules and the given logarithmic relation. The required answer is \\(20.0000\\)."
+    },
+    {
+      "position": 13,
+      "subject": "Maths",
+      "topic": "Function composition",
+      "question_text": "Let \\(f(x)=x^2+2\\) and \\(g(x)=x+1\\). Evaluate \\(f(g(1))-g(f(1))\\).",
+      "options": {
+        "A": "\\(3.0000\\)",
+        "B": "\\(1.0000\\)",
+        "C": "\\(-2.0000\\)",
+        "D": "\\(2.0000\\)"
+      },
+      "correct_option": "D",
+      "worked_solution": "Compute the two compositions separately, respecting their order. The required answer is \\(2.0000\\)."
+    },
+    {
+      "position": 14,
+      "subject": "Maths",
+      "topic": "Function composition",
+      "question_text": "Let \\(f(x)=x^2+3\\) and \\(g(x)=x+1\\). Evaluate \\(f(g(1))-g(f(1))\\).",
+      "options": {
+        "A": "\\(2.0000\\)",
+        "B": "\\(-2.0000\\)",
+        "C": "\\(3.0000\\)",
+        "D": "\\(1.0000\\)"
+      },
+      "correct_option": "A",
+      "worked_solution": "Compute the two compositions separately, respecting their order. The required answer is \\(2.0000\\)."
+    },
+    {
+      "position": 15,
+      "subject": "Maths",
+      "topic": "Function composition",
+      "question_text": "Let \\(f(x)=x^2+4\\) and \\(g(x)=x+1\\). Evaluate \\(f(g(1))-g(f(1))\\).",
+      "options": {
+        "A": "\\(-2.0000\\)",
+        "B": "\\(1.0000\\)",
+        "C": "\\(3.0000\\)",
+        "D": "\\(2.0000\\)"
+      },
+      "correct_option": "D",
+      "worked_solution": "Compute the two compositions separately, respecting their order. The required answer is \\(2.0000\\)."
+    },
+    {
+      "position": 16,
+      "subject": "Maths",
+      "topic": "Differentiation and parameters",
+      "question_text": "For \\(f(x)=x^3-18x\\), determine the slope of the tangent at \\(x=0\\). ",
+      "options": {
+        "A": "\\(-15.0000\\)",
+        "B": "\\(-21.0000\\)",
+        "C": "\\(18.0000\\)",
+        "D": "\\(-18.0000\\)"
+      },
+      "correct_option": "D",
+      "worked_solution": "The derivative is \\(f'(x)=3x^2-18\\), hence at zero the slope is \\(-18\\)."
+    },
+    {
+      "position": 17,
+      "subject": "Maths",
+      "topic": "Differentiation and parameters",
+      "question_text": "For \\(f(x)=x^3-36x\\), determine the slope of the tangent at \\(x=0\\). ",
+      "options": {
+        "A": "\\(-39.0000\\)",
+        "B": "\\(-33.0000\\)",
+        "C": "\\(-36.0000\\)",
+        "D": "\\(36.0000\\)"
+      },
+      "correct_option": "C",
+      "worked_solution": "The derivative is \\(f'(x)=3x^2-36\\), hence at zero the slope is \\(-36\\)."
+    },
+    {
+      "position": 18,
+      "subject": "Maths",
+      "topic": "Differentiation and parameters",
+      "question_text": "For \\(f(x)=x^3-60x\\), determine the slope of the tangent at \\(x=0\\). ",
+      "options": {
+        "A": "\\(60.0000\\)",
+        "B": "\\(-60.0000\\)",
+        "C": "\\(-63.0000\\)",
+        "D": "\\(-57.0000\\)"
+      },
+      "correct_option": "B",
+      "worked_solution": "The derivative is \\(f'(x)=3x^2-60\\), hence at zero the slope is \\(-60\\)."
+    },
+    {
+      "position": 19,
+      "subject": "Maths",
+      "topic": "Definite integrals",
+      "question_text": "Compute \\(\\int_0^4 4x\\,dx\\).",
+      "options": {
+        "A": "\\(48.0000\\)",
+        "B": "\\(-32.0000\\)",
+        "C": "\\(16.0000\\)",
+        "D": "\\(32.0000\\)"
+      },
+      "correct_option": "D",
+      "worked_solution": "The antiderivative is a multiple of x squared; apply both bounds. The required answer is \\(32.0000\\)."
+    },
+    {
+      "position": 20,
+      "subject": "Maths",
+      "topic": "Definite integrals",
+      "question_text": "Compute \\(\\int_0^5 6x\\,dx\\).",
+      "options": {
+        "A": "\\(75.0000\\)",
+        "B": "\\(37.5000\\)",
+        "C": "\\(-75.0000\\)",
+        "D": "\\(112.5000\\)"
+      },
+      "correct_option": "A",
+      "worked_solution": "The antiderivative is a multiple of x squared; apply both bounds. The required answer is \\(75.0000\\)."
+    },
+    {
+      "position": 21,
+      "subject": "Maths",
+      "topic": "Definite integrals",
+      "question_text": "Compute \\(\\int_0^6 8x\\,dx\\).",
+      "options": {
+        "A": "\\(216.0000\\)",
+        "B": "\\(72.0000\\)",
+        "C": "\\(-144.0000\\)",
+        "D": "\\(144.0000\\)"
+      },
+      "correct_option": "D",
+      "worked_solution": "The antiderivative is a multiple of x squared; apply both bounds. The required answer is \\(144.0000\\)."
+    },
+    {
+      "position": 22,
+      "subject": "Maths",
+      "topic": "Optimisation",
+      "question_text": "A rectangle has fixed perimeter \\(2(5)\\). What is the maximum possible area?",
+      "options": {
+        "A": "\\(-6.2500\\)",
+        "B": "\\(9.3750\\)",
+        "C": "\\(3.1250\\)",
+        "D": "\\(6.2500\\)"
+      },
+      "correct_option": "D",
+      "worked_solution": "For fixed sum of side lengths, the product is maximised when the sides are equal. The required answer is \\(6.2500\\)."
+    },
+    {
+      "position": 23,
+      "subject": "Maths",
+      "topic": "Optimisation",
+      "question_text": "A rectangle has fixed perimeter \\(2(7)\\). What is the maximum possible area?",
+      "options": {
+        "A": "\\(12.2500\\)",
+        "B": "\\(18.3750\\)",
+        "C": "\\(-12.2500\\)",
+        "D": "\\(6.1250\\)"
+      },
+      "correct_option": "A",
+      "worked_solution": "For fixed sum of side lengths, the product is maximised when the sides are equal. The required answer is \\(12.2500\\)."
+    },
+    {
+      "position": 24,
+      "subject": "Maths",
+      "topic": "Optimisation",
+      "question_text": "A rectangle has fixed perimeter \\(2(9)\\). What is the maximum possible area?",
+      "options": {
+        "A": "\\(20.2500\\)",
+        "B": "\\(10.1250\\)",
+        "C": "\\(30.3750\\)",
+        "D": "\\(-20.2500\\)"
+      },
+      "correct_option": "A",
+      "worked_solution": "For fixed sum of side lengths, the product is maximised when the sides are equal. The required answer is \\(20.2500\\)."
+    },
+    {
+      "position": 25,
+      "subject": "Maths",
+      "topic": "Sequences and series",
+      "question_text": "An arithmetic progression has first term \\(3\\) and common difference \\(6\\). Find the sum of its first three terms.",
+      "options": {
+        "A": "\\(27.0000\\)",
+        "B": "\\(13.5000\\)",
+        "C": "\\(-27.0000\\)",
+        "D": "\\(40.5000\\)"
+      },
+      "correct_option": "A",
+      "worked_solution": "The three terms are a, 3a and 5a, which sum to 9a. The required answer is \\(27.0000\\)."
+    },
+    {
+      "position": 26,
+      "subject": "Maths",
+      "topic": "Sequences and series",
+      "question_text": "An arithmetic progression has first term \\(4\\) and common difference \\(8\\). Find the sum of its first three terms.",
+      "options": {
+        "A": "\\(36.0000\\)",
+        "B": "\\(18.0000\\)",
+        "C": "\\(-36.0000\\)",
+        "D": "\\(54.0000\\)"
+      },
+      "correct_option": "A",
+      "worked_solution": "The three terms are a, 3a and 5a, which sum to 9a. The required answer is \\(36.0000\\)."
+    },
+    {
+      "position": 27,
+      "subject": "Maths",
+      "topic": "Sequences and series",
+      "question_text": "An arithmetic progression has first term \\(5\\) and common difference \\(10\\). Find the sum of its first three terms.",
+      "options": {
+        "A": "\\(-45.0000\\)",
+        "B": "\\(45.0000\\)",
+        "C": "\\(22.5000\\)",
+        "D": "\\(67.5000\\)"
+      },
+      "correct_option": "B",
+      "worked_solution": "The three terms are a, 3a and 5a, which sum to 9a. The required answer is \\(45.0000\\)."
+    },
+    {
+      "position": 28,
+      "subject": "Maths",
+      "topic": "Vectors and geometry",
+      "question_text": "Two perpendicular vectors have lengths \\(2\\) and \\(1\\). Find the magnitude of their sum.",
+      "options": {
+        "A": "\\(2.2361\\)",
+        "B": "\\(3.3541\\)",
+        "C": "\\(1.1180\\)",
+        "D": "\\(-2.2361\\)"
+      },
+      "correct_option": "A",
+      "worked_solution": "Perpendicularity makes the squared magnitude the sum of squared component lengths. The required answer is \\(2.2361\\)."
+    },
+    {
+      "position": 29,
+      "subject": "Maths",
+      "topic": "Vectors and geometry",
+      "question_text": "Two perpendicular vectors have lengths \\(3\\) and \\(1\\). Find the magnitude of their sum.",
+      "options": {
+        "A": "\\(1.5811\\)",
+        "B": "\\(-3.1623\\)",
+        "C": "\\(3.1623\\)",
+        "D": "\\(4.7434\\)"
+      },
+      "correct_option": "C",
+      "worked_solution": "Perpendicularity makes the squared magnitude the sum of squared component lengths. The required answer is \\(3.1623\\)."
+    },
+    {
+      "position": 30,
+      "subject": "Maths",
+      "topic": "Vectors and geometry",
+      "question_text": "Two perpendicular vectors have lengths \\(4\\) and \\(1\\). Find the magnitude of their sum.",
+      "options": {
+        "A": "\\(-4.1231\\)",
+        "B": "\\(2.0616\\)",
+        "C": "\\(4.1231\\)",
+        "D": "\\(6.1847\\)"
+      },
+      "correct_option": "C",
+      "worked_solution": "Perpendicularity makes the squared magnitude the sum of squared component lengths. The required answer is \\(4.1231\\)."
+    },
+    {
+      "position": 31,
+      "subject": "Maths",
+      "topic": "Probability and conditional counting",
+      "question_text": "A box contains \\(2\\) red balls and one blue ball. Two balls are drawn without replacement. Given that the first is red, what is the probability the second is blue?",
+      "options": {
+        "A": "\\(0.5000\\)",
+        "B": "\\(-0.5000\\)",
+        "C": "\\(0.7500\\)",
+        "D": "\\(0.2500\\)"
+      },
+      "correct_option": "A",
+      "worked_solution": "After one red is removed, a balls remain, exactly one of which is blue. The required answer is \\(0.5000\\)."
+    },
+    {
+      "position": 32,
+      "subject": "Maths",
+      "topic": "Probability and conditional counting",
+      "question_text": "A box contains \\(3\\) red balls and one blue ball. Two balls are drawn without replacement. Given that the first is red, what is the probability the second is blue?",
+      "options": {
+        "A": "\\(0.3333\\)",
+        "B": "\\(-0.3333\\)",
+        "C": "\\(0.1667\\)",
+        "D": "\\(0.5000\\)"
+      },
+      "correct_option": "A",
+      "worked_solution": "After one red is removed, a balls remain, exactly one of which is blue. The required answer is \\(0.3333\\)."
+    },
+    {
+      "position": 33,
+      "subject": "Maths",
+      "topic": "Probability and conditional counting",
+      "question_text": "A box contains \\(4\\) red balls and one blue ball. Two balls are drawn without replacement. Given that the first is red, what is the probability the second is blue?",
+      "options": {
+        "A": "\\(0.3750\\)",
+        "B": "\\(0.2500\\)",
+        "C": "\\(0.1250\\)",
+        "D": "\\(-0.2500\\)"
+      },
+      "correct_option": "B",
+      "worked_solution": "After one red is removed, a balls remain, exactly one of which is blue. The required answer is \\(0.2500\\)."
+    },
+    {
+      "position": 34,
+      "subject": "Maths",
+      "topic": "Combinatorics",
+      "question_text": "From \\(4\\) distinct students, how many unordered pairs can be selected?",
+      "options": {
+        "A": "\\(6.0000\\)",
+        "B": "\\(9.0000\\)",
+        "C": "\\(-6.0000\\)",
+        "D": "\\(3.0000\\)"
+      },
+      "correct_option": "A",
+      "worked_solution": "Choose two without order: n(n-1)/2. The required answer is \\(6.0000\\)."
+    },
+    {
+      "position": 35,
+      "subject": "Maths",
+      "topic": "Combinatorics",
+      "question_text": "From \\(5\\) distinct students, how many unordered pairs can be selected?",
+      "options": {
+        "A": "\\(-10.0000\\)",
+        "B": "\\(10.0000\\)",
+        "C": "\\(15.0000\\)",
+        "D": "\\(5.0000\\)"
+      },
+      "correct_option": "B",
+      "worked_solution": "Choose two without order: n(n-1)/2. The required answer is \\(10.0000\\)."
+    },
+    {
+      "position": 36,
+      "subject": "Maths",
+      "topic": "Combinatorics",
+      "question_text": "From \\(6\\) distinct students, how many unordered pairs can be selected?",
+      "options": {
+        "A": "\\(22.5000\\)",
+        "B": "\\(15.0000\\)",
+        "C": "\\(7.5000\\)",
+        "D": "\\(-15.0000\\)"
+      },
+      "correct_option": "B",
+      "worked_solution": "Choose two without order: n(n-1)/2. The required answer is \\(15.0000\\)."
+    },
+    {
+      "position": 37,
+      "subject": "Maths",
+      "topic": "Trigonometric identities",
+      "question_text": "If \\(\\tan\\theta=3\\) and \\(0<\\theta<\\pi/2\\), find \\(\\frac{1}{\\cos^2\\theta}-1\\).",
+      "options": {
+        "A": "\\(4.5000\\)",
+        "B": "\\(9.0000\\)",
+        "C": "\\(-9.0000\\)",
+        "D": "\\(13.5000\\)"
+      },
+      "correct_option": "B",
+      "worked_solution": "The identity sec squared minus one equals tan squared. The required answer is \\(9.0000\\)."
+    },
+    {
+      "position": 38,
+      "subject": "Maths",
+      "topic": "Trigonometric identities",
+      "question_text": "If \\(\\tan\\theta=4\\) and \\(0<\\theta<\\pi/2\\), find \\(\\frac{1}{\\cos^2\\theta}-1\\).",
+      "options": {
+        "A": "\\(24.0000\\)",
+        "B": "\\(-16.0000\\)",
+        "C": "\\(16.0000\\)",
+        "D": "\\(8.0000\\)"
+      },
+      "correct_option": "C",
+      "worked_solution": "The identity sec squared minus one equals tan squared. The required answer is \\(16.0000\\)."
+    },
+    {
+      "position": 39,
+      "subject": "Maths",
+      "topic": "Trigonometric identities",
+      "question_text": "If \\(\\tan\\theta=5\\) and \\(0<\\theta<\\pi/2\\), find \\(\\frac{1}{\\cos^2\\theta}-1\\).",
+      "options": {
+        "A": "\\(25.0000\\)",
+        "B": "\\(37.5000\\)",
+        "C": "\\(12.5000\\)",
+        "D": "\\(-25.0000\\)"
+      },
+      "correct_option": "A",
+      "worked_solution": "The identity sec squared minus one equals tan squared. The required answer is \\(25.0000\\)."
+    },
+    {
+      "position": 40,
+      "subject": "Maths",
+      "topic": "Coordinate geometry",
+      "question_text": "The line through \\((0,2)\\) and \\((2,6)\\) intersects the vertical line \\(x=1\\). What is its y-coordinate?",
+      "options": {
+        "A": "\\(4.0000\\)",
+        "B": "\\(2.0000\\)",
+        "C": "\\(-4.0000\\)",
+        "D": "\\(6.0000\\)"
+      },
+      "correct_option": "A",
+      "worked_solution": "Use linear interpolation between the two points. The required answer is \\(4.0000\\)."
+    },
+    {
+      "position": 41,
+      "subject": "Maths",
+      "topic": "Coordinate geometry",
+      "question_text": "The line through \\((0,3)\\) and \\((2,9)\\) intersects the vertical line \\(x=1\\). What is its y-coordinate?",
+      "options": {
+        "A": "\\(6.0000\\)",
+        "B": "\\(-6.0000\\)",
+        "C": "\\(3.0000\\)",
+        "D": "\\(9.0000\\)"
+      },
+      "correct_option": "A",
+      "worked_solution": "Use linear interpolation between the two points. The required answer is \\(6.0000\\)."
+    },
+    {
+      "position": 42,
+      "subject": "Maths",
+      "topic": "Coordinate geometry",
+      "question_text": "The line through \\((0,4)\\) and \\((2,12)\\) intersects the vertical line \\(x=1\\). What is its y-coordinate?",
+      "options": {
+        "A": "\\(8.0000\\)",
+        "B": "\\(12.0000\\)",
+        "C": "\\(-8.0000\\)",
+        "D": "\\(4.0000\\)"
+      },
+      "correct_option": "A",
+      "worked_solution": "Use linear interpolation between the two points. The required answer is \\(8.0000\\)."
+    },
+    {
+      "position": 43,
+      "subject": "Maths",
+      "topic": "Exponential modelling",
+      "question_text": "A quantity obeys \\(y(t)=e^{kt}\\) and \\(y(2)=4\\). Find \\(k\\).",
+      "options": {
+        "A": "\\(1.0397\\)",
+        "B": "\\(-0.6931\\)",
+        "C": "\\(0.6931\\)",
+        "D": "\\(0.3466\\)"
+      },
+      "correct_option": "C",
+      "worked_solution": "Take natural logs: 2k=ln(a squared), so k=ln(a). The required answer is \\(0.6931\\)."
+    },
+    {
+      "position": 44,
+      "subject": "Maths",
+      "topic": "Exponential modelling",
+      "question_text": "A quantity obeys \\(y(t)=e^{kt}\\) and \\(y(2)=9\\). Find \\(k\\).",
+      "options": {
+        "A": "\\(0.5493\\)",
+        "B": "\\(1.6479\\)",
+        "C": "\\(-1.0986\\)",
+        "D": "\\(1.0986\\)"
+      },
+      "correct_option": "D",
+      "worked_solution": "Take natural logs: 2k=ln(a squared), so k=ln(a). The required answer is \\(1.0986\\)."
+    },
+    {
+      "position": 45,
+      "subject": "Maths",
+      "topic": "Exponential modelling",
+      "question_text": "A quantity obeys \\(y(t)=e^{kt}\\) and \\(y(2)=16\\). Find \\(k\\).",
+      "options": {
+        "A": "\\(2.0794\\)",
+        "B": "\\(0.6931\\)",
+        "C": "\\(1.3863\\)",
+        "D": "\\(-1.3863\\)"
+      },
+      "correct_option": "C",
+      "worked_solution": "Take natural logs: 2k=ln(a squared), so k=ln(a). The required answer is \\(1.3863\\)."
+    }
+  ]
+}
