@@ -1,0 +1,816 @@
+{
+  "feedback_format_version": "1.0",
+  "exam_title": "Advanced Mathematics Challenge: 45 Questions, 60 Minutes",
+  "questions": [
+    {
+      "question_position": 1,
+      "solution_steps": [
+        "Use the identity for the square of a sum.",
+        "Substitute the known product.",
+        "Evaluate the requested quantity and match the result to the answer options."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "This value does not satisfy all the stated constraints and the derived expression.",
+        "B": "This value does not satisfy all the stated constraints and the derived expression.",
+        "C": "This value does not satisfy all the stated constraints and the derived expression."
+      },
+      "common_mistakes": [
+        "Expanding the cross term incorrectly"
+      ],
+      "key_takeaway": "Identify the domain and constraints before selecting a solution method."
+    },
+    {
+      "question_position": 2,
+      "solution_steps": [
+        "Use the identity for the square of a sum.",
+        "Substitute the known product.",
+        "Evaluate the requested quantity and match the result to the answer options."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "This value does not satisfy all the stated constraints and the derived expression.",
+        "B": "This value does not satisfy all the stated constraints and the derived expression.",
+        "C": "This value does not satisfy all the stated constraints and the derived expression."
+      },
+      "common_mistakes": [
+        "Expanding the cross term incorrectly"
+      ],
+      "key_takeaway": "Identify the domain and constraints before selecting a solution method."
+    },
+    {
+      "question_position": 3,
+      "solution_steps": [
+        "Use the identity for the square of a sum.",
+        "Substitute the known product.",
+        "Evaluate the requested quantity and match the result to the answer options."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "This value does not satisfy all the stated constraints and the derived expression.",
+        "C": "This value does not satisfy all the stated constraints and the derived expression.",
+        "D": "This value does not satisfy all the stated constraints and the derived expression."
+      },
+      "common_mistakes": [
+        "Expanding the cross term incorrectly"
+      ],
+      "key_takeaway": "Identify the domain and constraints before selecting a solution method."
+    },
+    {
+      "question_position": 4,
+      "solution_steps": [
+        "Apply Vieta to the reciprocal roots.",
+        "Invert the new constant coefficient.",
+        "Evaluate the requested quantity and match the result to the answer options."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "This value does not satisfy all the stated constraints and the derived expression.",
+        "B": "This value does not satisfy all the stated constraints and the derived expression.",
+        "D": "This value does not satisfy all the stated constraints and the derived expression."
+      },
+      "common_mistakes": [
+        "Confusing the sum and product of roots"
+      ],
+      "key_takeaway": "Identify the domain and constraints before selecting a solution method."
+    },
+    {
+      "question_position": 5,
+      "solution_steps": [
+        "Apply Vieta to the reciprocal roots.",
+        "Invert the new constant coefficient.",
+        "Evaluate the requested quantity and match the result to the answer options."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "B": "This value does not satisfy all the stated constraints and the derived expression.",
+        "C": "This value does not satisfy all the stated constraints and the derived expression.",
+        "D": "This value does not satisfy all the stated constraints and the derived expression."
+      },
+      "common_mistakes": [
+        "Confusing the sum and product of roots"
+      ],
+      "key_takeaway": "Identify the domain and constraints before selecting a solution method."
+    },
+    {
+      "question_position": 6,
+      "solution_steps": [
+        "Apply Vieta to the reciprocal roots.",
+        "Invert the new constant coefficient.",
+        "Evaluate the requested quantity and match the result to the answer options."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "This value does not satisfy all the stated constraints and the derived expression.",
+        "B": "This value does not satisfy all the stated constraints and the derived expression.",
+        "C": "This value does not satisfy all the stated constraints and the derived expression."
+      },
+      "common_mistakes": [
+        "Confusing the sum and product of roots"
+      ],
+      "key_takeaway": "Identify the domain and constraints before selecting a solution method."
+    },
+    {
+      "question_position": 7,
+      "solution_steps": [
+        "Apply the stated domain to remove absolute values.",
+        "Collect terms and verify the solution lies in the domain.",
+        "Evaluate the requested quantity and match the result to the answer options."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "This value does not satisfy all the stated constraints and the derived expression.",
+        "B": "This value does not satisfy all the stated constraints and the derived expression.",
+        "D": "This value does not satisfy all the stated constraints and the derived expression."
+      },
+      "common_mistakes": [
+        "Ignoring the domain after removing absolute values"
+      ],
+      "key_takeaway": "Identify the domain and constraints before selecting a solution method."
+    },
+    {
+      "question_position": 8,
+      "solution_steps": [
+        "Apply the stated domain to remove absolute values.",
+        "Collect terms and verify the solution lies in the domain.",
+        "Evaluate the requested quantity and match the result to the answer options."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "This value does not satisfy all the stated constraints and the derived expression.",
+        "C": "This value does not satisfy all the stated constraints and the derived expression.",
+        "D": "This value does not satisfy all the stated constraints and the derived expression."
+      },
+      "common_mistakes": [
+        "Ignoring the domain after removing absolute values"
+      ],
+      "key_takeaway": "Identify the domain and constraints before selecting a solution method."
+    },
+    {
+      "question_position": 9,
+      "solution_steps": [
+        "Apply the stated domain to remove absolute values.",
+        "Collect terms and verify the solution lies in the domain.",
+        "Evaluate the requested quantity and match the result to the answer options."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "B": "This value does not satisfy all the stated constraints and the derived expression.",
+        "C": "This value does not satisfy all the stated constraints and the derived expression.",
+        "D": "This value does not satisfy all the stated constraints and the derived expression."
+      },
+      "common_mistakes": [
+        "Ignoring the domain after removing absolute values"
+      ],
+      "key_takeaway": "Identify the domain and constraints before selecting a solution method."
+    },
+    {
+      "question_position": 10,
+      "solution_steps": [
+        "Apply the power rule to the logarithm.",
+        "Substitute the original logarithm.",
+        "Evaluate the requested quantity and match the result to the answer options."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "This value does not satisfy all the stated constraints and the derived expression.",
+        "B": "This value does not satisfy all the stated constraints and the derived expression.",
+        "D": "This value does not satisfy all the stated constraints and the derived expression."
+      },
+      "common_mistakes": [
+        "Multiplying the logarithm base rather than its value"
+      ],
+      "key_takeaway": "Identify the domain and constraints before selecting a solution method."
+    },
+    {
+      "question_position": 11,
+      "solution_steps": [
+        "Apply the power rule to the logarithm.",
+        "Substitute the original logarithm.",
+        "Evaluate the requested quantity and match the result to the answer options."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "This value does not satisfy all the stated constraints and the derived expression.",
+        "C": "This value does not satisfy all the stated constraints and the derived expression.",
+        "D": "This value does not satisfy all the stated constraints and the derived expression."
+      },
+      "common_mistakes": [
+        "Multiplying the logarithm base rather than its value"
+      ],
+      "key_takeaway": "Identify the domain and constraints before selecting a solution method."
+    },
+    {
+      "question_position": 12,
+      "solution_steps": [
+        "Apply the power rule to the logarithm.",
+        "Substitute the original logarithm.",
+        "Evaluate the requested quantity and match the result to the answer options."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "B": "This value does not satisfy all the stated constraints and the derived expression.",
+        "C": "This value does not satisfy all the stated constraints and the derived expression.",
+        "D": "This value does not satisfy all the stated constraints and the derived expression."
+      },
+      "common_mistakes": [
+        "Multiplying the logarithm base rather than its value"
+      ],
+      "key_takeaway": "Identify the domain and constraints before selecting a solution method."
+    },
+    {
+      "question_position": 13,
+      "solution_steps": [
+        "Evaluate the inner functions first.",
+        "Subtract the resulting compositions.",
+        "Evaluate the requested quantity and match the result to the answer options."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "This value does not satisfy all the stated constraints and the derived expression.",
+        "B": "This value does not satisfy all the stated constraints and the derived expression.",
+        "C": "This value does not satisfy all the stated constraints and the derived expression."
+      },
+      "common_mistakes": [
+        "Assuming function composition is commutative"
+      ],
+      "key_takeaway": "Identify the domain and constraints before selecting a solution method."
+    },
+    {
+      "question_position": 14,
+      "solution_steps": [
+        "Evaluate the inner functions first.",
+        "Subtract the resulting compositions.",
+        "Evaluate the requested quantity and match the result to the answer options."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "B": "This value does not satisfy all the stated constraints and the derived expression.",
+        "C": "This value does not satisfy all the stated constraints and the derived expression.",
+        "D": "This value does not satisfy all the stated constraints and the derived expression."
+      },
+      "common_mistakes": [
+        "Assuming function composition is commutative"
+      ],
+      "key_takeaway": "Identify the domain and constraints before selecting a solution method."
+    },
+    {
+      "question_position": 15,
+      "solution_steps": [
+        "Evaluate the inner functions first.",
+        "Subtract the resulting compositions.",
+        "Evaluate the requested quantity and match the result to the answer options."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "This value does not satisfy all the stated constraints and the derived expression.",
+        "B": "This value does not satisfy all the stated constraints and the derived expression.",
+        "C": "This value does not satisfy all the stated constraints and the derived expression."
+      },
+      "common_mistakes": [
+        "Assuming function composition is commutative"
+      ],
+      "key_takeaway": "Identify the domain and constraints before selecting a solution method."
+    },
+    {
+      "question_position": 16,
+      "solution_steps": [
+        "Differentiate the cubic polynomial.",
+        "Substitute zero into the derivative.",
+        "Match the signed slope."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "The slope must equal the first derivative at zero.",
+        "B": "The slope must equal the first derivative at zero.",
+        "C": "The slope must equal the first derivative at zero."
+      },
+      "common_mistakes": [
+        "Using the second derivative instead of the first derivative."
+      ],
+      "key_takeaway": "Identify the domain and constraints before selecting a solution method."
+    },
+    {
+      "question_position": 17,
+      "solution_steps": [
+        "Differentiate the cubic polynomial.",
+        "Substitute zero into the derivative.",
+        "Match the signed slope."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "The slope must equal the first derivative at zero.",
+        "B": "The slope must equal the first derivative at zero.",
+        "D": "The slope must equal the first derivative at zero."
+      },
+      "common_mistakes": [
+        "Using the second derivative instead of the first derivative."
+      ],
+      "key_takeaway": "Identify the domain and constraints before selecting a solution method."
+    },
+    {
+      "question_position": 18,
+      "solution_steps": [
+        "Differentiate the cubic polynomial.",
+        "Substitute zero into the derivative.",
+        "Match the signed slope."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "The slope must equal the first derivative at zero.",
+        "C": "The slope must equal the first derivative at zero.",
+        "D": "The slope must equal the first derivative at zero."
+      },
+      "common_mistakes": [
+        "Using the second derivative instead of the first derivative."
+      ],
+      "key_takeaway": "Identify the domain and constraints before selecting a solution method."
+    },
+    {
+      "question_position": 19,
+      "solution_steps": [
+        "Find an antiderivative.",
+        "Evaluate at upper and lower limits.",
+        "Evaluate the requested quantity and match the result to the answer options."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "This value does not satisfy all the stated constraints and the derived expression.",
+        "B": "This value does not satisfy all the stated constraints and the derived expression.",
+        "C": "This value does not satisfy all the stated constraints and the derived expression."
+      },
+      "common_mistakes": [
+        "Forgetting the upper limit must be squared"
+      ],
+      "key_takeaway": "Identify the domain and constraints before selecting a solution method."
+    },
+    {
+      "question_position": 20,
+      "solution_steps": [
+        "Find an antiderivative.",
+        "Evaluate at upper and lower limits.",
+        "Evaluate the requested quantity and match the result to the answer options."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "B": "This value does not satisfy all the stated constraints and the derived expression.",
+        "C": "This value does not satisfy all the stated constraints and the derived expression.",
+        "D": "This value does not satisfy all the stated constraints and the derived expression."
+      },
+      "common_mistakes": [
+        "Forgetting the upper limit must be squared"
+      ],
+      "key_takeaway": "Identify the domain and constraints before selecting a solution method."
+    },
+    {
+      "question_position": 21,
+      "solution_steps": [
+        "Find an antiderivative.",
+        "Evaluate at upper and lower limits.",
+        "Evaluate the requested quantity and match the result to the answer options."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "This value does not satisfy all the stated constraints and the derived expression.",
+        "B": "This value does not satisfy all the stated constraints and the derived expression.",
+        "C": "This value does not satisfy all the stated constraints and the derived expression."
+      },
+      "common_mistakes": [
+        "Forgetting the upper limit must be squared"
+      ],
+      "key_takeaway": "Identify the domain and constraints before selecting a solution method."
+    },
+    {
+      "question_position": 22,
+      "solution_steps": [
+        "Express one side using the perimeter.",
+        "Maximise the resulting concave quadratic.",
+        "Evaluate the requested quantity and match the result to the answer options."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "This value does not satisfy all the stated constraints and the derived expression.",
+        "B": "This value does not satisfy all the stated constraints and the derived expression.",
+        "C": "This value does not satisfy all the stated constraints and the derived expression."
+      },
+      "common_mistakes": [
+        "Using the original side lengths as the maximiser"
+      ],
+      "key_takeaway": "Identify the domain and constraints before selecting a solution method."
+    },
+    {
+      "question_position": 23,
+      "solution_steps": [
+        "Express one side using the perimeter.",
+        "Maximise the resulting concave quadratic.",
+        "Evaluate the requested quantity and match the result to the answer options."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "B": "This value does not satisfy all the stated constraints and the derived expression.",
+        "C": "This value does not satisfy all the stated constraints and the derived expression.",
+        "D": "This value does not satisfy all the stated constraints and the derived expression."
+      },
+      "common_mistakes": [
+        "Using the original side lengths as the maximiser"
+      ],
+      "key_takeaway": "Identify the domain and constraints before selecting a solution method."
+    },
+    {
+      "question_position": 24,
+      "solution_steps": [
+        "Express one side using the perimeter.",
+        "Maximise the resulting concave quadratic.",
+        "Evaluate the requested quantity and match the result to the answer options."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "B": "This value does not satisfy all the stated constraints and the derived expression.",
+        "C": "This value does not satisfy all the stated constraints and the derived expression.",
+        "D": "This value does not satisfy all the stated constraints and the derived expression."
+      },
+      "common_mistakes": [
+        "Using the original side lengths as the maximiser"
+      ],
+      "key_takeaway": "Identify the domain and constraints before selecting a solution method."
+    },
+    {
+      "question_position": 25,
+      "solution_steps": [
+        "Write the first three terms.",
+        "Add them using the common difference.",
+        "Evaluate the requested quantity and match the result to the answer options."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "B": "This value does not satisfy all the stated constraints and the derived expression.",
+        "C": "This value does not satisfy all the stated constraints and the derived expression.",
+        "D": "This value does not satisfy all the stated constraints and the derived expression."
+      },
+      "common_mistakes": [
+        "Confusing the common difference with the second term"
+      ],
+      "key_takeaway": "Identify the domain and constraints before selecting a solution method."
+    },
+    {
+      "question_position": 26,
+      "solution_steps": [
+        "Write the first three terms.",
+        "Add them using the common difference.",
+        "Evaluate the requested quantity and match the result to the answer options."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "B": "This value does not satisfy all the stated constraints and the derived expression.",
+        "C": "This value does not satisfy all the stated constraints and the derived expression.",
+        "D": "This value does not satisfy all the stated constraints and the derived expression."
+      },
+      "common_mistakes": [
+        "Confusing the common difference with the second term"
+      ],
+      "key_takeaway": "Identify the domain and constraints before selecting a solution method."
+    },
+    {
+      "question_position": 27,
+      "solution_steps": [
+        "Write the first three terms.",
+        "Add them using the common difference.",
+        "Evaluate the requested quantity and match the result to the answer options."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "This value does not satisfy all the stated constraints and the derived expression.",
+        "C": "This value does not satisfy all the stated constraints and the derived expression.",
+        "D": "This value does not satisfy all the stated constraints and the derived expression."
+      },
+      "common_mistakes": [
+        "Confusing the common difference with the second term"
+      ],
+      "key_takeaway": "Identify the domain and constraints before selecting a solution method."
+    },
+    {
+      "question_position": 28,
+      "solution_steps": [
+        "Apply the dot-product identity with zero cross term.",
+        "Take the positive square root.",
+        "Evaluate the requested quantity and match the result to the answer options."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "B": "This value does not satisfy all the stated constraints and the derived expression.",
+        "C": "This value does not satisfy all the stated constraints and the derived expression.",
+        "D": "This value does not satisfy all the stated constraints and the derived expression."
+      },
+      "common_mistakes": [
+        "Adding vector magnitudes instead of using perpendicularity"
+      ],
+      "key_takeaway": "Identify the domain and constraints before selecting a solution method."
+    },
+    {
+      "question_position": 29,
+      "solution_steps": [
+        "Apply the dot-product identity with zero cross term.",
+        "Take the positive square root.",
+        "Evaluate the requested quantity and match the result to the answer options."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "This value does not satisfy all the stated constraints and the derived expression.",
+        "B": "This value does not satisfy all the stated constraints and the derived expression.",
+        "D": "This value does not satisfy all the stated constraints and the derived expression."
+      },
+      "common_mistakes": [
+        "Adding vector magnitudes instead of using perpendicularity"
+      ],
+      "key_takeaway": "Identify the domain and constraints before selecting a solution method."
+    },
+    {
+      "question_position": 30,
+      "solution_steps": [
+        "Apply the dot-product identity with zero cross term.",
+        "Take the positive square root.",
+        "Evaluate the requested quantity and match the result to the answer options."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "This value does not satisfy all the stated constraints and the derived expression.",
+        "B": "This value does not satisfy all the stated constraints and the derived expression.",
+        "D": "This value does not satisfy all the stated constraints and the derived expression."
+      },
+      "common_mistakes": [
+        "Adding vector magnitudes instead of using perpendicularity"
+      ],
+      "key_takeaway": "Identify the domain and constraints before selecting a solution method."
+    },
+    {
+      "question_position": 31,
+      "solution_steps": [
+        "Condition on the first draw.",
+        "Count remaining balls and favourable outcomes.",
+        "Evaluate the requested quantity and match the result to the answer options."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "B": "This value does not satisfy all the stated constraints and the derived expression.",
+        "C": "This value does not satisfy all the stated constraints and the derived expression.",
+        "D": "This value does not satisfy all the stated constraints and the derived expression."
+      },
+      "common_mistakes": [
+        "Using the original sample space after conditioning"
+      ],
+      "key_takeaway": "Identify the domain and constraints before selecting a solution method."
+    },
+    {
+      "question_position": 32,
+      "solution_steps": [
+        "Condition on the first draw.",
+        "Count remaining balls and favourable outcomes.",
+        "Evaluate the requested quantity and match the result to the answer options."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "B": "This value does not satisfy all the stated constraints and the derived expression.",
+        "C": "This value does not satisfy all the stated constraints and the derived expression.",
+        "D": "This value does not satisfy all the stated constraints and the derived expression."
+      },
+      "common_mistakes": [
+        "Using the original sample space after conditioning"
+      ],
+      "key_takeaway": "Identify the domain and constraints before selecting a solution method."
+    },
+    {
+      "question_position": 33,
+      "solution_steps": [
+        "Condition on the first draw.",
+        "Count remaining balls and favourable outcomes.",
+        "Evaluate the requested quantity and match the result to the answer options."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "This value does not satisfy all the stated constraints and the derived expression.",
+        "C": "This value does not satisfy all the stated constraints and the derived expression.",
+        "D": "This value does not satisfy all the stated constraints and the derived expression."
+      },
+      "common_mistakes": [
+        "Using the original sample space after conditioning"
+      ],
+      "key_takeaway": "Identify the domain and constraints before selecting a solution method."
+    },
+    {
+      "question_position": 34,
+      "solution_steps": [
+        "Count ordered choices.",
+        "Divide by two for order symmetry.",
+        "Evaluate the requested quantity and match the result to the answer options."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "B": "This value does not satisfy all the stated constraints and the derived expression.",
+        "C": "This value does not satisfy all the stated constraints and the derived expression.",
+        "D": "This value does not satisfy all the stated constraints and the derived expression."
+      },
+      "common_mistakes": [
+        "Counting ordered pairs instead of unordered pairs"
+      ],
+      "key_takeaway": "Identify the domain and constraints before selecting a solution method."
+    },
+    {
+      "question_position": 35,
+      "solution_steps": [
+        "Count ordered choices.",
+        "Divide by two for order symmetry.",
+        "Evaluate the requested quantity and match the result to the answer options."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "This value does not satisfy all the stated constraints and the derived expression.",
+        "C": "This value does not satisfy all the stated constraints and the derived expression.",
+        "D": "This value does not satisfy all the stated constraints and the derived expression."
+      },
+      "common_mistakes": [
+        "Counting ordered pairs instead of unordered pairs"
+      ],
+      "key_takeaway": "Identify the domain and constraints before selecting a solution method."
+    },
+    {
+      "question_position": 36,
+      "solution_steps": [
+        "Count ordered choices.",
+        "Divide by two for order symmetry.",
+        "Evaluate the requested quantity and match the result to the answer options."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "This value does not satisfy all the stated constraints and the derived expression.",
+        "C": "This value does not satisfy all the stated constraints and the derived expression.",
+        "D": "This value does not satisfy all the stated constraints and the derived expression."
+      },
+      "common_mistakes": [
+        "Counting ordered pairs instead of unordered pairs"
+      ],
+      "key_takeaway": "Identify the domain and constraints before selecting a solution method."
+    },
+    {
+      "question_position": 37,
+      "solution_steps": [
+        "Identify the Pythagorean tangent identity.",
+        "Square the given tangent value.",
+        "Evaluate the requested quantity and match the result to the answer options."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "This value does not satisfy all the stated constraints and the derived expression.",
+        "C": "This value does not satisfy all the stated constraints and the derived expression.",
+        "D": "This value does not satisfy all the stated constraints and the derived expression."
+      },
+      "common_mistakes": [
+        "Confusing secant squared with cosine squared"
+      ],
+      "key_takeaway": "Identify the domain and constraints before selecting a solution method."
+    },
+    {
+      "question_position": 38,
+      "solution_steps": [
+        "Identify the Pythagorean tangent identity.",
+        "Square the given tangent value.",
+        "Evaluate the requested quantity and match the result to the answer options."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "This value does not satisfy all the stated constraints and the derived expression.",
+        "B": "This value does not satisfy all the stated constraints and the derived expression.",
+        "D": "This value does not satisfy all the stated constraints and the derived expression."
+      },
+      "common_mistakes": [
+        "Confusing secant squared with cosine squared"
+      ],
+      "key_takeaway": "Identify the domain and constraints before selecting a solution method."
+    },
+    {
+      "question_position": 39,
+      "solution_steps": [
+        "Identify the Pythagorean tangent identity.",
+        "Square the given tangent value.",
+        "Evaluate the requested quantity and match the result to the answer options."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "B": "This value does not satisfy all the stated constraints and the derived expression.",
+        "C": "This value does not satisfy all the stated constraints and the derived expression.",
+        "D": "This value does not satisfy all the stated constraints and the derived expression."
+      },
+      "common_mistakes": [
+        "Confusing secant squared with cosine squared"
+      ],
+      "key_takeaway": "Identify the domain and constraints before selecting a solution method."
+    },
+    {
+      "question_position": 40,
+      "solution_steps": [
+        "Find the line slope.",
+        "Evaluate at the midpoint x-coordinate.",
+        "Evaluate the requested quantity and match the result to the answer options."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "B": "This value does not satisfy all the stated constraints and the derived expression.",
+        "C": "This value does not satisfy all the stated constraints and the derived expression.",
+        "D": "This value does not satisfy all the stated constraints and the derived expression."
+      },
+      "common_mistakes": [
+        "Using the x-coordinate as the interpolation fraction"
+      ],
+      "key_takeaway": "Identify the domain and constraints before selecting a solution method."
+    },
+    {
+      "question_position": 41,
+      "solution_steps": [
+        "Find the line slope.",
+        "Evaluate at the midpoint x-coordinate.",
+        "Evaluate the requested quantity and match the result to the answer options."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "B": "This value does not satisfy all the stated constraints and the derived expression.",
+        "C": "This value does not satisfy all the stated constraints and the derived expression.",
+        "D": "This value does not satisfy all the stated constraints and the derived expression."
+      },
+      "common_mistakes": [
+        "Using the x-coordinate as the interpolation fraction"
+      ],
+      "key_takeaway": "Identify the domain and constraints before selecting a solution method."
+    },
+    {
+      "question_position": 42,
+      "solution_steps": [
+        "Find the line slope.",
+        "Evaluate at the midpoint x-coordinate.",
+        "Evaluate the requested quantity and match the result to the answer options."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "B": "This value does not satisfy all the stated constraints and the derived expression.",
+        "C": "This value does not satisfy all the stated constraints and the derived expression.",
+        "D": "This value does not satisfy all the stated constraints and the derived expression."
+      },
+      "common_mistakes": [
+        "Using the x-coordinate as the interpolation fraction"
+      ],
+      "key_takeaway": "Identify the domain and constraints before selecting a solution method."
+    },
+    {
+      "question_position": 43,
+      "solution_steps": [
+        "Take natural logarithms of both sides.",
+        "Divide by the elapsed time.",
+        "Evaluate the requested quantity and match the result to the answer options."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "This value does not satisfy all the stated constraints and the derived expression.",
+        "B": "This value does not satisfy all the stated constraints and the derived expression.",
+        "D": "This value does not satisfy all the stated constraints and the derived expression."
+      },
+      "common_mistakes": [
+        "Using a base-ten logarithm without conversion"
+      ],
+      "key_takeaway": "Identify the domain and constraints before selecting a solution method."
+    },
+    {
+      "question_position": 44,
+      "solution_steps": [
+        "Take natural logarithms of both sides.",
+        "Divide by the elapsed time.",
+        "Evaluate the requested quantity and match the result to the answer options."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "This value does not satisfy all the stated constraints and the derived expression.",
+        "B": "This value does not satisfy all the stated constraints and the derived expression.",
+        "C": "This value does not satisfy all the stated constraints and the derived expression."
+      },
+      "common_mistakes": [
+        "Using a base-ten logarithm without conversion"
+      ],
+      "key_takeaway": "Identify the domain and constraints before selecting a solution method."
+    },
+    {
+      "question_position": 45,
+      "solution_steps": [
+        "Take natural logarithms of both sides.",
+        "Divide by the elapsed time.",
+        "Evaluate the requested quantity and match the result to the answer options."
+      ],
+      "faster_method": null,
+      "option_elimination": {
+        "A": "This value does not satisfy all the stated constraints and the derived expression.",
+        "B": "This value does not satisfy all the stated constraints and the derived expression.",
+        "D": "This value does not satisfy all the stated constraints and the derived expression."
+      },
+      "common_mistakes": [
+        "Using a base-ten logarithm without conversion"
+      ],
+      "key_takeaway": "Identify the domain and constraints before selecting a solution method."
+    }
+  ]
+}
