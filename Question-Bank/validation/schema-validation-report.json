@@ -1,0 +1,247 @@
+{
+  "schema_draft": "2020-12",
+  "schema_file": "question-bank-schema.json",
+  "validator": "python-jsonschema Draft202012Validator with FormatChecker",
+  "tests": [
+    {
+      "case": "valid_candidate",
+      "expected_valid": true,
+      "actual_valid": true,
+      "passed": true,
+      "errors": []
+    },
+    {
+      "case": "valid_approved",
+      "expected_valid": true,
+      "actual_valid": true,
+      "passed": true,
+      "errors": []
+    },
+    {
+      "case": "invalid_uuid",
+      "expected_valid": false,
+      "actual_valid": false,
+      "passed": true,
+      "errors": [
+        {
+          "path": "question_id",
+          "message": "'00000000-0000-1000-8000-000000000000' does not match '^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-4[0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$'"
+        }
+      ]
+    },
+    {
+      "case": "zero_version",
+      "expected_valid": false,
+      "actual_valid": false,
+      "passed": true,
+      "errors": [
+        {
+          "path": "version",
+          "message": "0 is less than the minimum of 1"
+        }
+      ]
+    },
+    {
+      "case": "invalid_sha256",
+      "expected_valid": false,
+      "actual_valid": false,
+      "passed": true,
+      "errors": [
+        {
+          "path": "content_sha256",
+          "message": "'bad' does not match '^[0-9a-fA-F]{64}$'"
+        }
+      ]
+    },
+    {
+      "case": "invalid_subject",
+      "expected_valid": false,
+      "actual_valid": false,
+      "passed": true,
+      "errors": [
+        {
+          "path": "subject",
+          "message": "'Mathematics' is not one of ['Maths', 'Physics']"
+        }
+      ]
+    },
+    {
+      "case": "missing_option_d",
+      "expected_valid": false,
+      "actual_valid": false,
+      "passed": true,
+      "errors": [
+        {
+          "path": "options",
+          "message": "'D' is a required property"
+        },
+        {
+          "path": "options",
+          "message": "{'A': 'Result one', 'B': 'Result two', 'C': 'Result three'} does not have enough properties"
+        }
+      ]
+    },
+    {
+      "case": "extra_option_e",
+      "expected_valid": false,
+      "actual_valid": false,
+      "passed": true,
+      "errors": [
+        {
+          "path": "options",
+          "message": "Additional properties are not allowed ('E' was unexpected)"
+        },
+        {
+          "path": "options",
+          "message": "{'A': 'Result one', 'B': 'Result two', 'C': 'Result three', 'D': 'Result four', 'E': 'extra'} has too many properties"
+        }
+      ]
+    },
+    {
+      "case": "invalid_correct_answer",
+      "expected_valid": false,
+      "actual_valid": false,
+      "passed": true,
+      "errors": [
+        {
+          "path": "correct_answer",
+          "message": "'E' is not one of ['A', 'B', 'C', 'D']"
+        }
+      ]
+    },
+    {
+      "case": "missing_difficulty",
+      "expected_valid": false,
+      "actual_valid": false,
+      "passed": true,
+      "errors": [
+        {
+          "path": "",
+          "message": "'difficulty_assessment' is a required property"
+        }
+      ]
+    },
+    {
+      "case": "missing_calibration_status",
+      "expected_valid": false,
+      "actual_valid": false,
+      "passed": true,
+      "errors": [
+        {
+          "path": "calibration_references/0",
+          "message": "'verification_status' is a required property"
+        }
+      ]
+    },
+    {
+      "case": "missing_reasoning_signature",
+      "expected_valid": false,
+      "actual_valid": false,
+      "passed": true,
+      "errors": [
+        {
+          "path": "",
+          "message": "'reasoning_signature' is a required property"
+        }
+      ]
+    },
+    {
+      "case": "invalid_review_status",
+      "expected_valid": false,
+      "actual_valid": false,
+      "passed": true,
+      "errors": [
+        {
+          "path": "review_status",
+          "message": "'published' is not one of ['candidate', 'pending_review', 'approved', 'rejected', 'withdrawn']"
+        }
+      ]
+    },
+    {
+      "case": "invalid_timestamp",
+      "expected_valid": false,
+      "actual_valid": false,
+      "passed": true,
+      "errors": [
+        {
+          "path": "created_at",
+          "message": "Timestamp fails RFC3339 date-time pattern"
+        }
+      ]
+    },
+    {
+      "case": "invalid_review_history",
+      "expected_valid": false,
+      "actual_valid": false,
+      "passed": true,
+      "errors": [
+        {
+          "path": "review_history/0",
+          "message": "'event_path' is a required property"
+        },
+        {
+          "path": "review_history/0",
+          "message": "'question_version' is a required property"
+        },
+        {
+          "path": "review_history/0",
+          "message": "'content_sha256' is a required property"
+        }
+      ]
+    },
+    {
+      "case": "approved_without_review",
+      "expected_valid": false,
+      "actual_valid": false,
+      "passed": true,
+      "errors": [
+        {
+          "path": "review_history",
+          "message": "[] should be non-empty"
+        }
+      ]
+    },
+    {
+      "case": "approved_below_level4",
+      "expected_valid": false,
+      "actual_valid": false,
+      "passed": true,
+      "errors": [
+        {
+          "path": "difficulty_assessment/assessed_level",
+          "message": "3 is less than the minimum of 4"
+        }
+      ]
+    },
+    {
+      "case": "extra_canonical_field",
+      "expected_valid": false,
+      "actual_valid": false,
+      "passed": true,
+      "errors": [
+        {
+          "path": "",
+          "message": "Additional properties are not allowed ('position' was unexpected)"
+        }
+      ]
+    }
+  ],
+  "total": 18,
+  "passed": 18,
+  "failed": 0,
+  "limitations": [
+    "JSON Schema verifies shape, not that the SHA-256 equals a canonicalised content digest",
+    "JSON Schema cannot prove independent review, answer mathematical uniqueness, or distractor correctness",
+    "Approved review history is structurally required but reviewer authority and content-hash cross-reference require application checks",
+    "GitHub integration, storage permissions and ingestion not tested"
+  ],
+  "github_integration_tested": false,
+  "existing_exam_schema_modified": false,
+  "existing_feedback_schema_modified": false,
+  "timestamp_regression_test": {
+    "invalid_yesterday_rejected": true,
+    "valid_rfc3339_accepted": true,
+    "schema_field_tested": "created_at",
+    "note": "Previous test results preserved; timestamp defect corrected and independently re-tested at field level."
+  }
+}
