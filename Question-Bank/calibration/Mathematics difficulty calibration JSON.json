@@ -1,0 +1,303 @@
+{
+  "status": "provisional_mark_scheme_crosscheck_in_progress",
+  "rubric": {
+    "3": {
+      "definition": "Multistep familiar methods; recognisable strategy",
+      "positive_evidence": [
+        "recognition of standard algebraic or geometric transformation",
+        "correct handling of domain or strict inequalities"
+      ],
+      "negative_evidence": [
+        "long arithmetic alone does not raise difficulty"
+      ]
+    },
+    "4": {
+      "definition": "Non-routine independent strategy with consequential insight",
+      "positive_evidence": [
+        "counterexample construction",
+        "invariant or extremal argument",
+        "reframing a problem into a structural property"
+      ],
+      "negative_evidence": [
+        "longer calculation alone is insufficient"
+      ]
+    },
+    "5": {
+      "definition": "Sophisticated synthesis of interacting constraints with substantial insight",
+      "positive_evidence": [
+        "two or more genuinely interacting structural insights",
+        "non-obvious case split and global necessity/sufficiency"
+      ],
+      "negative_evidence": [
+        "complex notation or time pressure alone is insufficient"
+      ]
+    }
+  },
+  "assessed_count": 119,
+  "level_5_verified_examples": 0,
+  "question_references": [
+    "TMUA-2016-P2-Q10",
+    "TMUA-2016-P2-Q12",
+    "TMUA-2016-P2-Q13",
+    "TMUA-2016-P2-Q15",
+    "TMUA-2016-P2-Q17",
+    "TMUA-2016-P2-Q18",
+    "TMUA-2016-P2-Q20",
+    "TMUA-2016-P2-Q3",
+    "TMUA-2016-P2-Q4",
+    "TMUA-2016-P2-Q5",
+    "TMUA-2016-P2-Q6",
+    "TMUA-2016-P2-Q8",
+    "TMUA-2016-P2-Q9",
+    "TMUA-2017-P2-Q10",
+    "TMUA-2017-P2-Q11",
+    "TMUA-2017-P2-Q13",
+    "TMUA-2017-P2-Q15",
+    "TMUA-2017-P2-Q16",
+    "TMUA-2017-P2-Q17",
+    "TMUA-2017-P2-Q18",
+    "TMUA-2017-P2-Q19",
+    "TMUA-2017-P2-Q20",
+    "TMUA-2017-P2-Q4",
+    "TMUA-2017-P2-Q5",
+    "TMUA-2017-P2-Q6",
+    "TMUA-2017-P2-Q7",
+    "TMUA-2017-P2-Q8",
+    "TMUA-2017-P2-Q9",
+    "TMUA-2018-P2-Q1",
+    "TMUA-2018-P2-Q10",
+    "TMUA-2018-P2-Q11",
+    "TMUA-2018-P2-Q12",
+    "TMUA-2018-P2-Q13",
+    "TMUA-2018-P2-Q14",
+    "TMUA-2018-P2-Q15",
+    "TMUA-2018-P2-Q16",
+    "TMUA-2018-P2-Q17",
+    "TMUA-2018-P2-Q18",
+    "TMUA-2018-P2-Q19",
+    "TMUA-2018-P2-Q2",
+    "TMUA-2018-P2-Q20",
+    "TMUA-2018-P2-Q3",
+    "TMUA-2018-P2-Q4",
+    "TMUA-2018-P2-Q5",
+    "TMUA-2018-P2-Q6",
+    "TMUA-2018-P2-Q7",
+    "TMUA-2018-P2-Q8",
+    "TMUA-2018-P2-Q9",
+    "TMUA-2019-P2-Q10",
+    "TMUA-2019-P2-Q11",
+    "TMUA-2019-P2-Q13",
+    "TMUA-2019-P2-Q14",
+    "TMUA-2019-P2-Q17",
+    "TMUA-2019-P2-Q20",
+    "TMUA-2019-P2-Q3",
+    "TMUA-2019-P2-Q6",
+    "TMUA-2019-P2-Q7",
+    "TMUA-2019-P2-Q9",
+    "TMUA-2020-P2-Q12",
+    "TMUA-2020-P2-Q13",
+    "TMUA-2020-P2-Q14",
+    "TMUA-2020-P2-Q17",
+    "TMUA-2020-P2-Q18",
+    "TMUA-2020-P2-Q19",
+    "TMUA-2020-P2-Q20",
+    "TMUA-2020-P2-Q6",
+    "TMUA-2020-P2-Q7",
+    "TMUA-2021-P1-Q1",
+    "TMUA-2021-P2-Q11",
+    "TMUA-2021-P2-Q12",
+    "TMUA-2021-P2-Q14",
+    "TMUA-2021-P2-Q15",
+    "TMUA-2021-P2-Q16",
+    "TMUA-2021-P2-Q17",
+    "TMUA-2021-P2-Q18",
+    "TMUA-2021-P2-Q19",
+    "TMUA-2021-P2-Q20",
+    "TMUA-2021-P2-Q6",
+    "TMUA-2021-P2-Q8",
+    "TMUA-2021-P2-Q9",
+    "TMUA-2022-P2-Q1",
+    "TMUA-2022-P2-Q10",
+    "TMUA-2022-P2-Q11",
+    "TMUA-2022-P2-Q12",
+    "TMUA-2022-P2-Q13",
+    "TMUA-2022-P2-Q15",
+    "TMUA-2022-P2-Q16",
+    "TMUA-2022-P2-Q17",
+    "TMUA-2022-P2-Q19",
+    "TMUA-2022-P2-Q2",
+    "TMUA-2022-P2-Q20",
+    "TMUA-2022-P2-Q3",
+    "TMUA-2022-P2-Q4",
+    "TMUA-2022-P2-Q5",
+    "TMUA-2022-P2-Q6",
+    "TMUA-2022-P2-Q7",
+    "TMUA-2022-P2-Q8",
+    "TMUA-2022-P2-Q9",
+    "TMUA-2023-P1-Q2",
+    "TMUA-2023-P2-Q1",
+    "TMUA-2023-P2-Q10",
+    "TMUA-2023-P2-Q11",
+    "TMUA-2023-P2-Q12",
+    "TMUA-2023-P2-Q13",
+    "TMUA-2023-P2-Q14",
+    "TMUA-2023-P2-Q15",
+    "TMUA-2023-P2-Q16",
+    "TMUA-2023-P2-Q17",
+    "TMUA-2023-P2-Q18",
+    "TMUA-2023-P2-Q19",
+    "TMUA-2023-P2-Q2",
+    "TMUA-2023-P2-Q20",
+    "TMUA-2023-P2-Q3",
+    "TMUA-2023-P2-Q4",
+    "TMUA-2023-P2-Q5",
+    "TMUA-2023-P2-Q6",
+    "TMUA-2023-P2-Q7",
+    "TMUA-2023-P2-Q8",
+    "TMUA-2023-P2-Q9"
+  ],
+  "limitations": [
+    "Not all available papers/questions reviewed",
+    "No Level 5 folder located in retrieved material",
+    "PDF extraction contains corrupted mathematical symbols in several papers",
+    "Ratings are reviewer judgements, not empirical psychometric measurements"
+  ],
+  "exam_gen01_modified": false,
+  "disagreements": [
+    {
+      "reference_identifier": "TMUA-2018-P2-Q1",
+      "folder_level": 4,
+      "assessed_level": 3
+    },
+    {
+      "reference_identifier": "TMUA-2018-P2-Q10",
+      "folder_level": 4,
+      "assessed_level": 3
+    },
+    {
+      "reference_identifier": "TMUA-2018-P2-Q2",
+      "folder_level": 4,
+      "assessed_level": 3
+    },
+    {
+      "reference_identifier": "TMUA-2018-P2-Q3",
+      "folder_level": 4,
+      "assessed_level": 3
+    },
+    {
+      "reference_identifier": "TMUA-2018-P2-Q6",
+      "folder_level": 4,
+      "assessed_level": 3
+    },
+    {
+      "reference_identifier": "TMUA-2018-P2-Q7",
+      "folder_level": 4,
+      "assessed_level": 3
+    },
+    {
+      "reference_identifier": "TMUA-2019-P2-Q3",
+      "folder_level": 4,
+      "assessed_level": 3
+    },
+    {
+      "reference_identifier": "TMUA-2022-P2-Q1",
+      "folder_level": 4,
+      "assessed_level": 3
+    },
+    {
+      "reference_identifier": "TMUA-2022-P2-Q10",
+      "folder_level": 4,
+      "assessed_level": 3
+    },
+    {
+      "reference_identifier": "TMUA-2022-P2-Q13",
+      "folder_level": 4,
+      "assessed_level": 3
+    },
+    {
+      "reference_identifier": "TMUA-2022-P2-Q15",
+      "folder_level": 4,
+      "assessed_level": 3
+    },
+    {
+      "reference_identifier": "TMUA-2022-P2-Q19",
+      "folder_level": 4,
+      "assessed_level": 5
+    },
+    {
+      "reference_identifier": "TMUA-2022-P2-Q2",
+      "folder_level": 4,
+      "assessed_level": 3
+    },
+    {
+      "reference_identifier": "TMUA-2022-P2-Q3",
+      "folder_level": 4,
+      "assessed_level": 3
+    },
+    {
+      "reference_identifier": "TMUA-2022-P2-Q4",
+      "folder_level": 4,
+      "assessed_level": 3
+    },
+    {
+      "reference_identifier": "TMUA-2022-P2-Q5",
+      "folder_level": 4,
+      "assessed_level": 3
+    },
+    {
+      "reference_identifier": "TMUA-2022-P2-Q6",
+      "folder_level": 4,
+      "assessed_level": 3
+    },
+    {
+      "reference_identifier": "TMUA-2023-P2-Q1",
+      "folder_level": 4,
+      "assessed_level": 3
+    },
+    {
+      "reference_identifier": "TMUA-2023-P2-Q10",
+      "folder_level": 4,
+      "assessed_level": 3
+    },
+    {
+      "reference_identifier": "TMUA-2023-P2-Q11",
+      "folder_level": 4,
+      "assessed_level": 3
+    },
+    {
+      "reference_identifier": "TMUA-2023-P2-Q15",
+      "folder_level": 4,
+      "assessed_level": 3
+    },
+    {
+      "reference_identifier": "TMUA-2023-P2-Q17",
+      "folder_level": 4,
+      "assessed_level": 3
+    },
+    {
+      "reference_identifier": "TMUA-2023-P2-Q3",
+      "folder_level": 4,
+      "assessed_level": 3
+    },
+    {
+      "reference_identifier": "TMUA-2023-P2-Q5",
+      "folder_level": 4,
+      "assessed_level": 3
+    }
+  ],
+  "total_reference_positions_in_confirmed_papers": 320,
+  "unassessed_positions": 201,
+  "coverage_file": "mathematics-reference-coverage.json",
+  "level_5_provisional_candidates": [
+    "TMUA-2022-P2-Q19"
+  ],
+  "mark_scheme_crosschecked_positions": 112,
+  "level_distribution": {
+    "3": 32,
+    "4": 86,
+    "5": 1
+  },
+  "requested_assessment_target": 200,
+  "additional_assessments_needed_to_target": 81,
+  "target_status": "incomplete"
+}
